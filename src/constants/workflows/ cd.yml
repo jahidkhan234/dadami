@@ -1,0 +1,33 @@
+# name: CD Pipeline
+
+# on:
+#   workflow_run:
+#     workflows: ['CI Pipeline']
+#     types:
+#       - completed
+
+# jobs:
+#   build:
+#     runs-on: self-hosted
+
+#     steps:
+#       - name: Show disk usage
+#         run: |
+#           df -h
+#           sudo docker system df || true
+
+#       - name: Cleanup Docker to free space
+#         run: |
+#           sudo docker container prune -f || true
+#           sudo docker image prune -af || true
+#           sudo docker builder prune -af || true
+#           # If you don't persist volumes, this helps recover a lot of space
+#           sudo docker volume prune -f || true
+
+#       - name: Pull the Docker image
+#         run: sudo docker pull f4faysal/betheven:latest
+
+#       - name: Delete the Old Docker container
+#         run: sudo docker rm -f bet-heaven-container || true
+#       - name: Run the Docker container
+#         run: sudo docker run -d --name bet-heaven-container -p 3000:3000 f4faysal/betheven:latest

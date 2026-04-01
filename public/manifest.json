@@ -1,0 +1,27 @@
+{
+  "name": "BetHeven - Premier Online Betting & Casino Platform",
+  "short_name": "BetHeven",
+  "description": "Experience the best online betting and casino games at BetHeven",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#101d18",
+  "theme_color": "#114337",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "https://aubfc8ghzbfvv5cc.public.blob.vercel-storage.com/Screenshot%20from%202025-12-04%2004-29-39-kiNWphLKN0GtxjVWzMPtWhK3vyhadJ.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://aubfc8ghzbfvv5cc.public.blob.vercel-storage.com/Screenshot%20from%202025-12-04%2004-29-39-kiNWphLKN0GtxjVWzMPtWhK3vyhadJ.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["entertainment", "games", "betting"],
+  "lang": "en",
+  "dir": "ltr"
+}

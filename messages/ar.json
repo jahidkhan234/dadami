@@ -1,0 +1,1497 @@
+{
+  "TabTitles": {
+    "home": "الرئيسية",
+    "casino": "الكازينو",
+    "profile": "الملف الشخصي",
+    "settings": "الإعدادات"
+  },
+  "bottomNavigation": {
+    "home": "الرئيسية",
+    "sports": "الرياضة",
+    "myBets": "رهاناتي",
+    "casino": "الكازينو",
+    "menu": "القائمة"
+  },
+  "Home": {
+    "title1": "مرحباً بك في Bet Heven",
+    "description": "هذا عنصر نائب لتطبيق الويب. يمكنك إضافة المحتوى الخاص بك هنا.",
+    "login": "انتقل إلى تسجيل الدخول",
+    "register": "انتقل إلى التسجيل",
+    "forgotPassword": "انتقل إلى نسيان كلمة المرور",
+    "resetPassword": "انتقل إلى إعادة تعيين كلمة المرور",
+    "verifyEmail": "انتقل إلى التحقق من البريد الإلكتروني",
+    "verifyPhone": "انتقل إلى التحقق من الهاتف",
+    "sessionTitle": "معلومات الجلسة",
+    "sessionDescription": "هذا عنصر نائب لمعلومات الجلسة. يمكنك إضافة المحتوى الخاص بك هنا."
+  },
+  "BettingHomePage": {
+    "auth": {
+      "login": {
+        "title": "تسجيل الدخول إلى حسابك",
+        "subtitle": "مرحباً بعودتك، يرجى تسجيل الدخول للمتابعة",
+        "formTitle": "تفاصيل تسجيل الدخول",
+        "username": "اسم المستخدم",
+        "usernamePlaceholder": "أدخل اسم المستخدم",
+        "password": "كلمة المرور",
+        "passwordPlaceholder": "أدخل كلمة المرور",
+        "forgotPassword": "نسيت كلمة المرور؟",
+        "logIn": "تسجيل الدخول",
+        "loggingIn": "جاري تسجيل الدخول...",
+        "noAccount": "ليس لديك حساب؟",
+        "signUp": "إنشاء حساب",
+        "success": "تم تسجيل الدخول بنجاح",
+        "errors": {
+          "incorrectPassword": "كلمة المرور هذه غير صحيحة",
+          "userNotFound": "لم يتم العثور على مستخدم بهذا الاسم"
+        }
+      },
+      "register": {
+        "title": "إنشاء حسابك",
+        "subtitle": "انضم إلى الملايين من المستخدمين وابدأ رحلتك اليوم",
+        "benefits": {
+          "welcomeBonus": "مكافأة الترحيب",
+          "secure": "آمن ومضمون",
+          "support": "دعم على مدار الساعة"
+        },
+        "form": {
+          "referralBonusActive": "مكافأة الإحالة نشطة!",
+          "promoCodeActive": "رمز العرض الترويجي نشط!",
+          "code": "الرمز",
+          "bonus": "+مكافأة",
+          "active": "نشط",
+          "currency": "العملة",
+          "personalInformation": "المعلومات الشخصية",
+          "fullName": "الاسم الكامل",
+          "fullNamePlaceholder": "أدخل اسمك الكامل",
+          "emailAddress": "عنوان البريد الإلكتروني",
+          "emailPlaceholder": "بريدك.الإلكتروني@example.com",
+          "phoneNumber": "رقم الهاتف",
+          "phonePlaceholder": "أدخل رقم هاتفك",
+          "accountCredentials": "بيانات الحساب",
+          "username": "اسم المستخدم",
+          "usernamePlaceholder": "اختر اسم مستخدم فريد",
+          "password": "كلمة المرور",
+          "passwordPlaceholder": "أنشئ كلمة مرور قوية",
+          "passwordRequirement": "يجب أن تحتوي على أحرف كبيرة وصغيرة ورقم",
+          "promoCodeOptional": "رمز العرض الترويجي (اختياري)",
+          "promoCode": "رمز العرض الترويجي",
+          "promoCodePlaceholder": "أدخل رمز العرض الترويجي",
+          "enterCode": "أدخل الرمز",
+          "newCode": "رمز جديد",
+          "loading": "جاري التحميل...",
+          "creatingAccount": "جاري إنشاء الحساب...",
+          "createAccount": "إنشاء حساب",
+          "alreadyHaveAccount": "لديك حساب بالفعل؟",
+          "signIn": "تسجيل الدخول",
+          "agreeToTerms": "بإنشاء حساب، أنت توافق على",
+          "terms": "الشروط",
+          "and": "و",
+          "privacyPolicy": "سياسة الخصوصية",
+          "checkingAvailability": "جاري التحقق من التوفر...",
+          "usernameAvailable": "اسم المستخدم متاح",
+          "validatingPromo": "جاري التحقق من رمز العرض الترويجي...",
+          "validPromoCode": "رمز العرض الترويجي صالح",
+          "discount": "خصم",
+          "success": {
+            "accountCreated": "تم إنشاء الحساب بنجاح",
+            "signedIn": "تم تسجيل الدخول بنجاح"
+          },
+          "errors": {
+            "usernameTaken": "اسم المستخدم مستخدم بالفعل",
+            "invalidPromoCode": "رمز العرض الترويجي غير صالح",
+            "pleaseEnterValidPromo": "يرجى إدخال رمز عرض ترويجي صالح",
+            "captchaMismatch": "رمز التحقق غير متطابق",
+            "registrationFailed": "فشل التسجيل. يرجى المحاولة مرة أخرى.",
+            "failedToSignIn": "فشل تسجيل الدخول بعد التسجيل",
+            "unexpectedResponse": "استجابة غير متوقعة من الخادم. يرجى المحاولة مرة أخرى.",
+            "networkError": "خطأ في الشبكة. يرجى التحقق من الاتصال والمحاولة مرة أخرى.",
+            "failedToValidatePromo": "فشل التحقق من رمز العرض الترويجي"
+          }
+        }
+      },
+      "forgotPassword": {
+        "title": "نسيت كلمة المرور",
+        "subtitle": "أدخل بريدك الإلكتروني واسم المستخدم الصحيحين لإعادة تعيين كلمة المرور.",
+        "secure": "آمن ومضمون",
+        "support": "دعم على مدار الساعة",
+        "form": {
+          "compareDetails": "مقارنة التفاصيل",
+          "username": "اسم المستخدم",
+          "usernamePlaceholder": "أدخل اسم المستخدم",
+          "email": "البريد الإلكتروني",
+          "emailPlaceholder": "أدخل بريدك الإلكتروني",
+          "submit": "مقارنة التفاصيل",
+          "submitting": "جاري الإرسال...",
+          "errors": {
+            "failedToSendOTP": "فشل إرسال رمز التحقق",
+            "invalidCredentials": "بيانات اعتماد غير صحيحة"
+          }
+        }
+      },
+      "otp": {
+        "title": "أدخل رمز التحقق لإعادة تعيين كلمة المرور",
+        "subtitle": "مرحباً بعودتك، يرجى إدخال رمز التحقق المرسل إلى بريدك الإلكتروني",
+        "secureOTP": "رمز تحقق آمن",
+        "sendOTP": "إرسال رمز التحقق",
+        "sending": "جاري إرسال رمز التحقق...",
+        "resendOTP": "إعادة إرسال رمز التحقق",
+        "waitTime": "يرجى الانتظار قبل إدخال رمز التحقق:",
+        "expired": "انتهت صلاحية رمز التحقق. يرجى إعادة الإرسال.",
+        "emailSentTo": "تم إرسال البريد الإلكتروني إلى:",
+        "verifying": "جاري التحقق من رمز التحقق...",
+        "errors": {
+          "invalidRequest": "طلب غير صالح",
+          "invalidOTP": "رمز تحقق غير صالح",
+          "tokenNotReceived": "لم يتم استلام رمز التحقق"
+        }
+      },
+      "resetPassword": {
+        "title": "إنشاء كلمة مرور جديدة",
+        "subtitle": "أنشئ كلمة مرور جديدة لاستعادة حسابك.",
+        "ensureRequirements": "تأكد من المتطلبات",
+        "verifyingToken": "جاري التحقق من رمز إعادة التعيين...",
+        "form": {
+          "newPassword": "كلمة المرور الجديدة",
+          "newPasswordPlaceholder": "أدخل كلمة المرور",
+          "confirmPassword": "تأكيد كلمة المرور",
+          "confirmPasswordPlaceholder": "أعد كتابة كلمة المرور",
+          "passwordsMatched": "كلمات المرور متطابقة!",
+          "resetPassword": "إعادة تعيين كلمة المرور",
+          "resetting": "جاري إعادة التعيين...",
+          "errors": {
+            "passwordsDoNotMatch": "كلمات المرور غير متطابقة",
+            "invalidResetLink": "رابط إعادة التعيين غير صالح. يرجى طلب إعادة تعيين كلمة مرور جديدة.",
+            "invalidOrExpiredToken": "رمز إعادة التعيين غير صالح أو منتهي الصلاحية",
+            "failedToVerifyToken": "فشل التحقق من رمز إعادة التعيين. يرجى المحاولة مرة أخرى.",
+            "failedToReset": "فشل إعادة تعيين كلمة المرور. يرجى المحاولة مرة أخرى.",
+            "errorResetting": "خطأ في إعادة تعيين كلمة المرور"
+          },
+          "requestNewReset": "طلب إعادة تعيين كلمة مرور جديدة"
+        }
+      }
+    },
+    "football": "كرة القدم",
+    "cricket": "الكريكيت",
+    "tennis": "التنس",
+    "basketball": "كرة السلة",
+    "baseball": "البيسبول",
+    "hockey": "الهوكي",
+    "volleyball": "الكرة الطائرة",
+    "esports": "الألعاب الإلكترونية",
+    "olympics": "الألعاب الأولمبية",
+    "specials": "العروض الخاصة",
+    "sports": "الرياضة",
+    "live": "مباشر",
+    "casino": "الكازينو",
+    "liveCasino": "كازينو مباشر",
+    "promotions": "العروض الترويجية",
+    "liveTitle": "مباشر",
+    "game1": {
+      "title": "UEFA Champions League English",
+      "team1": "Manchester City",
+      "team2": "Bayern Munich"
+    },
+    "game2": {
+      "title": "ATP Tour",
+      "player1": "Herbert A.",
+      "player2": "Zverev A."
+    },
+    "popularSlots": "السلوتس الشائعة",
+    "footer": {
+      "premierExperience": "نوفر تجربة ألعاب عبر الإنترنت رائدة.",
+      "licensed": "BetHeven مرخص ومنظم.",
+      "settings": "الإعدادات",
+      "languages": "اللغة",
+      "support": "الدعم",
+      "contactUs": "اتصل بنا",
+      "responsibleGaming": "المقامرة المسؤولة",
+      "legal": "قانوني",
+      "terms": "شروط الخدمة",
+      "privacy": "سياسة الخصوصية",
+      "playResponsibly": "العب بمسؤولية.",
+      "addictive": "المقامرة قد تسبب الإدمان.",
+      "copyright": "| BetHeven | جميع الحقوق محفوظة.",
+      "socialSupport": "الاجتماعي والدعم",
+      "stayConnected": "ابق متصلاً ومحمياً",
+      "trustProcess": "ثق بالعملية"
+    },
+    "locale": {
+      "en": "🇺🇸 English",
+      "bn": "🇧🇩 Bangla",
+      "hi": "🇮🇳 Hindi",
+      "ru": "🇷🇺 Russian",
+      "ne": "🇳🇵 Nepali",
+      "ar": "🇸🇦 Arabic",
+      "si": "🇱🇰 Sinhala"
+    },
+    "header": {
+      "offers": "العروض",
+      "join": "انضم",
+      "logIn": "تسجيل الدخول"
+    },
+    "mainNavigation": {
+      "allSports": "جميع الرياضات",
+      "inPlay": "المباشر",
+      "casino": "الكازينو"
+    },
+    "mobileMenu": {
+      "sections": {
+        "main": "الرئيسي",
+        "account": "الحساب",
+        "more": "المزيد"
+      },
+      "items": {
+        "sports": "الرياضة",
+        "casino": "الكازينو",
+        "referEarn": "أحال واكسب",
+        "notifications": "الإشعارات",
+        "chatSupport": "الدردشة والدعم",
+        "responsibleGaming": "المقامرة المسؤولة",
+        "settings": "الإعدادات",
+        "language": "اللغة",
+        "offers": "العروض",
+        "androidIos": "أندرويد / iOS",
+        "affiliate": "برنامج الشراكة والتابع"
+      },
+      "other": {
+        "welcome": "مرحباً",
+        "id": "المعرف:",
+        "launchingGame": "جاري تشغيل لعبتك...",
+        "openMenu": "افتح القائمة",
+        "mobileMenu": "قائمة الجوال",
+        "deposit": "إيداع",
+        "withdraw": "سحب",
+        "signOut": "تسجيل الخروج",
+        "crash": "كراش",
+        "esports": "الألعاب الإلكترونية"
+      },
+      "badges": {
+        "hot": "شائع",
+        "live": "مباشر"
+      }
+    },
+    "casinoSearch": {
+      "search": "بحث",
+      "placeholder": "ابحث عن الألعاب أو الأحداث أو المزودين",
+      "clearSearch": "مسح البحث",
+      "popularNow": "شائع الآن",
+      "recentlyPlayed": "تم لعبها مؤخراً",
+      "viewAllGames": "عرض جميع الألعاب",
+      "popularCategories": "الفئات الشائعة",
+      "launchingGame": "جاري تشغيل اللعبة...",
+      "searching": "جاري البحث...",
+      "unknownProvider": "مزود غير معروف",
+      "noGamesFound": "لم يتم العثور على ألعاب لـ"
+    },
+    "scrollTabNavigation": {
+      "live": "مباشر",
+      "topEvents": "أهم الأحداث",
+      "popularGames": "الألعاب الشائعة",
+      "bethevenExclusive": "Betheven Exclusive",
+      "liveCasino": "كازينو مباشر",
+      "slots": "السلوتس",
+      "crash": "كراش",
+      "virtualGames": "ألعاب افتراضية",
+      "tableAndCard": "الطاولة والبطاقات",
+      "blackjack": "البلاك جاك",
+      "roulette": "الروليت",
+      "fishingAndArcade": "الصيد والأركيد",
+      "lotteryAndPoker": "اليانصيب والبوكر",
+      "dragonTigerAndDice": "التنين والنمر والزهر",
+      "others": "أخرى",
+      "sicBoAndOthers": "سي بو وأخرى"
+    },
+    "homePage": {
+      "placeBet": "ضع رهان",
+      "seeAllLive": "عرض كل المباشر",
+      "popularGames": "الألعاب الشائعة",
+      "bethevenExclusive": "Betheven Exclusive",
+      "liveCasino": "كازينو مباشر",
+      "slots": "السلوتس",
+      "crash": "كراش",
+      "virtualGames": "ألعاب افتراضية",
+      "tableAndCard": "الطاولة والبطاقات",
+      "blackjack": "البلاك جاك",
+      "roulette": "الروليت",
+      "fishingAndArcade": "الصيد والأركيد",
+      "lotteryAndPoker": "اليانصيب والبوكر",
+      "dragonTigerAndDice": "التنين والنمر والزهر",
+      "sicBoAndOthers": "سي بو وأخرى",
+      "topEvents": "أهم الأحداث"
+    },
+    "gameComponents": {
+      "subtitles": {
+        "dragonTigerAndDice": "واجه الوحش وأدر النرد",
+        "lotteryAndPoker": "اختبر حظك ومهارتك",
+        "fishingAndArcade": "استمتع بألعاب الأركيد",
+        "blackjack": "اذهب إلى بلاك جاك الألعاب",
+        "roulette": "ادور للفوز الكبير"
+      },
+      "buttonTexts": {
+        "explore": "استكشف",
+        "viewAll": "عرض الكل",
+        "more": "المزيد",
+        "goToBlackjack": "اذهب إلى البلاك جاك",
+        "goToHeven": "اذهب إلى Heven",
+        "heven": "Heven",
+        "goToHevenSubtitle": "اذهب إلى جنة الألعاب"
+      },
+      "messages": {
+        "launchingGame": "جاري تشغيل لعبتك...",
+        "syncingFavorites": "جاري مزامنة المفضلة…",
+        "pleaseLoginToPlay": "يرجى تسجيل الدخول لبدء اللعب.",
+        "pleaseLoginToManageFavorites": "يرجى تسجيل الدخول لإدارة المفضلة.",
+        "unableToFavorite": "تعذر إضافة هذه اللعبة إلى المفضلة.",
+        "unableToUpdateFavorites": "تعذر تحديث المفضلة الآن.",
+        "addedToFavorites": "تمت الإضافة إلى المفضلة",
+        "removedFromFavorites": "تمت الإزالة من المفضلة"
+      }
+    },
+    "gamesProvider": {
+      "title": "المزودون",
+      "viewAll": "عرض الكل",
+      "noProvidersAvailable": "لا توجد مزودون متاحون الآن.",
+      "provider": "مزود",
+      "providers": "مزودون"
+    },
+    "casinoPage": {
+      "all": "الكل",
+      "games": "الألعاب",
+      "loadingProviders": "جاري تحميل المزودين...",
+      "failedToLoadProviders": "⚠️ فشل تحميل المزودين.",
+      "noProvidersAvailable": "لا توجد مزودون متاحون.",
+      "myFavorites": "مفضلاتي",
+      "recentlyPlayed": "تم لعبها مؤخراً",
+      "gamesCount": "ألعاب",
+      "showingGames": "عرض {count} من {total} لعبة",
+      "showingGamesSimple": "عرض {count} لعبة",
+      "noGamesFoundForFilter": "لم يتم العثور على ألعاب لـ {filter}. عرض جميع الألعاب بدلاً من ذلك.",
+      "couldNotRefreshGamesList": "تعذر تحديث قائمة الألعاب",
+      "errorOccurred": "حدث خطأ. يرجى المحاولة مرة أخرى لاحقاً أو التحقق من الاتصال.",
+      "somethingWentWrong": "حدث خطأ ما",
+      "noGamesFound": "لم يتم العثور على ألعاب",
+      "unableToLoadGames": "تعذر تحميل الألعاب. يرجى التحديث أو المحاولة مرة أخرى.",
+      "noGamesMatchFilters": "لا توجد ألعاب تطابق المرشحات أو البحث. جرب تغيير البحث أو المرشحات والمحاولة مرة أخرى.",
+      "unableToLoadMoreGames": "تعذر تحميل المزيد من الألعاب. اضغط للمحاولة مرة أخرى.",
+      "loadingMore": "جاري تحميل المزيد...",
+      "scrollToLoadMore": "انتقل للتحميل للمزيد",
+      "allCaughtUp": "🎯 لقد انتهيت من كل شيء!",
+      "launchingGame": "جاري تشغيل اللعبة...",
+      "missingGameReference": "مرجع اللعبة مفقود.",
+      "mustBeLoggedInToAddFavorites": "يجب تسجيل الدخول لإضافة الألعاب إلى المفضلة.",
+      "mustBeLoggedInToPlay": "يجب تسجيل الدخول للعب الألعاب.",
+      "removedFromFavorites": "تمت الإزالة من المفضلة",
+      "addedToFavorites": "تمت الإضافة إلى المفضلة",
+      "unableToUpdateFavorites": "تعذر تحديث المفضلة الآن.",
+      "failedToLoadMoreGames": "فشل تحميل المزيد من الألعاب",
+      "noPromotionsAvailable": "لا توجد عروض ترويجية متاحة الآن.",
+      "specialPromotion": "عرض ترويجي خاص",
+      "viewDetails": "عرض التفاصيل",
+      "previousSlide": "الشريحة السابقة",
+      "nextSlide": "الشريحة التالية",
+      "goToSlide": "انتقل إلى الشريحة {number}",
+      "clearSearch": "مسح البحث",
+      "searchPlaceholder": "ابحث عن الألعاب أو الأحداث أو المزودين",
+      "categories": {
+        "popular": "شائع",
+        "exclusive": "Betheven Exclusive",
+        "virtual": "ألعاب افتراضية",
+        "liveCasino": "كازينو مباشر",
+        "slots": "السلوتس",
+        "crash": "كراش",
+        "blackjack": "البلاك جاك",
+        "tableAndCard": "الطاولة والبطاقات",
+        "roulette": "الروليت",
+        "fishingAndArcade": "الصيد والأركيد",
+        "lotteryAndPoker": "اليانصيب والبوكر",
+        "dragonTigerAndDice": "التنين والنمر والزهر",
+        "sicBoAndOthers": "سي بو وأخرى"
+      }
+    },
+    "notFound": {
+      "pageNotFound": "الصفحة غير موجودة",
+      "somethingsMissing": "شيء مفقود",
+      "description": "عذراً، الصفحة التي تبحث عنها غير موجودة أو تم نقلها.",
+      "goBack": "رجوع",
+      "backToHome": "العودة إلى الرئيسية"
+    },
+    "responsibleGaming": {
+      "title": "المقامرة المسؤولة",
+      "heroDescription": "Mega Casino World هنا لتوفير تجربة ألعاب ممتازة وممتعة والاعتراف بمسؤوليتنا في منع الأنشطة المشكلة.",
+      "ourCommitment": {
+        "title": "التزامنا",
+        "description": "ننصح جميع اللاعبين بأخذ ما يلي في الاعتبار، وعدم اللعب بلا مسؤولية:"
+      },
+      "advice": {
+        "title": "نصائح للمقامرة المسؤولة",
+        "subtitle": "إرشادات أساسية",
+        "items": {
+          "playForEntertainment": "العب للترفيه، وليس لكسب المال.",
+          "avoidChasingLosses": "تجنب ملاحقة الخسائر.",
+          "establishLimits": "ضع حدوداً لنفسك.",
+          "doNotInterfere": "لا تدع المقامرة تتداخل مع مسؤولياتك اليومية.",
+          "neverGambleUnless": "لا تقامر أبداً ما لم تتمكن من تغطية الخسائر.",
+          "takeBreaks": "خذ استراحات."
+        }
+      },
+      "selfAssessment": {
+        "title": "أسئلة التقييم الذاتي",
+        "subtitle": "اتخذ إجراءً إذا كانت معظم الإجابات \"نعم\"",
+        "description": "انظر إلى الأسئلة أدناه. إذا كانت إجابتك على معظمها \"نعم\"، ننصحك باتخاذ إجراء لمنع المقامرة من التأثير سلباً على حياتك:",
+        "questions": {
+          "affectWork": "هل تؤثر المقامرة على عملك؟",
+          "causedArguments": "هل تسببت المقامرة في خلافات مع العائلة/الأصدقاء؟",
+          "returnToWinBack": "هل تعود دائماً لاستعادة خسائرك؟",
+          "borrowedMoney": "هل اقترضت مالاً للمقامرة؟",
+          "sourceOfIncome": "هل ترى المقامرة كمصدر دخل؟",
+          "difficultToLimit": "هل تجد صعوبة في الحد من مقامرتك؟"
+        }
+      },
+      "whatToDo": {
+        "title": "ماذا تفعل؟",
+        "subtitle": "احصل على المساعدة والدعم",
+        "description": "المدرجة أدناه منظمات معروفة ملتزمة بمساعدة أولئك الذين يعانون من مشاكل المقامرة، ويمكن الاتصال بها في أي وقت:",
+        "organizations": {
+          "gamblersAnonymous": {
+            "name": "المقامرون المجهولون",
+            "description": "زمالة من الرجال والنساء الذين يشاركون تجربتهم وقوتهم وأملهم مع بعضهم البعض."
+          },
+          "gamblingTherapy": {
+            "name": "علاج المقامرة",
+            "description": "خدمة عالمية تقدم الدعم والنصيحة لأي شخص متأثر بمشكلة المقامرة."
+          },
+          "gamCare": {
+            "name": "GamCare",
+            "description": "المزود الرائد للدعم والنصيحة والاستشارة المجانية لمنع وعلاج مشكلة المقامرة."
+          }
+        }
+      },
+      "howWeCanHelp": {
+        "title": "كيف يمكننا المساعدة؟",
+        "subtitle": "الاستبعاد الذاتي والدعم",
+        "description": "ننصح جميع اللاعبين الذين يشعرون بالقلق بشأن سلوك المقامرة لديهم بأخذ استراحة من خلال استبعاد أنفسهم من حساب الألعاب. سيؤدي الاستبعاد الذاتي إلى قفل حسابك لمدة 6 أشهر على الأقل ولن يتم إرسال أي مواد ترويجية.",
+        "contactSupport": "اتصل بفريق دعم العملاء ذوي الخبرة لدينا في أي وقت لطلب هذا وسيساعدونك بلطف.",
+        "coolingOffPeriod": "فترة تهدئة لمدة 7 أيام متاحة أيضاً.",
+        "contactOtherSites": "نوصي بالاتصال بجميع مواقع المقامرة الأخرى التي لديك فيها حساب وطلب الاستبعاد الذاتي هناك أيضاً."
+      },
+      "underageGambling": {
+        "title": "المقامرة القاصرين",
+        "subtitle": "قيود العمر والحماية",
+        "description": "يجب أن يكون اللاعبون في سن المقامرة القانونية في ولايتهم القضائية (18+ على الأقل) للعب في Site Name. من مسؤوليتهم أن يكونوا على علم بقيود العمر حيث يقيمون ويلعبون، وتأكيد شرعيتهم عند إنشاء حساب في Site Name.",
+        "adviseParents": "ننصح أيضاً الآباء بفعل ما يلي:",
+        "tips": {
+          "passwordProtect": "حماية كلمة المرور للكمبيوتر والجوال و/أو الجهاز اللوحي.",
+          "doNotLeaveDevice": "لا تترك الجهاز دون رقابة عند تسجيل الدخول إلى حسابك.",
+          "makeSureDetails": "تأكد من أن جميع تفاصيل الحساب وبطاقات الائتمان غير متاحة للأطفال.",
+          "doNotSavePasswords": "لا تحفظ كلمات المرور على جهاز الكمبيوتر الخاص بك، اكتبها واحتفظ بها في مكان بعيد عن متناول اليد.",
+          "downloadFiltering": "قم بتنزيل برنامج التصفية (مثل Net Nanny) لمنع القاصرين من الوصول إلى المواقع غير المناسبة."
+        }
+      },
+      "importantReminder": {
+        "title": "تذكير مهم",
+        "description": "يجب أن تكون المقامرة ممتعة ومسلية. إذا شعرت أن المقامرة أصبحت مشكلة، يرجى طلب المساعدة على الفور. فريق دعم العملاء لدينا متاح على مدار الساعة لمساعدتك في طلبات الاستبعاد الذاتي.",
+        "mustBe18": "يجب أن تكون 18+ سنة لاستخدام خدماتنا",
+        "canBeAddictive": "المقامرة قد تسبب الإدمان - يرجى اللعب بمسؤولية",
+        "setLimits": "ضع حدوداً والتزم بها"
+      }
+    },
+    "referral": {
+      "poster": {
+        "alt": "لافتة برنامج الإحالة",
+        "closeBanner": "إغلاق اللافتة"
+      },
+      "hero": {
+        "title": "اكسب مع كل صديق يلعب",
+        "description": "شارك رمزك، دع الأصدقاء يودعون، وشاهد محفظة الإحالة الخاصة بك تتسلق نحو التحويل التالي.",
+        "earnPerFriend": "Earn ৳{amount} per friend",
+        "transferWhenWallet": "Transfer when wallet ≥ ৳{amount}",
+        "friendsDeposit": "Friends deposit ৳{amount}+"
+      },
+      "share": {
+        "shareInstantly": "شارك فوراً",
+        "copyCodeOrOpen": "انسخ رمزك أو افتح مجموعة المشاركة للبث في كل مكان.",
+        "referralCode": "رمز الإحالة",
+        "copyLink": "نسخ الرابط",
+        "copied": "تم النسخ",
+        "shareKit": "مجموعة المشاركة",
+        "referralLinkCopied": "تم نسخ رابط الإحالة إلى الحافظة"
+      },
+      "wallet": {
+        "referralWallet": "محفظة الإحالة",
+        "goal": "الهدف",
+        "progressToNextTransfer": "التقدم نحو التحويل التالي",
+        "canTransferNow": "يمكنك تحويل محفظة الإحالة الكاملة الآن.",
+        "needMoreToUnlock": "Need {amount} more to unlock the transfer.",
+        "transfer": "تحويل",
+        "transferring": "جاري التحويل...",
+        "viewHistory": "عرض السجل",
+        "transferredToMainWallet": "Transferred ৳{amount} to your main wallet.",
+        "needAmountToTransfer": "You need ৳{amount} in your referral wallet to transfer.",
+        "failedToTransfer": "Failed to transfer referral balance. Please try again."
+      },
+      "overview": {
+        "totalReferrals": "إجمالي الإحالات",
+        "earnedSoFar": "{amount} earned so far",
+        "pendingRewards": "المكافآت المعلقة",
+        "waiting": "{amount} waiting",
+        "activeTransfers": "التحويلات النشطة",
+        "movedToMainWallet": "{amount} moved to main wallet"
+      },
+      "insights": {
+        "pendingRewards": "مكافآت معلقة",
+        "friendsMatched": "{count} friend{plural} already matched",
+        "inviteMoreFriends": "ادع المزيد من الأصدقاء لفتح المكافآت",
+        "walletReady": "المحفظة جاهزة للتحويل الآن",
+        "needMoreToTransfer": "تحتاج {amount} أكثر للتحويل"
+      },
+      "benefits": {
+        "instantTracking": {
+          "title": "تتبع فوري",
+          "description": "شاهد كل حركة إحالة من معلق → جاهز → محول مع إحصائيات في الوقت الفعلي."
+        },
+        "transparentRules": {
+          "title": "قواعد شفافة",
+          "description": "الأصدقاء يحتاجون فقط إلى إيداع مؤهل واحد بقيمة ৳{amount} لإضافة رصيد إلى محفظتك."
+        },
+        "fastPayouts": {
+          "title": "دفعات سريعة",
+          "description": "وصل إلى ৳{amount} وانقل محفظة الإحالة بالكامل إلى رصيدك الرئيسي فوراً."
+        }
+      },
+      "howItWorks": {
+        "title": "كيف يعمل",
+        "description": "ثلاث خطوات بسيطة فقط لتحويل الدعوات إلى رصيد.",
+        "step": "الخطوة {number}",
+        "shareYourCode": {
+          "title": "شارك رمزك",
+          "description": "أرسل رمز الإحالة الخاص بك إلى الأصدقاء"
+        },
+        "theyDeposit": {
+          "title": "يقومون بالإيداع",
+          "description": "الأصدقاء يودعون على الأقل ৳{amount}"
+        },
+        "earnAndTransfer": {
+          "title": "اكسب واحول",
+          "description": "اكسب ৳{rewardAmount} لكل صديق واحول عند ৳{transferThreshold}"
+        }
+      },
+      "benefitsAndFaqs": {
+        "title": "الفوائد والأسئلة الشائعة",
+        "description": "ضع هذه النقاط في الاعتبار أثناء مشاركة رمزك."
+      },
+      "rewardsReady": {
+        "title": "مكافآت الإحالة جاهزة",
+        "description": "{amount} from {count} referral{plural} waiting in your referral wallet.",
+        "transferToMainWallet": "تحويل إلى المحفظة الرئيسية"
+      },
+      "history": {
+        "title": "سجل الإحالة",
+        "description": "تتبع إحالاتك ومكافآتك",
+        "total": "الإجمالي",
+        "allTime": "كل الوقت",
+        "filters": {
+          "all": "الكل",
+          "awaitingDeposit": "في انتظار الإيداع",
+          "readyToTransfer": "جاهز للتحويل",
+          "transferred": "محول"
+        },
+        "status": {
+          "transferred": "محول",
+          "awaitingDeposit": "في انتظار الإيداع",
+          "readyToTransfer": "جاهز للتحويل",
+          "expired": "منتهي الصلاحية",
+          "unknown": "غير معروف"
+        },
+        "statusMessages": {
+          "transferredToMainWallet": "تم التحويل إلى محفظتك الرئيسية.",
+          "addedToReferralWallet": "৳{amount} added to your referral wallet. Transfer once wallet ≥ ৳{threshold}.",
+          "waitingForDeposit": "في انتظار إيداعهم الأول بقيمة ৳{amount} أو أكثر."
+        },
+        "readyAmount": "المبلغ الجاهز: {amount}",
+        "transferAt": "التحويل عند {amount}",
+        "noReferralsYet": "لا توجد إحالات بعد",
+        "nothingHere": "لا شيء هنا",
+        "shareCodeToEarn": "شارك رمز الإحالة الخاص بك وابدأ في كسب المكافآت.",
+        "trySwitchingFilters": "جرب تبديل المرشحات.",
+        "showingReferrals": "عرض {filtered} من {total} إحالة{plural}",
+        "totalRewards": "إجمالي المكافآت"
+      },
+      "socialShare": {
+        "title": "شارك مع الأصدقاء",
+        "description": "انشر الكلمة واكسب المكافآت",
+        "whatsapp": "واتساب",
+        "telegram": "تيليجرام",
+        "facebook": "فيسبوك",
+        "twitter": "تويتر",
+        "moreShareOptions": "خيارات مشاركة أكثر",
+        "yourReferralCode": "رمز الإحالة الخاص بك",
+        "shareText": "انضم إلي على BetApp واحصل على مكافآت رائعة! استخدم رمز الإحالة الخاص بي: {code}",
+        "shareTitle": "انضم إلى BetApp"
+      }
+    },
+    "bonuses": {
+      "pageTitle": "المكافآت",
+      "wallet": {
+        "title": "محفظة المكافآت",
+        "bonusBalance": "رصيد المكافأة",
+        "transferUnlocked": "التحويل مفتوح عندما يكون الرئيسي ≤ 50 BDT",
+        "transfer": "تحويل",
+        "transferring": "جاري التحويل…",
+        "locked": "مقفل (الرئيسي > 50 أو لا توجد مكافأة)"
+      },
+      "sections": {
+        "firstDeposit": {
+          "title": "مكافأة الإيداع الأول",
+          "badgeLabel": "الإيداع الأول"
+        },
+        "dailyLoss": {
+          "title": "مكافأة الخسارة اليومية",
+          "badgeLabel": "الخسارة اليومية"
+        },
+        "other": {
+          "title": "مكافآت أخرى",
+          "badgeLabel": "مكافأة"
+        }
+      },
+      "card": {
+        "goesToMain": "يذهب إلى المحفظة الرئيسية",
+        "goesToBonus": "يذهب إلى محفظة المكافآت",
+        "expires": "ينتهي:",
+        "claimNow": "احصل الآن",
+        "claiming": "جاري المطالبة…",
+        "expired": "منتهي الصلاحية",
+        "pending": "قيد الانتظار",
+        "claimed": "تم المطالبة",
+        "rejected": "مرفوض",
+        "alreadyClaimed": "تم المطالبة بالفعل",
+        "cashBonus": "مكافأة نقدية",
+        "walletBonus": "مكافأة المحفظة"
+      }
+    },
+    "privacy": {
+      "pageTitle": "سياسة الخصوصية",
+      "hero": {
+        "title": "سياسة الخصوصية",
+        "description": "خصوصيتك وأمان بياناتك هي أولويتنا القصوى. تعرف على كيفية حمايتنا والتعامل مع معلوماتك."
+      },
+      "lastUpdated": "Last Updated:",
+      "version": "Version",
+      "quickActions": {
+        "exportData": {
+          "title": "Export Data",
+          "description": "Download your personal data"
+        },
+        "deleteAccount": {
+          "title": "Delete Account",
+          "description": "Permanently remove your data"
+        },
+        "privacySettings": {
+          "title": "Privacy Settings",
+          "description": "Manage your preferences"
+        },
+        "requestInfo": {
+          "title": "Request Info",
+          "description": "Ask about your data"
+        }
+      },
+      "sections": {
+        "section": "Section",
+        "of": "of",
+        "information": {
+          "title": "Information We Collect"
+        },
+        "usage": {
+          "title": "How We Use Your Information"
+        },
+        "protection": {
+          "title": "Data Protection"
+        },
+        "sharing": {
+          "title": "Information Sharing"
+        },
+        "cookies": {
+          "title": "Cookies & Tracking"
+        },
+        "rights": {
+          "title": "Your Rights"
+        },
+        "retention": {
+          "title": "Data Retention"
+        },
+        "contact": {
+          "title": "Contact & Support"
+        }
+      },
+      "importantNotice": {
+        "title": "Important Security Notice",
+        "description": "We take your privacy seriously and are committed to protecting your personal information. Our security measures are regularly updated to ensure the highest level of protection.",
+        "tips": {
+          "strongPasswords": "Always use strong, unique passwords",
+          "twoFactor": "Enable two-factor authentication when available",
+          "updateContact": "Keep your contact information up to date",
+          "reviewActivity": "Review your account activity regularly"
+        }
+      },
+      "compliance": {
+        "title": "Compliance & Regulations",
+        "description": "Our privacy practices comply with international data protection regulations including:",
+        "updateNote": "We regularly update our policies to ensure compliance with evolving global privacy standards."
+      },
+      "cta": {
+        "title": "Questions About Your Privacy?",
+        "description": "Our support team is here to help with any privacy-related questions or concerns.",
+        "contactSupport": "Contact Support",
+        "downloadPDF": "Download PDF"
+      }
+    },
+    "terms": {
+      "pageTitle": "Terms & Conditions",
+      "hero": {
+        "title": "Terms & Conditions",
+        "description": "Please read these terms carefully before using our services. Your access and use constitutes agreement."
+      },
+      "lastUpdated": "Last Updated:",
+      "version": "Version",
+      "effectiveImmediately": "Effective immediately for all users",
+      "importantPoints": {
+        "updates": {
+          "title": "Updates",
+          "description": "Terms updated regularly"
+        },
+        "security": {
+          "title": "Security",
+          "description": "Your protection matters"
+        },
+        "compliance": {
+          "title": "Compliance",
+          "description": "Local laws apply"
+        },
+        "access": {
+          "title": "Access",
+          "description": "Mobile terms apply"
+        }
+      },
+      "sections": {
+        "section": "Section",
+        "of": "of",
+        "acceptance": {
+          "title": "Acceptance of Terms"
+        },
+        "account": {
+          "title": "Account Registration"
+        },
+        "betting": {
+          "title": "Betting Rules"
+        },
+        "financial": {
+          "title": "Financial Terms"
+        },
+        "responsible": {
+          "title": "المقامرة المسؤولة"
+        },
+        "intellectual": {
+          "title": "Intellectual Property"
+        },
+        "liability": {
+          "title": "Limitation of Liability"
+        },
+        "termination": {
+          "title": "Termination"
+        },
+        "governing": {
+          "title": "Governing Law"
+        },
+        "contact": {
+          "title": "Contact Information"
+        }
+      },
+      "importantNotice": {
+        "title": "Important Legal Notice",
+        "description": "These Terms and Conditions constitute a legally binding agreement between you and BetApp. By using our services, you acknowledge that you have read, understood, and agreed to these terms.",
+        "points": {
+          "ageRequirement": "يجب أن تكون 18+ سنة لاستخدام خدماتنا",
+          "responsibleGaming": "المقامرة قد تسبب الإدمان - يرجى اللعب بمسؤولية",
+          "amendTerms": "We reserve the right to amend these terms at any time",
+          "violation": "Violation of terms may result in account termination"
+        }
+      },
+      "acceptance": {
+        "title": "Your Acceptance",
+        "description": "By creating an account, making a deposit, or placing a bet, you confirm that you:",
+        "points": {
+          "age18": "Are 18 years or older",
+          "readTerms": "Have read these terms",
+          "agree": "Agree to be bound by them",
+          "accept": "Accept all provisions"
+        },
+        "disagree": "If you do not agree with any part of these terms, you must not use our services."
+      },
+      "cta": {
+        "title": "Questions About Our Terms?",
+        "description": "Contact our legal team for any clarification regarding these terms and conditions.",
+        "contactLegal": "Contact Legal Team",
+        "downloadPDF": "Download PDF"
+      }
+    },
+    "withdraw": {
+      "pageTitle": "Withdraw Funds",
+      "header": {
+        "title": "Withdraw Funds",
+        "availableBalance": "Available Balance:"
+      },
+      "turnover": {
+        "title": "Turnover requirement",
+        "remaining": "remaining",
+        "allSet": "All set! You can withdraw anytime.",
+        "viewDetails": "عرض التفاصيل",
+        "depositOn": "Deposit on",
+        "completeMore": "more gameplay to unlock withdrawals.",
+        "complete": "Complete"
+      },
+      "form": {
+        "choosePaymentMethod": "Choose Payment Method",
+        "accountDetails": "Account Details",
+        "accountNumber": "Account Number",
+        "mobileNumber": "Mobile Number",
+        "walletAddress": "Wallet Address",
+        "accountHolderName": "Account Holder Name",
+        "walletLabel": "Wallet Label/Name",
+        "bankName": "Bank Name",
+        "branchName": "Branch Name",
+        "routingNumber": "Routing Number",
+        "network": "Network",
+        "selectNetwork": "Select a Network",
+        "chooseNetwork": "Choose your preferred blockchain network",
+        "networkRequired": "Network Required",
+        "placeholders": {
+          "enterAccountNumber": "Enter account number",
+          "enterMobileNumber": "Enter mobile number (01XXXXXXXXX)",
+          "enterWalletAddress": "Enter wallet address (e.g., 0x... or bc1...)",
+          "enterAccountHolderName": "Enter account holder name",
+          "enterWalletLabel": "Enter wallet label (optional)",
+          "enterBankName": "Enter bank name",
+          "enterBranchName": "Enter branch name",
+          "enterRoutingNumber": "Enter routing number"
+        },
+        "networks": {
+          "BEP20": "BEP20 (BSC)",
+          "BEP20Desc": "Binance Smart Chain",
+          "TRC20": "TRC20 (TRON)",
+          "TRC20Desc": "TRON Network",
+          "BTC": "Bitcoin Network",
+          "BTCDesc": "Native Bitcoin",
+          "ERC20": "ERC20 (Ethereum)",
+          "ERC20Desc": "Ethereum Mainnet"
+        },
+        "submit": "Submit Withdrawal Request",
+        "processing": "Processing Request...",
+        "insufficientBalance": "Insufficient balance"
+      },
+      "errors": {
+        "completeTurnover": "Complete your turnover requirement before withdrawing.",
+        "completeTurnoverDesc": "Play through the required amount, then come back to request a withdrawal.",
+        "processingRequest": "Processing withdrawal request...",
+        "submittedSuccessfully": "Withdrawal request submitted successfully!",
+        "submittedSuccessfullyDesc": "Your request is being processed. You will be notified once completed.",
+        "failedToSubmit": "Failed to submit withdrawal request",
+        "failedToSubmitDesc": "Please check your details and try again.",
+        "unexpectedError": "An unexpected error occurred",
+        "unexpectedErrorDesc": "Please try again later or contact support if the problem persists."
+      },
+      "processingInfo": {
+        "title": "Processing Information:",
+        "mobileBanking": "Mobile Banking: ৳500 - ৳25,000 (2-6 hours)",
+        "bankTransfer": "Bank Transfer: ৳500 - ৳50,000 (24-48 hours)",
+        "cryptoWallet": "Crypto Wallet: ৳500 - ৳100,000 (1-3 hours)",
+        "verifyDetails": "Verify all details before submitting",
+        "networkRequired": "Network selection required for crypto"
+      },
+      "history": {
+        "title": "Withdrawal History",
+        "description": "Your withdrawal request history",
+        "recentDescription": "Your recent withdrawal requests and their status",
+        "noRequests": "No withdrawal requests yet",
+        "noRequestsDesc": "Your withdrawal history will appear here once you make your first request",
+        "requested": "Requested:",
+        "processed": "Processed:",
+        "note": "Note:",
+        "viewDetails": "View Details",
+        "viewAll": "View All Withdrawals",
+        "channels": {
+          "BKASH": "bKash",
+          "NAGAD": "Nagad",
+          "ROCKET": "Rocket",
+          "UPAY": "Upay",
+          "BANK": "Bank Transfer",
+          "BINANCE": "Binance"
+        }
+      },
+      "limits": {
+        "title": "Withdrawal Limits",
+        "description": "Your current withdrawal limits and usage",
+        "dailyLimit": "Daily Limit",
+        "monthlyLimit": "Monthly Limit",
+        "remaining": "remaining",
+        "dailyLimitReached": "Daily limit reached. You can withdraw again tomorrow.",
+        "monthlyLimitReached": "Monthly limit reached. Contact support for higher limits.",
+        "limitInfo": {
+          "title": "Limit Information",
+          "dailyReset": "Daily limit resets at midnight (12:00 AM)",
+          "monthlyReset": "Monthly limit resets on the 1st of each month",
+          "security": "Limits are set for security and compliance",
+          "contactSupport": "Contact support to request limit increases"
+        }
+      }
+    },
+    "turnover": {
+      "pageTitle": "Turnover",
+      "summary": {
+        "remainingTurnover": "Remaining turnover",
+        "totalTarget": "Total target",
+        "progress": "Progress",
+        "nextToClear": "Next to clear",
+        "deposit": "إيداع",
+        "placedOn": "Placed on",
+        "gameplayNeeded": "Gameplay needed:",
+        "congratulations": "Congratulations! You have fulfilled all turnover requirements."
+      },
+      "requirementList": {
+        "noRequirements": "No turnover requirements yet",
+        "noRequirementsDesc": "Your next deposit will create a turnover target. Keep playing to unlock withdrawals faster.",
+        "bonusAmount": "Bonus amount",
+        "depositAmount": "Deposit amount",
+        "addedOn": "Added on",
+        "played": "Played",
+        "target": "Target",
+        "remainingGameplay": "Remaining gameplay:",
+        "status": {
+          "pending": "قيد الانتظار",
+          "completed": "مكتمل",
+          "cancelled": "ملغي"
+        }
+      },
+      "howItWorks": {
+        "title": "How turnover works",
+        "point1": "Every successful deposit creates a turnover target.",
+        "point2": "Only bet amounts count toward the requirement.",
+        "point3": "Refunds or cancelled bets remove their contribution automatically.",
+        "point4": "Clear all pending turnover to unlock withdrawals instantly."
+      },
+      "error": {
+        "unableToLoad": "Unable to load turnover data right now. Please try again later."
+      }
+    },
+    "profile": {
+      "pageTitle": "الملف الشخصي",
+      "backToMenu": "Back to menu",
+      "overview": {
+        "title": "Profile overview",
+        "primaryMember": "Primary member",
+        "accountId": "Account ID",
+        "referralCode": "رمز الإحالة",
+        "accountIdCopied": "Account ID copied",
+        "referralCodeCopied": "Referral code copied"
+      },
+      "wallet": {
+        "mainAccount": "Main account",
+        "deposit": "إيداع",
+        "withdraw": "سحب"
+      },
+      "referral": {
+        "shareAndEarn": "Share & earn",
+        "inviteFriends": "Invite friends, collect rewards",
+        "description": "Send your code and earn instant perks on their first deposit.",
+        "openReferralHub": "Open referral hub"
+      }
+    },
+    "settings": {
+      "pageTitle": "الإعدادات",
+      "backToMenu": "Back to menu",
+      "header": {
+        "account": "الحساب",
+        "title": "الإعدادات",
+        "description": "Main data, verified contacts, and sensitive controls."
+      },
+      "mainData": {
+        "title": "Main data",
+        "name": "Name",
+        "dateOfBirth": "Date of birth",
+        "countryOfRegistration": "Country of registration",
+        "gender": "Gender",
+        "nationality": "Nationality",
+        "address": "Address",
+        "city": "City",
+        "addDateOfBirth": "Add date of birth",
+        "notSet": "Not set"
+      },
+      "contactInfo": {
+        "title": "Contact info",
+        "phoneNumber": "Phone number",
+        "addPhoneNumber": "Add phone number",
+        "email": "البريد الإلكتروني",
+        "verified": "Verified",
+        "manage": "Manage",
+        "verify": "Verify",
+        "needToChange": "Need to change confirmed data?",
+        "contactSupport": "Contact support"
+      },
+      "security": {
+        "title": "Security",
+        "password": "كلمة المرور",
+        "passwordHelper": "Tap to update password securely",
+        "change": "Change"
+      },
+      "otherSettings": {
+        "title": "Other settings",
+        "language": "اللغة",
+        "languageDescription": "Change app language",
+        "activeSessions": "Active sessions",
+        "logOutOtherDevices": "Log out on other devices",
+        "end": "End"
+      },
+      "logOut": "Log out",
+      "dialogs": {
+        "changePassword": {
+          "title": "Change password",
+          "description": "Update your password and we'll sign you out of other devices.",
+          "currentPassword": "Current password",
+          "newPassword": "New password",
+          "confirmPassword": "Confirm password",
+          "saving": "Saving...",
+          "savePassword": "Save password"
+        },
+        "profile": {
+          "saving": "Saving..."
+        },
+        "emailVerification": {
+          "title": "Email verification",
+          "description": "We'll send a six-digit code to {email}.",
+          "enterCode": "Enter the verification code sent to your email.",
+          "verificationCode": "Verification code",
+          "confirmEmail": "Confirm email",
+          "resendCode": "Resend code"
+        },
+        "phoneVerification": {
+          "managePhoneNumber": "Manage phone number",
+          "verifyPhoneNumber": "Verify phone number",
+          "description": "Enter your number and the OTP we send via SMS.",
+          "phoneNumber": "Phone number",
+          "oneTimeCode": "One-time code",
+          "verifyNumber": "Verify number",
+          "resendSMS": "Resend SMS"
+        }
+      }
+    },
+    "language": {
+      "pageTitle": "Language Settings",
+      "header": {
+        "category": "Preferences",
+        "title": "اللغة",
+        "description": "Choose your preferred language for the app interface."
+      },
+      "selectLanguage": "Select Language",
+      "active": "نشط",
+      "info": {
+        "title": "Language Preference",
+        "description": "Your language preference will be saved and applied across all pages. The app will refresh to apply the changes."
+      }
+    },
+    "offers": {
+      "pageTitle": "Exclusive Offers",
+      "header": {
+        "title": "Exclusive Offers",
+        "description": "Claim amazing bonuses and rewards"
+      },
+      "stats": {
+        "activeOffers": "Active Offers",
+        "categories": "Categories",
+        "available": "Available"
+      },
+      "categories": {
+        "all": "All Offers",
+        "welcome": "مرحباً",
+        "deposit": "إيداع",
+        "vip": "VIP",
+        "special": "Special"
+      },
+      "offer": {
+        "bonus": "Bonus",
+        "bonusAmount": "Bonus Amount",
+        "upTo": "Up to",
+        "minDeposit": "Min Deposit",
+        "maxBonus": "Max Bonus",
+        "claimOffer": "Claim Offer",
+        "termsApply": "Terms & Conditions apply",
+        "expires": "Expires",
+        "ongoing": "Ongoing",
+        "highlight": "Highlight"
+      },
+      "importantNotice": {
+        "title": "Important Notice",
+        "point1": "All bonuses are subject to terms and conditions",
+        "point2": "One offer per person, per household",
+        "point3": "Wagering requirements may apply",
+        "point4": "Please gamble responsibly"
+      },
+      "noOffers": {
+        "title": "No Offers Available",
+        "description": "Check back later for new promotions and bonuses!"
+      },
+      "carousel": {
+        "previousSlide": "الشريحة السابقة",
+        "nextSlide": "الشريحة التالية",
+        "goToSlide": "Go to slide {index}"
+      }
+    },
+    "menu": {
+      "profile": {
+        "title": "الملف الشخصي",
+        "description": "Edit your personal information"
+      },
+      "settings": {
+        "title": "الإعدادات",
+        "description": "App preferences and security"
+      },
+      "transactionHistory": {
+        "title": "Transaction History",
+        "description": "Your wallet transactions",
+        "pageTitle": "Transaction History",
+        "filterByStatus": "Filter by status & type",
+        "reset": "Reset",
+        "filters": {
+          "status": {
+            "all": "الكل",
+            "pending": "قيد الانتظار",
+            "success": "نجح",
+            "failed": "فشل"
+          },
+          "type": {
+            "deposits": "Deposits",
+            "withdrawals": "Withdrawals",
+            "bonuses": "Bonuses"
+          }
+        },
+        "card": {
+          "viewDetails": "عرض التفاصيل",
+          "hideDetails": "Hide details",
+          "copyTrxId": "Copy trx id"
+        },
+        "details": {
+          "trxId": "Trx ID",
+          "providerId": "Provider ID",
+          "reference": "Reference",
+          "channel": "Channel",
+          "netAmount": "Net amount",
+          "balanceAfter": "Balance after",
+          "description": "Description"
+        },
+        "status": {
+          "success": "نجح",
+          "pending": "قيد الانتظار",
+          "failed": "فشل",
+          "cancelled": "ملغي",
+          "reversed": "Reversed"
+        },
+        "types": {
+          "deposit": "إيداع",
+          "withdrawal": "Withdrawal",
+          "bonus": "Bonus",
+          "win": "Win",
+          "bet": "Bet",
+          "refund": "Refund",
+          "rollback": "Rollback"
+        },
+        "empty": {
+          "noTransactions": "No transactions yet",
+          "noTransactionsDesc": "Your transactions will appear here once you make your first deposit",
+          "noTransactionsFound": "No transactions found",
+          "tryAdjusting": "Try adjusting your search or filter criteria",
+          "makeFirstDeposit": "Make First Deposit"
+        },
+        "errors": {
+          "somethingWentWrong": "Something went wrong while loading transactions."
+        }
+      },
+      "betHistory": {
+        "title": "Bet History",
+        "description": "View all placed bets",
+        "pageTitle": "Bet History",
+        "filterResults": "Filter results",
+        "filters": {
+          "all": "الكل",
+          "bets": "Bets",
+          "wins": "Wins",
+          "refunds": "Refunds"
+        },
+        "empty": {
+          "title": "No bets found",
+          "description": "Start playing to see your betting history here."
+        },
+        "details": {
+          "description": "Description",
+          "game": "Game",
+          "round": "Round",
+          "provider": "Provider"
+        },
+        "messages": {
+          "refunded": "Refunded back to your wallet",
+          "winnings": "Congratulations! Winnings credited.",
+          "failedToLoad": "Failed to load bet history.",
+          "somethingWentWrong": "Something went wrong while loading bet history."
+        },
+        "status": {
+          "bet": "Bet",
+          "win": "Win",
+          "refund": "Refund",
+          "rollback": "Rollback"
+        }
+      },
+      "turnover": {
+        "title": "Turnover",
+        "description": "Your turnover stats"
+      },
+      "bonuses": {
+        "title": "Bonuses",
+        "description": "Your earned bonuses"
+      },
+      "referEarn": {
+        "title": "أحال واكسب",
+        "description": "Earn credit by inviting friends"
+      },
+      "liveChatSupport": {
+        "title": "Live Chat & Support",
+        "description": "24/7 live support",
+        "pageTitle": "Live Chat Support",
+        "pageSubtitle": "We're here to help you 24/7",
+        "pageDescription": "Chat window will open automatically. Start a conversation with our support team."
+      },
+      "favorites": {
+        "title": "Favorites",
+        "description": "Your saved games"
+      },
+      "responsibleGaming": {
+        "title": "المقامرة المسؤولة",
+        "description": "Set limits & controls"
+      },
+      "helpCenter": {
+        "title": "Help Center",
+        "description": "Help, guides & answers"
+      },
+      "deposit": "إيداع",
+      "withdraw": "سحب",
+      "signOut": "تسجيل الخروج"
+    }
+  },
+  "help_center": {
+    "Getting Started": [
+      {
+        "question": "What is Betheven?",
+        "answer": "Betheven is an online betting platform offering sports betting, casino games, live games, and other entertainment products."
+      },
+      {
+        "question": "How do I create an account on Betheven?",
+        "answer": "Click the 'Sign Up' button on the homepage, fill in your basic details, verify your information, and complete registration."
+      },
+      {
+        "question": "Is Betheven available on mobile?",
+        "answer": "Yes, you can access Betheven through any mobile browser. A mobile app may also be available depending on your region."
+      }
+    ],
+    "Registration and Login": [
+      {
+        "question": "How do I register a new account?",
+        "answer": "Provide your email, phone number, password, and any required ID information. Agree to the terms and submit the form."
+      },
+      {
+        "question": "I forgot my password. What should I do?",
+        "answer": "Use the 'Forgot Password' option and follow the instructions sent to your email or phone."
+      },
+      {
+        "question": "Why can't I log in?",
+        "answer": "Check if your login details are correct. If the issue persists, your account may be suspended or require verification."
+      }
+    ],
+    "Depositing": [
+      {
+        "question": "How do I deposit funds?",
+        "answer": "Go to the 'Wallet' or 'Deposit' section, select your preferred payment method, enter the amount, and confirm."
+      },
+      {
+        "question": "What payment methods does Betheven accept?",
+        "answer": "We support bank transfers, mobile money, cryptocurrency, and other regional payment options."
+      },
+      {
+        "question": "My deposit has not arrived. What should I do?",
+        "answer": "Check your transaction status. If delayed, contact support with proof of payment."
+      },
+      {
+        "question": "Why was my deposit declined?",
+        "answer": "There are several possible reasons: your payment method may not support online gaming transactions; the payment details may be incorrect; your account may require verification; you may have exceeded deposit limits or the transfer may have failed due to technical or network issues."
+      },
+      {
+        "question": "Is there a minimum deposit amount?",
+        "answer": "Yes. Most payment methods have a minimum deposit amount that can depend on your region or the method you choose. Please check the 'Deposit' page or your payment method’s terms for the exact minimum."
+      },
+      {
+        "question": "Can I use more than one payment method for deposits?",
+        "answer": "Yes. You may use multiple deposit methods (for example cards, mobile money, bank transfer), provided they are registered in your name and verified. Some methods may be restricted by region."
+      },
+      {
+        "question": "How long does my deposit take to reflect in my account?",
+        "answer": "Deposits via mobile money or e-wallets are often processed instantly. Other methods may take a few minutes to a few hours depending on verification, your bank, or regional conditions. If it’s been more than 30 minutes, contact support with your transaction details."
+      },
+      {
+        "question": "Are there fees for depositing?",
+        "answer": "Some payment methods may charge a fee, either from your payment provider or from the platform. Always check the payment method details to know if any fee applies."
+      },
+      {
+        "question": "What happens if I send money to the wrong account number or reference?",
+        "answer": "If you use the wrong account number, agent number, or reference, your transaction may be delayed or rejected. You should keep your payment receipt or screenshot, provide correct details to support, and wait while the issue is resolved."
+      }
+    ],
+    "Account Dashboard": [
+      {
+        "question": "What can I do in my dashboard?",
+        "answer": "You can view your balance, track bets, update profile details, check bonuses, and manage security settings."
+      },
+      {
+        "question": "How can I update my personal information?",
+        "answer": "Go to 'Profile Settings' and update the available fields. Some details may require verification."
+      }
+    ],
+    "Casino": [
+      {
+        "question": "What casino games are available?",
+        "answer": "Betheven offers slots, live casino tables, roulette, blackjack, crash games, and more."
+      },
+      {
+        "question": "Are the casino games fair?",
+        "answer": "Yes, games are provided by certified developers and use RNG technology to ensure fairness."
+      }
+    ],
+    "Bonuses and Referrals": [
+      {
+        "question": "How do I claim a bonus?",
+        "answer": "Visit the 'Bonuses' section, select the offer you want, and follow the instructions."
+      },
+      {
+        "question": "How does the referral program work?",
+        "answer": "Share your referral link. When users register and play using your link, you earn rewards based on their activity."
+      },
+      {
+        "question": "Why didn't I receive my bonus?",
+        "answer": "Ensure you met all bonus requirements such as minimum deposit or wagering rules."
+      }
+    ],
+    "Sports Betting": [
+      {
+        "question": "How do I place a sports bet?",
+        "answer": "Choose a sport, select a match, pick your odds, enter your stake, and confirm your bet."
+      },
+      {
+        "question": "What is live betting?",
+        "answer": "Live betting allows you to place bets on matches while they are happening in real time."
+      },
+      {
+        "question": "What are betting odds?",
+        "answer": "Odds represent the probability of an outcome and determine how much you can win."
+      }
+    ],
+    "Other Games and Products": [
+      {
+        "question": "What other games does Betheven provide?",
+        "answer": "In addition to sports and casino, we offer virtual games, esports, crash games, aviator, and other instant win products."
+      },
+      {
+        "question": "Are these games available 24/7?",
+        "answer": "Yes, most virtual and instant games are available at all times."
+      }
+    ],
+    "Withdraw": [
+      {
+        "question": "How do I withdraw my funds?",
+        "answer": "Go to the 'Withdraw' section, select a payment method, enter the amount, and submit your request."
+      },
+      {
+        "question": "How long do withdrawals take?",
+        "answer": "Withdrawal times vary depending on your payment method and verification status."
+      },
+      {
+        "question": "Why was my withdrawal declined?",
+        "answer": "Common reasons include incomplete verification, bonus wagering requirements, or incorrect payment details."
+      }
+    ],
+    "General Questions": [
+      {
+        "question": "Is Betheven safe?",
+        "answer": "Yes, Betheven uses secure encryption and follows industry standards to protect your data and funds."
+      },
+      {
+        "question": "How can I contact support?",
+        "answer": "You can reach us through live chat, email, or the support ticket system."
+      },
+      {
+        "question": "Does Betheven have responsible gaming tools?",
+        "answer": "Yes, we offer deposit limits, self-exclusion options, and activity control features."
+      }
+    ]
+  },
+  "Depositing Methods": {
+    "bKash": [
+      {
+        "question": "How do I deposit using bKash?",
+        "answer": "Go to the Deposit section on Betheven, select bKash as your payment method, enter the amount, and you will receive a bKash number. Send the exact amount to that number using 'Send Money'. After payment, submit the Transaction ID to confirm your deposit."
+      },
+      {
+        "question": "Is there any charge for bKash deposits?",
+        "answer": "Yes, standard bKash send money fees may apply depending on your amount."
+      },
+      {
+        "question": "How long does a bKash deposit take?",
+        "answer": "Deposits are usually processed instantly, but may take up to a few minutes during busy times."
+      }
+    ],
+    "Nagad": [
+      {
+        "question": "How do I deposit using Nagad?",
+        "answer": "Open the Deposit page on Betheven, choose Nagad, enter your deposit amount, and send the payment to the provided Nagad number using the ‘Send Money’ option. Enter your Transaction ID to confirm the deposit."
+      },
+      {
+        "question": "Do Nagad deposits require a Transaction ID?",
+        "answer": "Yes, you must enter your correct Transaction ID for fast and successful verification."
+      },
+      {
+        "question": "How long does a Nagad deposit take?",
+        "answer": "Nagad deposits are typically confirmed within 1–3 minutes."
+      }
+    ],
+    "Rocket": [
+      {
+        "question": "How do I deposit using Rocket?",
+        "answer": "Go to the Betheven Deposit section, choose Rocket, enter your deposit amount, and you will be shown a Rocket account number. Use the 'Send Money' or 'Cash Out' feature from your Rocket app or dial *322#. After sending the amount, submit your Transaction ID."
+      },
+      {
+        "question": "Do I need an agent number for Rocket deposits?",
+        "answer": "Betheven will provide the correct personal or agent Rocket number during the deposit process. Use only that number."
+      },
+      {
+        "question": "How long do Rocket deposits take?",
+        "answer": "Rocket deposits typically take 1–5 minutes depending on network conditions."
+      }
+    ],
+    "Upay": [
+      {
+        "question": "How do I deposit using Upay?",
+        "answer": "Go to the Deposit page, select Upay as your payment method, enter your amount, and send the money to the provided Upay number using the Upay app. After sending the funds, submit your Transaction ID for confirmation."
+      },
+      {
+        "question": "Are Upay deposits instant?",
+        "answer": "Yes, Upay deposits are usually instant, but may take up to 2 minutes during high traffic."
+      },
+      {
+        "question": "Is there any fee for Upay deposits?",
+        "answer": "Upay may charge a small transaction fee depending on the amount you deposit."
+      }
+    ]
+  }
+}

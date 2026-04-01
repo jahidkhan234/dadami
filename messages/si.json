@@ -1,0 +1,1497 @@
+{
+  "TabTitles": {
+    "home": "මුල් පිටුව",
+    "casino": "කැසිනෝ",
+    "profile": "පැතිකඩ",
+    "settings": "සැකසීම්"
+  },
+  "bottomNavigation": {
+    "home": "මුල් පිටුව",
+    "sports": "ක්‍රීඩා",
+    "myBets": "මගේ බෙට්ස්",
+    "casino": "කැසිනෝ",
+    "menu": "මෙනුව"
+  },
+  "Home": {
+    "title1": "Bet Heven වෙත සාදරයෙන් පිළිගනිමු",
+    "description": "මෙය වෙබ් යෙදුම සඳහා ප්ලේස්හෝල්ඩරයකි. ඔබට ඔබේ අන්තර්ගතය මෙහි එකතු කළ හැකිය.",
+    "login": "ඇතුළු වීමට යන්න",
+    "register": "ලියාපදිංචි වීමට යන්න",
+    "forgotPassword": "මුරපදය අමතකයි වෙත යන්න",
+    "resetPassword": "මුරපදය යළි සැකසීමට යන්න",
+    "verifyEmail": "ඊමේල් සත්‍යාපනයට යන්න",
+    "verifyPhone": "දුරකථනය සත්‍යාපනයට යන්න",
+    "sessionTitle": "සැසි තොරතුරු",
+    "sessionDescription": "මෙය සැසි තොරතුරු සඳහා ප්ලේස්හෝල්ඩරයකි. ඔබට ඔබේ අන්තර්ගතය මෙහි එකතු කළ හැකිය."
+  },
+  "BettingHomePage": {
+    "auth": {
+      "login": {
+        "title": "ඔබේ ගිණුමට ඇතුළු වන්න",
+        "subtitle": "නැවත සාදරයෙන් පිළිගනිමු, කරුණාකර ඇතුළු වීමට යන්න",
+        "formTitle": "ඇතුළු වීමේ තොරතුරු",
+        "username": "පරිශීලක නාමය",
+        "usernamePlaceholder": "ඔබේ පරිශීලක නාමය ඇතුළු කරන්න",
+        "password": "මුරපදය",
+        "passwordPlaceholder": "ඔබේ මුරපදය ඇතුළු කරන්න",
+        "forgotPassword": "මුරපදය අමතකද?",
+        "logIn": "ඇතුළු වන්න",
+        "loggingIn": "ඇතුළු වෙමින්...",
+        "noAccount": "ගිණුමක් නැතද?",
+        "signUp": "ලියාපදිංචි වන්න",
+        "success": "සාර්ථකව ඇතුළු විය",
+        "errors": {
+          "incorrectPassword": "මෙම මුරපදය වැරදිය",
+          "userNotFound": "මෙම පරිශීලක නාමය සමඟ පරිශීලකයෙකු හමු නොවීය"
+        }
+      },
+      "register": {
+        "title": "ඔබේ ගිණුම සාදන්න",
+        "subtitle": "මිලියන ගණනක පරිශීලකයන් සමඟ එක්වී අදම ඔබේ ගමන ආරම්භ කරන්න",
+        "benefits": {
+          "welcomeBonus": "සාදරයෙන් පිළිගැනීමේ ප්‍රසාදය",
+          "secure": "ආරක්ෂිත හා සුරක්ෂිත",
+          "support": "24/7 සහාය"
+        },
+        "form": {
+          "referralBonusActive": "යොමු කිරීමේ ප්‍රසාදය සක්‍රියයි!",
+          "promoCodeActive": "ප්‍රවර්ධන කේතය සක්‍රියයි!",
+          "code": "කේතය",
+          "bonus": "+ප්‍රසාදය",
+          "active": "සක්‍රිය",
+          "currency": "මුදල්",
+          "personalInformation": "පුද්ගලික තොරතුරු",
+          "fullName": "සම්පූර්ණ නම",
+          "fullNamePlaceholder": "ඔබේ සම්පූර්ණ නම ඇතුළු කරන්න",
+          "emailAddress": "ඊමේල් ලිපිනය",
+          "emailPlaceholder": "your.email@example.com",
+          "phoneNumber": "දුරකථන අංකය",
+          "phonePlaceholder": "ඔබේ දුරකථන අංකය ඇතුළු කරන්න",
+          "accountCredentials": "ගිණුම් අක්තපත්‍ර",
+          "username": "පරිශීලක නාමය",
+          "usernamePlaceholder": "අද්විතීය පරිශීලක නාමයක් තෝරන්න",
+          "password": "මුරපදය",
+          "passwordPlaceholder": "ශක්තිමත් මුරපදයක් සාදන්න",
+          "passwordRequirement": "විශාල අකුරු, කුඩා අකුරු සහ අංකයක් අඩංගු විය යුතුය",
+          "promoCodeOptional": "ප්‍රවර්ධන කේතය (විකල්ප)",
+          "promoCode": "ප්‍රවර්ධන කේතය",
+          "promoCodePlaceholder": "ප්‍රවර්ධන කේතය ඇතුළු කරන්න",
+          "enterCode": "කේතය ඇතුළු කරන්න",
+          "newCode": "නව කේතය",
+          "loading": "පූරණය වෙමින්...",
+          "creatingAccount": "ගිණුම සාදමින්...",
+          "createAccount": "ගිණුම සාදන්න",
+          "alreadyHaveAccount": "දැනටමත් ගිණුමක් තිබේද?",
+          "signIn": "ඇතුළු වන්න",
+          "agreeToTerms": "ගිණුමක් සාදන මගින්, ඔබ අපගේ",
+          "terms": "කොන්දේසි",
+          "and": "සහ",
+          "privacyPolicy": "රහස්‍යතා ප්‍රතිපත්තිය",
+          "checkingAvailability": "ලබා ගත හැකි බව පරීක්ෂා කරමින්...",
+          "usernameAvailable": "පරිශීලක නාමය ලබා ගත හැකිය",
+          "validatingPromo": "ප්‍රවර්ධන කේතය වලංගු කරමින්...",
+          "validPromoCode": "වලංගු ප්‍රවර්ධන කේතය",
+          "discount": "වට්ටම",
+          "success": {
+            "accountCreated": "ගිණුම සාර්ථකව සාදන ලදී",
+            "signedIn": "සාර්ථකව ඇතුළු විය"
+          },
+          "errors": {
+            "usernameTaken": "පරිශීලක නාමය දැනටමත් ගෙන ඇත",
+            "invalidPromoCode": "වලංගු නොවන ප්‍රවර්ධන කේතය",
+            "pleaseEnterValidPromo": "කරුණාකර වලංගු ප්‍රවර්ධන කේතයක් ඇතුළු කරන්න",
+            "captchaMismatch": "සත්‍යාපන කේතය නොගැලපේ",
+            "registrationFailed": "ලියාපදිංචි වීම අසාර්ථක විය. කරුණාකර නැවත උත්සාහ කරන්න.",
+            "failedToSignIn": "ලියාපදිංචි වීමෙන් පසු ඇතුළු වීම අසාර්ථක විය",
+            "unexpectedResponse": "සේවාදායකයෙන් අනපේක්ෂිත ප්‍රතිචාරයක්. කරුණාකර නැවත උත්සාහ කරන්න.",
+            "networkError": "ජාල දෝෂයක්. කරුණාකර ඔබේ සම්බන්ධතාවය පරීක්ෂා කර නැවත උත්සාහ කරන්න.",
+            "failedToValidatePromo": "ප්‍රවර්ධන කේතය වලංගු කිරීම අසාර්ථක විය"
+          }
+        }
+      },
+      "forgotPassword": {
+        "title": "මුරපදය අමතකද",
+        "subtitle": "ඔබේ මුරපදය යළි සැකසීමට ඔබේ නිවැරදි ඊමේල් සහ පරිශීලක නාමය ඇතුළු කරන්න.",
+        "secure": "ආරක්ෂිත හා සුරක්ෂිත",
+        "support": "24/7 සහාය",
+        "form": {
+          "compareDetails": "තොරතුරු සංසන්දනය කරන්න",
+          "username": "පරිශීලක නාමය",
+          "usernamePlaceholder": "ඔබේ පරිශීලක නාමය ඇතුළු කරන්න",
+          "email": "ඊමේල්",
+          "emailPlaceholder": "ඔබේ ඊමේල් ඇතුළු කරන්න",
+          "submit": "තොරතුරු සංසන්දනය කරන්න",
+          "submitting": "ඉදිරිපත් කරමින්...",
+          "errors": {
+            "failedToSendOTP": "OTP යැවීම අසාර්ථක විය",
+            "invalidCredentials": "වලංගු නොවන අක්තපත්‍ර"
+          }
+        }
+      },
+      "otp": {
+        "title": "මුරපදය යළි සැකසීමට OTP සපයන්න",
+        "subtitle": "නැවත සාදරයෙන් පිළිගනිමු, කරුණාකර ඔබේ ඊමේල් වෙත යවන ලද OTP ඇතුළු කරන්න",
+        "secureOTP": "ආරක්ෂිත OTP",
+        "sendOTP": "OTP යවන්න",
+        "sending": "OTP යවමින්...",
+        "resendOTP": "OTP නැවත යවන්න",
+        "waitTime": "OTP ඇතුළු කිරීමට පෙර කරුණාකර රැඳී සිටින්න:",
+        "expired": "OTP කල් ඉකුත් විය. කරුණාකර නැවත යවන්න.",
+        "emailSentTo": "ඊමේල් යවන ලද්දේ:",
+        "verifying": "OTP සත්‍යාපනය කරමින්...",
+        "errors": {
+          "invalidRequest": "වලංගු නොවන ඉල්ලීම",
+          "invalidOTP": "වලංගු නොවන OTP",
+          "tokenNotReceived": "සත්‍යාපන ටෝකනය ලැබුණේ නැත"
+        }
+      },
+      "resetPassword": {
+        "title": "නව මුරපදයක් සාදන්න",
+        "subtitle": "ඔබේ ගිණුම නැවත ලබා ගැනීමට නව මුරපදයක් සාදන්න.",
+        "ensureRequirements": "අවශ්‍යතා සහතික කරන්න",
+        "verifyingToken": "යළි සැකසීමේ ටෝකනය සත්‍යාපනය කරමින්...",
+        "form": {
+          "newPassword": "නව මුරපදය",
+          "newPasswordPlaceholder": "ඔබේ මුරපදය ඇතුළු කරන්න",
+          "confirmPassword": "මුරපදය තහවුරු කරන්න",
+          "confirmPasswordPlaceholder": "ඔබේ මුරපදය නැවත ටයිප් කරන්න",
+          "passwordsMatched": "මුරපද සමගනයි!",
+          "resetPassword": "මුරපදය යළි සැකසීම",
+          "resetting": "යළි සැකසීම...",
+          "errors": {
+            "passwordsDoNotMatch": "මුරපද නොගැලපේ",
+            "invalidResetLink": "වලංගු නොවන යළි සැකසීමේ සබැඳිය. කරුණාකර නව මුරපදය යළි සැකසීමක් ඉල්ලන්න.",
+            "invalidOrExpiredToken": "වලංගු නොවන හෝ කල් ඉකුත් වූ යළි සැකසීමේ ටෝකනය",
+            "failedToVerifyToken": "යළි සැකසීමේ ටෝකනය සත්‍යාපනය කිරීම අසාර්ථක විය. කරුණාකර නැවත උත්සාහ කරන්න.",
+            "failedToReset": "මුරපදය යළි සැකසීම අසාර්ථක විය. කරුණාකර නැවත උත්සාහ කරන්න.",
+            "errorResetting": "මුරපදය යළි සැකසීමේ දෝෂය"
+          },
+          "requestNewReset": "නව මුරපදය යළි සැකසීමක් ඉල්ලන්න"
+        }
+      }
+    },
+    "football": "පාපන්දු",
+    "cricket": "ක්‍රිකට්",
+    "tennis": "ටෙනිස්",
+    "basketball": "පැසිපන්දු",
+    "baseball": "බේස්බෝල්",
+    "hockey": "හොකී",
+    "volleyball": "වොලිබෝල්",
+    "esports": "ඊ-ක්‍රීඩා",
+    "olympics": "ඔලිම්පික්",
+    "specials": "විශේෂ",
+    "sports": "ක්‍රීඩා",
+    "live": "සජීවී",
+    "casino": "කැසිනෝ",
+    "liveCasino": "සජීවී කැසිනෝ",
+    "promotions": "ප්‍රවර්ධන",
+    "liveTitle": "සජීවී",
+    "game1": {
+      "title": "UEFA Champions League English",
+      "team1": "Manchester City",
+      "team2": "Bayern Munich"
+    },
+    "game2": {
+      "title": "ATP Tour",
+      "player1": "Herbert A.",
+      "player2": "Zverev A."
+    },
+    "popularSlots": "ජනප්‍රිය ස්ලොට්",
+    "footer": {
+      "premierExperience": "ප්‍රමුඛතම මාර්ගගත ක්‍රීඩා අත්දැකීමක් සපයයි.",
+      "licensed": "BetHeven බලපත්‍රලත් හා නියාමනය කරනු ලැබේ.",
+      "settings": "සැකසීම්",
+      "languages": "භාෂාව",
+      "support": "සහාය",
+      "contactUs": "අප අමතන්න",
+      "responsibleGaming": "වගකීම් සහිත සූරාකෑම",
+      "legal": "නීතිමය",
+      "terms": "සේවා කොන්දේසි",
+      "privacy": "රහස්‍යතා ප්‍රතිපත්තිය",
+      "playResponsibly": "වගකීම් සහිතව ක්‍රීඩා කරන්න.",
+      "addictive": "සූරාකෑම අභිබවා යා හැකිය.",
+      "copyright": "| BetHeven | සියලුම හිමිකම් ඇවිරිණි.",
+      "socialSupport": "සමාජ හා සහාය",
+      "stayConnected": "සම්බන්ධව සිටින්න සහ ආරක්ෂිතව සිටින්න",
+      "trustProcess": "ක්‍රියාවලිය විශ්වාස කරන්න"
+    },
+    "locale": {
+      "en": "🇺🇸 English",
+      "bn": "🇧🇩 Bangla",
+      "hi": "🇮🇳 Hindi",
+      "ru": "🇷🇺 Russian",
+      "ne": "🇳🇵 Nepali",
+      "ar": "🇸🇦 Arabic",
+      "si": "🇱🇰 Sinhala"
+    },
+    "header": {
+      "offers": "පිරිනැමීම්",
+      "join": "එක්වන්න",
+      "logIn": "ඇතුළු වන්න"
+    },
+    "mainNavigation": {
+      "allSports": "සියලුම ක්‍රීඩා",
+      "inPlay": "සජීවීව",
+      "casino": "කැසිනෝ"
+    },
+    "mobileMenu": {
+      "sections": {
+        "main": "ප්‍රධාන",
+        "account": "ගිණුම",
+        "more": "තව"
+      },
+      "items": {
+        "sports": "ක්‍රීඩා",
+        "casino": "කැසිනෝ",
+        "referEarn": "යොමු කරන්න සහ උපයන්න",
+        "notifications": "දැනුම්දීම්",
+        "chatSupport": "චැට් හා සහාය",
+        "responsibleGaming": "වගකීම් සහිත ක්‍රීඩා",
+        "settings": "සැකසීම්",
+        "language": "භාෂාව",
+        "offers": "පිරිනැමීම්",
+        "androidIos": "Android / IOS",
+        "affiliate": "Partner Program & Affiliate"
+      },
+      "other": {
+        "welcome": "සාදරයෙන් පිළිගනිමු",
+        "id": "ID:",
+        "launchingGame": "ඔබේ ක්‍රීඩාව ආරම්භ කරමින්...",
+        "openMenu": "මෙනුව විවෘත කරන්න",
+        "mobileMenu": "ජංගම මෙනුව",
+        "deposit": "අරමුදල් තැන්පත් කරන්න",
+        "withdraw": "අරමුදල් එළියට ගන්න",
+        "signOut": "ඉවත් වන්න",
+        "crash": "ක්‍රෑෂ්",
+        "esports": "ඊ-ක්‍රීඩා"
+      },
+      "badges": {
+        "hot": "උණුසුම්",
+        "live": "සජීවී"
+      }
+    },
+    "casinoSearch": {
+      "search": "සොයන්න",
+      "placeholder": "ක්‍රීඩා, සිදුවීම්, හෝ සැපයුම්කරුවන් සොයන්න",
+      "clearSearch": "සෙවීම හිස් කරන්න",
+      "popularNow": "දැන් ජනප්‍රිය",
+      "recentlyPlayed": "මෑතකදී ක්‍රීඩා කළ",
+      "viewAllGames": "සියලුම ක්‍රීඩා බලන්න",
+      "popularCategories": "ජනප්‍රිය කාණ්ඩ",
+      "launchingGame": "ක්‍රීඩාව ආරම්භ කරමින්...",
+      "searching": "සොයමින්...",
+      "unknownProvider": "නොදන්නා සැපයුම්කරු",
+      "noGamesFound": "ක්‍රීඩා හමු නොවීය"
+    },
+    "scrollTabNavigation": {
+      "live": "සජීවී",
+      "topEvents": "ඉහළම සිදුවීම්",
+      "popularGames": "ජනප්‍රිය ක්‍රීඩා",
+      "bethevenExclusive": "බෙත්හෙවන් එක්ස්ක්ලුසිව්",
+      "liveCasino": "සජීවී කැසිනෝ",
+      "slots": "ස්ලොට්",
+      "crash": "ක්‍රෑෂ්",
+      "virtualGames": "අතථ්‍ය ක්‍රීඩා",
+      "tableAndCard": "වගුව සහ කාඩ්",
+      "blackjack": "බ්ලැක්ජැක්",
+      "roulette": "රූලට්",
+      "fishingAndArcade": "මසුන් අල්ලීම සහ ආකේඩ්",
+      "lotteryAndPoker": "ලොට්ටරිය සහ පොකර්",
+      "dragonTigerAndDice": "ඩ්‍රැගන් ටයිගර් සහ දාදු",
+      "others": "වෙනත්",
+      "sicBoAndOthers": "සික් බෝ සහ වෙනත්"
+    },
+    "homePage": {
+      "placeBet": "බෙට් තබන්න",
+      "seeAllLive": "සියලුම සජීවී බලන්න",
+      "popularGames": "ජනප්‍රිය ක්‍රීඩා",
+      "bethevenExclusive": "බෙත්හෙවන් එක්ස්ක්ලුසිව්",
+      "liveCasino": "සජීවී කැසිනෝ",
+      "slots": "ස්ලොට්",
+      "crash": "ක්‍රෑෂ්",
+      "virtualGames": "අතථ්‍ය ක්‍රීඩා",
+      "tableAndCard": "වගුව සහ කාඩ්",
+      "blackjack": "බ්ලැක්ජැක්",
+      "roulette": "රූලට්",
+      "fishingAndArcade": "මසුන් අල්ලීම සහ ආකේඩ්",
+      "lotteryAndPoker": "ලොට්ටරිය සහ පොකර්",
+      "dragonTigerAndDice": "ඩ්‍රැගන් ටයිගර් සහ දාදු",
+      "sicBoAndOthers": "සික් බෝ සහ වෙනත්",
+      "topEvents": "ඉහළම සිදුවීම්"
+    },
+    "gameComponents": {
+      "subtitles": {
+        "dragonTigerAndDice": "වනසතුන්ට මුහුණ දී දාදු ගැල්ලන්න",
+        "lotteryAndPoker": "ඔබේ වාසනාව සහ කුසලතාව පරීක්ෂා කරන්න",
+        "fishingAndArcade": "ආකේඩ් ක්‍රියාවලියට ඇදගන්න",
+        "blackjack": "ක්‍රීඩාවල බ්ලැක්ජැක් වෙත යන්න",
+        "roulette": "විශාල ජයග්‍රහණයක් සඳහා කරකවන්න"
+      },
+      "buttonTexts": {
+        "explore": "ගවේෂණය කරන්න",
+        "viewAll": "සියල්ල බලන්න",
+        "more": "තව",
+        "goToBlackjack": "බ්ලැක්ජැක් වෙත යන්න",
+        "goToHeven": "Heven වෙත යන්න",
+        "heven": "Heven",
+        "goToHevenSubtitle": "ක්‍රීඩාවල heven වෙත යන්න"
+      },
+      "messages": {
+        "launchingGame": "ඔබේ ක්‍රීඩාව ආරම්භ කරමින්...",
+        "syncingFavorites": "ප්‍රියතම එකතු කරමින්…",
+        "pleaseLoginToPlay": "ක්‍රීඩා කිරීම ආරම්භ කිරීමට කරුණාකර ඇතුළු වන්න.",
+        "pleaseLoginToManageFavorites": "ප්‍රියතම කළමනාකරණය කිරීමට කරුණාකර ඇතුළු වන්න.",
+        "unableToFavorite": "මෙම ක්‍රීඩාව ප්‍රියතම කිරීමට නොහැකිය.",
+        "unableToUpdateFavorites": "දැනට ප්‍රියතම යාවත්කාලීන කිරීමට නොහැකිය.",
+        "addedToFavorites": "ප්‍රියතම වෙත එකතු කරන ලදී",
+        "removedFromFavorites": "ප්‍රියතමෙන් ඉවත් කරන ලදී"
+      }
+    },
+    "gamesProvider": {
+      "title": "සැපයුම්කරුවන්",
+      "viewAll": "සියල්ල බලන්න",
+      "noProvidersAvailable": "දැනට සැපයුම්කරුවන් නොමැත.",
+      "provider": "සැපයුම්කරු",
+      "providers": "සැපයුම්කරුවන්"
+    },
+    "casinoPage": {
+      "all": "සියල්ල",
+      "games": "ක්‍රීඩා",
+      "loadingProviders": "සැපයුම්කරුවන් පූරණය වෙමින්...",
+      "failedToLoadProviders": "⚠️ සැපයුම්කරුවන් පූරණය කිරීම අසාර්ථක විය.",
+      "noProvidersAvailable": "සැපයුම්කරුවන් නොමැත.",
+      "myFavorites": "මගේ ප්‍රියතම",
+      "recentlyPlayed": "මෑතකදී ක්‍රීඩා කළ",
+      "gamesCount": "ක්‍රීඩා",
+      "showingGames": "Showing {count} of {total} games",
+      "showingGamesSimple": "Showing {count} games",
+      "noGamesFoundForFilter": "No games found for {filter}. Showing all games instead.",
+      "couldNotRefreshGamesList": "ක්‍රීඩා ලැයිස්තුව නැවුම් කිරීමට නොහැකි විය",
+      "errorOccurred": "දෝෂයක් සිදු විය. කරුණාකර පසුව නැවත උත්සාහ කරන්න හෝ ඔබේ සම්බන්ධතාවය පරීක්ෂා කරන්න.",
+      "somethingWentWrong": "යමක් වැරදී ගියේය",
+      "noGamesFound": "ක්‍රීඩා හමු නොවීය",
+      "unableToLoadGames": "ක්‍රීඩා පූරණය කිරීමට නොහැකිය. කරුණාකර නැවුම් කරන්න හෝ නැවත උත්සාහ කරන්න.",
+      "noGamesMatchFilters": "ඔබේ පෙරහන් හෝ සෙවීමට ගැලපෙන ක්‍රීඩා නොමැත. ඔබේ සෙවීම හෝ පෙරහන් වෙනස් කර නැවත උත්සාහ කරන්න.",
+      "unableToLoadMoreGames": "තවත් ක්‍රීඩා පූරණය කිරීමට නොහැකිය. නැවත උත්සාහ කිරීමට තට්ටු කරන්න.",
+      "loadingMore": "තවත් පූරණය වෙමින්...",
+      "scrollToLoadMore": "තවත් පූරණය කිරීමට අනුචලනය කරන්න",
+      "allCaughtUp": "🎯 ඔබ සියල්ල අල්ලාගෙන ඇත!",
+      "launchingGame": "ක්‍රීඩාව ආරම්භ කරමින්...",
+      "missingGameReference": "ක්‍රීඩා යොමුව නැත.",
+      "mustBeLoggedInToAddFavorites": "ක්‍රීඩා ප්‍රියතම වෙත එකතු කිරීමට ඔබ ඇතුළු විය යුතුය.",
+      "mustBeLoggedInToPlay": "ක්‍රීඩා කිරීමට ඔබ ඇතුළු විය යුතුය.",
+      "removedFromFavorites": "ප්‍රියතමෙන් ඉවත් කරන ලදී",
+      "addedToFavorites": "ප්‍රියතම වෙත එකතු කරන ලදී",
+      "unableToUpdateFavorites": "දැනට ප්‍රියතම යාවත්කාලීන කිරීමට නොහැකිය.",
+      "failedToLoadMoreGames": "තවත් ක්‍රීඩා පූරණය කිරීම අසාර්ථක විය",
+      "noPromotionsAvailable": "දැනට ප්‍රවර්ධන නොමැත.",
+      "specialPromotion": "විශේෂ ප්‍රවර්ධනය",
+      "viewDetails": "විස්තර බලන්න",
+      "previousSlide": "පෙර ස්ලයිඩය",
+      "nextSlide": "ඊළඟ ස්ලයිඩය",
+      "goToSlide": "Go to slide {number}",
+      "clearSearch": "සෙවීම හිස් කරන්න",
+      "searchPlaceholder": "ක්‍රීඩා, සිදුවීම්, හෝ සැපයුම්කරුවන් සොයන්න",
+      "categories": {
+        "popular": "ජනප්‍රිය",
+        "exclusive": "බෙත්හෙවන් එක්ස්ක්ලුසිව්",
+        "virtual": "අතථ්‍ය ක්‍රීඩා",
+        "liveCasino": "සජීවී කැසිනෝ",
+        "slots": "ස්ලොට්",
+        "crash": "ක්‍රෑෂ්",
+        "blackjack": "බ්ලැක්ජැක්",
+        "tableAndCard": "වගුව සහ කාඩ්",
+        "roulette": "රූලට්",
+        "fishingAndArcade": "මසුන් අල්ලීම සහ ආකේඩ්",
+        "lotteryAndPoker": "ලොට්ටරිය සහ පොකර්",
+        "dragonTigerAndDice": "ඩ්‍රැගන් ටයිගර් සහ දාදු",
+        "sicBoAndOthers": "සික් බෝ සහ වෙනත්"
+      }
+    },
+    "notFound": {
+      "pageNotFound": "පිටුව හමු නොවීය",
+      "somethingsMissing": "යමක් අතුරුදහන්",
+      "description": "සමාවන්න, ඔබ සොයන පිටුව නොපවතී හෝ ගෙනයන ලදී.",
+      "goBack": "ආපසු යන්න",
+      "backToHome": "මුල් පිටුවට ආපසු"
+    },
+    "responsibleGaming": {
+      "title": "වගකීම් සහිත ක්‍රීඩා",
+      "heroDescription": "Mega Casino World මෙහි පවතින්නේ විශිෂ්ට හා සතුටුදායක ක්‍රීඩා අත්දැකීමක් සැපයීමට සහ ගැටලු සහගත ක්‍රියාකාරකම් වැළැක්වීමේදී අපගේ වගකීම හඳුනා ගැනීමටයි.",
+      "ourCommitment": {
+        "title": "අපගේ කැපවීම",
+        "description": "අප සියලු ක්‍රීඩකයන්ට පහත සඳහන් කරුණු සැලකිල්ලට ගැනීමට උපදෙස් දෙන අතර, වගකීමකින් තොරව ක්‍රීඩා නොකිරීමට උපදෙස් දෙමු:"
+      },
+      "advice": {
+        "title": "වගකීම් සහිත ක්‍රීඩාව සඳහා උපදෙස්",
+        "subtitle": "අත්‍යවශ්‍ය මාර්ගෝපදේශ",
+        "items": {
+          "playForEntertainment": "විනෝදාංශය සඳහා ක්‍රීඩා කරන්න, මුදල් උපයා ගැනීමට නොවේ.",
+          "avoidChasingLosses": "අලාභයන් පසුපස හඹා යාමෙන් වළකින්න.",
+          "establishLimits": "ඔබටම සීමාවන් ස්ථාපිත කරන්න.",
+          "doNotInterfere": "සූරාකෑම ඔබේ දෛනික වගකීම්වලට බාධා කිරීමට ඉඩ නොදෙන්න.",
+          "neverGambleUnless": "ඔබට අලාභයන් ආවරණය කළ හැකි නම් හැර, කිසි විටෙකත් සූරා නොකෑම.",
+          "takeBreaks": "විවේක ගන්න."
+        }
+      },
+      "selfAssessment": {
+        "title": "ස්වයං තක්සේරුවේ ප්‍රශ්න",
+        "subtitle": "බොහෝ පිළිතුරු \"ඔව්\" නම් ක්‍රියා කරන්න",
+        "description": "පහත ප්‍රශ්න බලන්න. ඒවායින් බහුතරයකට ඔබේ පිළිතුර \"ඔව්\" නම්, සූරාකෑම ඔබේ ජීවිතයට ඍණාත්මකව බලපානවා වැළැක්වීමට ක්‍රියා කිරීමට අප උපදෙස් දෙමු:",
+        "questions": {
+          "affectWork": "සූරාකෑම ඔබේ වැඩට බලපානවාද?",
+          "causedArguments": "සූරාකෑම පවුලේ/මිතුරන් සමඟ තර්ජන ඇති කර තිබේද?",
+          "returnToWinBack": "ඔබ සැමවිටම ඔබේ අලාභයන් ආපසු ලබා ගැනීමට ආපසු එනවාද?",
+          "borrowedMoney": "සූරාකෑම සඳහා මුදල් ණයට ගෙන තිබේද?",
+          "sourceOfIncome": "ඔබ සූරාකෑම ආදායම් මූලාශ්‍රයක් ලෙස දකිනවාද?",
+          "difficultToLimit": "ඔබේ සූරාකෑම සීමා කිරීම අපහසු යැයි හඳුනා ගන්නවාද?"
+        }
+      },
+      "whatToDo": {
+        "title": "කුමක් කළ යුතුද?",
+        "subtitle": "උදව් හා සහාය ලබා ගන්න",
+        "description": "සූරාකෑමේ ගැටලු සමඟ සටන් කරන අයට උදව් කිරීමට කැපවූ සුප්‍රසිද්ධ සංවිධාන පහත දැක්වේ, ඕනෑම වේලාවක සම්බන්ධ විය හැකිය:",
+        "organizations": {
+          "gamblersAnonymous": {
+            "name": "Gamblers Anonymous",
+            "description": "ඔවුන්ගේ අත්දැකීම්, ශක්තිය සහ බලාපොරොත්තු එකිනෙකා සමඟ බෙදාගන්නා පිරිමි සහ ගැහැණු සමාජයකි."
+          },
+          "gamblingTherapy": {
+            "name": "Gambling Therapy",
+            "description": "ගැටලු සහිත සූරාකෑමෙන් පීඩාවට පත් ඕනෑම කෙනෙකුට සහාය සහ උපදෙස් ලබා දෙන ගෝලීය සේවාවකි."
+          },
+          "gamCare": {
+            "name": "GamCare",
+            "description": "ගැටලු සහිත සූරාකෑම වැළැක්වීම සහ ප්‍රතිකාර කිරීම සඳහා සහාය, උපදෙස් සහ නොමිලේ උපදේශන සැපයීමේ ප්‍රමුඛ සැපයුම්කරුවෙකි."
+          }
+        }
+      },
+      "howWeCanHelp": {
+        "title": "අපට කෙසේ උදව් කළ හැකිද?",
+        "subtitle": "ස්වයං-ව්‍යාජනය සහ සහාය",
+        "description": "ඔවුන්ගේ සූරාකෑමේ හැසිරීම ගැන කණ්ඩායම් වන සියලු ක්‍රීඩකයන්ට ඔවුන්ගේ ක්‍රීඩා ගිණුමෙන් තමන්වම බැහැර කර විවේකයක් ගැනීමට අප උපදෙස් දෙමු. ස්වයං-ව්‍යාජනය ඔබේ ගිණුම අවම වශයෙන් මාස 6ක් අගුළු දමනු ඇති අතර ප්‍රවර්ධන ද්‍රව්‍ය යවනු නොලැබේ.",
+        "contactSupport": "මෙය ඉල්ලීමට ඕනෑම වේලාවක අපගේ අත්දැකීම් සහිත ගනුදෙනුකරු සහාය කණ්ඩායම සම්බන්ධ වන්න, ඔවුන් කරුණාවෙන් ඔබට උදව් කරනු ඇත.",
+        "coolingOffPeriod": "දින 7ක සිසිලන කාලයක් ද ලබා ගත හැකිය.",
+        "contactOtherSites": "ඔබට ගිණුමක් ඇති අනෙකුත් සියලුම සූරාකෑම් වෙබ් අඩවි සම්බන්ධ වී එහිදී ස්වයං-ව්‍යාජනය ද ඉල්ලන ලෙස අප නිර්දේශ කරමු."
+      },
+      "underageGambling": {
+        "title": "වයසට අඩු සූරාකෑම",
+        "subtitle": "වයස් සීමාවන් සහ ආරක්ෂාව",
+        "description": "Site Name හි ක්‍රීඩා කිරීමට ක්‍රීඩකයන් ඔවුන්ගේ නීතිමය අධිකරණයේ නීත්‍යානුකූල සූරාකෑමේ වයස (අවම වශයෙන් 18+) විය යුතුය. ඔවුන් වාසය කරන සහ ක්‍රීඩා කරන ස්ථානයේ වයස් සීමාව දැන සිටීම සහ Site Name හි ගිණුමක් සාදන විට ඔවුන්ගේ නීත්‍යානුකූලත්වය තහවුරු කිරීම ඔවුන්ගේ වගකීමකි.",
+        "adviseParents": "අප දෙමාපියන්ට පහත සඳහන් කරුණු කිරීමට ද උපදෙස් දෙමු:",
+        "tips": {
+          "passwordProtect": "පරිගණක, ජංගම දුරකථන සහ/හෝ ටැබ්ලට් මුරපද ආරක්ෂා කරන්න.",
+          "doNotLeaveDevice": "ඔබේ ගිණුමට ඇතුළු වී සිටින විට උපාංගය නිරීක්ෂණයකින් තොරව තබන්න එපා.",
+          "makeSureDetails": "සියලුම ගිණුම් තොරතුරු සහ ණය පත ළමුන්ට ප්‍රවේශ විය නොහැකි බව සහතික කරන්න.",
+          "doNotSavePasswords": "ඔබේ පරිගණකයේ මුරපද සුරැකීම නොකරන්න, ඒවා ලියා ගෙන ළඟට නොලැබෙන ස්ථානයක තබන්න.",
+          "downloadFiltering": "අඳුරු අයට අනුචිත වෙබ් අඩවි වලට ප්‍රවේශ වීම වැළැක්වීමට පෙරහන මෘදුකාංග (උදා: Net Nanny) බාගත කරන්න."
+        }
+      },
+      "importantReminder": {
+        "title": "වැදගත් මතකය",
+        "description": "සූරාකෑම විනෝදජනක හා විනෝදාත්මක විය යුතුය. සූරාකෑම ගැටලුවක් බවට පත්වෙමින් ඇතැයි ඔබට හැඟෙන්නේ නම්, කරුණාකර වහාම උදව් ලබා ගන්න. අපගේ ගනුදෙනුකරු සහාය කණ්ඩායම ස්වයං-ව්‍යාජනය ඉල්ලීම් සඳහා 24/7 ලබා ගත හැකිය.",
+        "mustBe18": "අපගේ සේවා භාවිතා කිරීමට ඔබ වයස අවුරුදු 18+ විය යුතුය",
+        "canBeAddictive": "සූරාකෑම අභිබවා යා හැකිය - කරුණාකර වගකීම් සහිතව ක්‍රීඩා කරන්න",
+        "setLimits": "සීමාවන් සකසා ඒවාට ඇලී සිටින්න"
+      }
+    },
+    "referral": {
+      "poster": {
+        "alt": "යොමු කිරීමේ වැඩසටහනේ බැනරය",
+        "closeBanner": "බැනරය වසන්න"
+      },
+      "hero": {
+        "title": "ක්‍රීඩා කරන සෑම මිතුරෙකු සමඟම උපයන්න",
+        "description": "ඔබේ කේතය බෙදාගන්න, මිතුරන් අරමුදල් තැන්පත් කිරීමට ඉඩ දෙන්න, සහ ඔබේ යොමු කිරීමේ පසුම්බිය ඊළඟ මාරුව දෙසට නැගීම නරඹන්න.",
+        "earnPerFriend": "Earn ৳{amount} per friend",
+        "transferWhenWallet": "Transfer when wallet ≥ ৳{amount}",
+        "friendsDeposit": "Friends deposit ৳{amount}+"
+      },
+      "share": {
+        "shareInstantly": "Share instantly",
+        "copyCodeOrOpen": "Copy your code or open the share kit to broadcast everywhere.",
+        "referralCode": "යොමු කිරීමේ කේතය",
+        "copyLink": "Copy link",
+        "copied": "Copied",
+        "shareKit": "Share kit",
+        "referralLinkCopied": "Referral link copied to clipboard"
+      },
+      "wallet": {
+        "referralWallet": "යොමු කිරීමේ පසුම්බිය",
+        "goal": "අරමුණ",
+        "progressToNextTransfer": "ඊළඟ මාරුව දෙසට ප්‍රගතිය",
+        "canTransferNow": "ඔබට දැන් සම්පූර්ණ යොමු කිරීමේ පසුම්බිය මාරු කළ හැකිය.",
+        "needMoreToUnlock": "Need {amount} more to unlock the transfer.",
+        "transfer": "මාරු කරන්න",
+        "transferring": "මාරු කරමින්...",
+        "viewHistory": "ඉතිහාසය බලන්න",
+        "transferredToMainWallet": "Transferred ৳{amount} to your main wallet.",
+        "needAmountToTransfer": "You need ৳{amount} in your referral wallet to transfer.",
+        "failedToTransfer": "යොමු කිරීමේ ශේෂය මාරු කිරීම අසාර්ථක විය. කරුණාකර නැවත උත්සාහ කරන්න."
+      },
+      "overview": {
+        "totalReferrals": "සම්පූර්ණ යොමු කිරීම්",
+        "earnedSoFar": "{amount} earned so far",
+        "pendingRewards": "පොරොත්තු ප්‍රසාද",
+        "waiting": "{amount} waiting",
+        "activeTransfers": "සක්‍රිය මාරුවීම්",
+        "movedToMainWallet": "{amount} moved to main wallet"
+      },
+      "insights": {
+        "pendingRewards": "පොරොත්තු ප්‍රසාද",
+        "friendsMatched": "{count} friend{plural} already matched",
+        "inviteMoreFriends": "ප්‍රසාද අගුළු හැරීමට තවත් මිතුරන් ආරාධනා කරන්න",
+        "walletReady": "පසුම්බිය දැන් මාරු කිරීමට සූදානම්",
+        "needMoreToTransfer": "Need {amount} more to transfer"
+      },
+      "benefits": {
+        "instantTracking": {
+          "title": "ක්ෂණික ලුහුබැඳීම",
+          "description": "සැබෑ කාලීන සංඛ්‍යාලේඛන සමඟ Pending → Ready → Transferred සිට සෑම යොමු කිරීමේ චලනයක්ම බලන්න."
+        },
+        "transparentRules": {
+          "title": "විනිවිද පෙනෙන නීති",
+          "description": "Friends only need one qualifying deposit of ৳{amount} to credit your wallet."
+        },
+        "fastPayouts": {
+          "title": "වේගවත් ගෙවීම්",
+          "description": "Reach ৳{amount} and move the entire referral wallet to your main balance instantly."
+        }
+      },
+      "howItWorks": {
+        "title": "එය ක්‍රියා කරන ආකාරය",
+        "description": "ආරාධනා ශේෂයක් බවට පත් කිරීමට සරල පියවර තුනක් පමණි.",
+        "step": "Step {number}",
+        "shareYourCode": {
+          "title": "ඔබේ කේතය බෙදාගන්න",
+          "description": "ඔබේ යොමු කිරීමේ කේතය මිතුරන්ට යවන්න"
+        },
+        "theyDeposit": {
+          "title": "ඔවුන් අරමුදල් තැන්පත් කරයි",
+          "description": "Friends deposit at least ৳{amount}"
+        },
+        "earnAndTransfer": {
+          "title": "උපයන්න සහ මාරු කරන්න",
+          "description": "Earn ৳{rewardAmount} per friend and transfer at ৳{transferThreshold}"
+        }
+      },
+      "benefitsAndFaqs": {
+        "title": "ප්‍රතිලාභ හා නිතර අසන ප්‍රශ්න",
+        "description": "ඔබේ කේතය බෙදාගැනීමේදී මෙම කරුණු මතක තබා ගන්න."
+      },
+      "rewardsReady": {
+        "title": "යොමු කිරීමේ ප්‍රසාද සූදානම්",
+        "description": "{amount} from {count} referral{plural} waiting in your referral wallet.",
+        "transferToMainWallet": "ප්‍රධාන පසුම්බියට මාරු කරන්න"
+      },
+      "history": {
+        "title": "යොමු කිරීමේ ඉතිහාසය",
+        "description": "ඔබේ යොමු කිරීම් සහ ප්‍රසාද ලුහුබැඳීම",
+        "total": "සම්පූර්ණ",
+        "allTime": "සියලු කාලය",
+        "filters": {
+          "all": "සියල්ල",
+          "awaitingDeposit": "අරමුදල් තැන්පත් කිරීම බලා සිටිමින්",
+          "readyToTransfer": "මාරු කිරීමට සූදානම්",
+          "transferred": "මාරු කරන ලදී"
+        },
+        "status": {
+          "transferred": "මාරු කරන ලදී",
+          "awaitingDeposit": "අරමුදල් තැන්පත් කිරීම බලා සිටිමින්",
+          "readyToTransfer": "මාරු කිරීමට සූදානම්",
+          "expired": "කල් ඉකුත් විය",
+          "unknown": "නොදන්නා"
+        },
+        "statusMessages": {
+          "transferredToMainWallet": "ඔබේ ප්‍රධාන පසුම්බියට මාරු කරන ලදී.",
+          "addedToReferralWallet": "৳{amount} added to your referral wallet. Transfer once wallet ≥ ৳{threshold}.",
+          "waitingForDeposit": "Waiting for their first deposit of ৳{amount} or more."
+        },
+        "readyAmount": "Ready amount: {amount}",
+        "transferAt": "Transfer at {amount}",
+        "noReferralsYet": "තවමත් යොමු කිරීම් නැත",
+        "nothingHere": "මෙහි කිසිවක් නැත",
+        "shareCodeToEarn": "ඔබේ යොමු කිරීමේ කේතය බෙදාගෙන ප්‍රසාද උපයා ගැනීම ආරම්භ කරන්න.",
+        "trySwitchingFilters": "පෙරහන් වෙනස් කිරීමට උත්සාහ කරන්න.",
+        "showingReferrals": "Showing {filtered} of {total} referral{plural}",
+        "totalRewards": "සම්පූර්ණ ප්‍රසාද"
+      },
+      "socialShare": {
+        "title": "මිතුරන් සමඟ බෙදාගන්න",
+        "description": "වචනය පැතිරවීම සහ ප්‍රසාද උපයා ගැනීම",
+        "whatsapp": "WhatsApp",
+        "telegram": "Telegram",
+        "facebook": "Facebook",
+        "twitter": "Twitter",
+        "moreShareOptions": "තවත් බෙදාගැනීමේ විකල්ප",
+        "yourReferralCode": "ඔබේ යොමු කිරීමේ කේතය",
+        "shareText": "Join me on BetApp and get amazing bonuses! Use my referral code: {code}",
+        "shareTitle": "BetApp හි එක්වන්න"
+      }
+    },
+    "bonuses": {
+      "pageTitle": "ප්‍රසාද",
+      "wallet": {
+        "title": "ප්‍රසාද පසුම්බිය",
+        "bonusBalance": "ප්‍රසාද ශේෂය",
+        "transferUnlocked": "ප්‍රධාන ≤ 50 BDT වූ විට මාරුව අගුළු හරින ලදී",
+        "transfer": "මාරු කරන්න",
+        "transferring": "මාරු කරමින්…",
+        "locked": "අගුළු දමන ලදී (ප්‍රධාන > 50 හෝ ප්‍රසාද නැත)"
+      },
+      "sections": {
+        "firstDeposit": {
+          "title": "පළමු අරමුදල් තැන්පත් කිරීමේ ප්‍රසාදය",
+          "badgeLabel": "පළමු අරමුදල් තැන්පත් කිරීම"
+        },
+        "dailyLoss": {
+          "title": "දෛනික අලාභ ප්‍රසාදය",
+          "badgeLabel": "දෛනික අලාභය"
+        },
+        "other": {
+          "title": "වෙනත් ප්‍රසාද",
+          "badgeLabel": "ප්‍රසාදය"
+        }
+      },
+      "card": {
+        "goesToMain": "ප්‍රධාන පසුම්බියට යයි",
+        "goesToBonus": "ප්‍රසාද පසුම්බියට යයි",
+        "expires": "කල් ඉකුත් වේ:",
+        "claimNow": "දැන් ඉල්ලා සිටින්න",
+        "claiming": "ඉල්ලා සිටිමින්…",
+        "expired": "කල් ඉකුත් විය",
+        "pending": "පොරොත්තුවේ",
+        "claimed": "ඉල්ලා සිටින ලදී",
+        "rejected": "ප්‍රතික්ෂේප කරන ලදී",
+        "alreadyClaimed": "දැනටමත් ඉල්ලා සිටින ලදී",
+        "cashBonus": "මුදල් ප්‍රසාදය",
+        "walletBonus": "පසුම්බිය ප්‍රසාදය"
+      }
+    },
+    "privacy": {
+      "pageTitle": "රහස්‍යතා ප්‍රතිපත්තිය",
+      "hero": {
+        "title": "රහස්‍යතා ප්‍රතිපත්තිය",
+        "description": "ඔබේ රහස්‍යතාව සහ දත්ත ආරක්ෂාව අපගේ ප්‍රමුඛතම ප්‍රමුඛතාවයකි. අප ඔබේ තොරතුරු ආරක්ෂා කරන සහ හසුරුවන ආකාරය ඉගෙන ගන්න."
+      },
+      "lastUpdated": "අවසන් වරට යාවත්කාලීන කරන ලද්දේ:",
+      "version": "අනුවාදය",
+      "quickActions": {
+        "exportData": {
+          "title": "දත්ත නිර්යාත කරන්න",
+          "description": "ඔබේ පුද්ගලික දත්ත බාගත කරන්න"
+        },
+        "deleteAccount": {
+          "title": "ගිණුම මකන්න",
+          "description": "ඔබේ දත්ත ස්ථිරව ඉවත් කරන්න"
+        },
+        "privacySettings": {
+          "title": "රහස්‍යතා සැකසීම්",
+          "description": "ඔබේ අභිමතාර්ථ කළමනාකරණය කරන්න"
+        },
+        "requestInfo": {
+          "title": "තොරතුරු ඉල්ලන්න",
+          "description": "ඔබේ දත්ත ගැන විමසන්න"
+        }
+      },
+      "sections": {
+        "section": "කොටස",
+        "of": "හි",
+        "information": {
+          "title": "අප එකතු කරන තොරතුරු"
+        },
+        "usage": {
+          "title": "අප ඔබේ තොරතුරු භාවිතා කරන ආකාරය"
+        },
+        "protection": {
+          "title": "දත්ත ආරක්ෂාව"
+        },
+        "sharing": {
+          "title": "තොරතුරු බෙදාගැනීම"
+        },
+        "cookies": {
+          "title": "කුකීස් සහ ලුහුබැඳීම"
+        },
+        "rights": {
+          "title": "ඔබේ අයිතිවාසිකම්"
+        },
+        "retention": {
+          "title": "දත්ත රඳවා තබා ගැනීම"
+        },
+        "contact": {
+          "title": "සම්බන්ධ වීම සහ සහාය"
+        }
+      },
+      "importantNotice": {
+        "title": "වැදගත් ආරක්ෂාවේ දැනුම්දීම",
+        "description": "අප ඔබේ රහස්‍යතාව බරපතල ලෙස සලකන අතර ඔබේ පුද්ගලික තොරතුරු ආරක්ෂා කිරීමට කැපවී සිටිමු. අපගේ ආරක්ෂක පියවර නිතිපතා යාවත්කාලීන කරනු ලබන අතර ඉහළම ආරක්ෂාව සහතික කරයි.",
+        "tips": {
+          "strongPasswords": "සැමවිටම ශක්තිමත්, අද්විතීය මුරපද භාවිතා කරන්න",
+          "twoFactor": "ලබා ගත හැකි විට ද්වි-සාධක සත්‍යාපනය සක්‍රිය කරන්න",
+          "updateContact": "ඔබේ සම්බන්ධතා තොරතුරු නවීකරණය කර තබා ගන්න",
+          "reviewActivity": "ඔබේ ගිණුම් ක්‍රියාකාරකම් නිතිපතා සමාලෝචනය කරන්න"
+        }
+      },
+      "compliance": {
+        "title": "අනුකූලතාව සහ නියාමන",
+        "description": "අපගේ රහස්‍යතා පිළිවෙත් ජාත්‍යන්තර දත්ත ආරක්ෂා නියාමනයන්ට අනුකූල වේ, ඒවා අතරට ඇතුළත්:",
+        "updateNote": "විකාශනය වන ගෝලීය රහස්‍යතා ප්‍රමිතීන්ට අනුකූලතාව සහතික කිරීම සඳහා අප අපගේ ප්‍රතිපත්ති නිතිපතා යාවත්කාලීන කරමු."
+      },
+      "cta": {
+        "title": "ඔබේ රහස්‍යතාව ගැන ප්‍රශ්නද?",
+        "description": "රහස්‍යතාවට අදාළ ඕනෑම ප්‍රශ්නයක් හෝ අවධානයක් සඳහා උදව් කිරීමට අපගේ සහාය කණ්ඩායම මෙහි පවතී.",
+        "contactSupport": "සහාය සම්බන්ධ වන්න",
+        "downloadPDF": "PDF බාගත කරන්න"
+      }
+    },
+    "terms": {
+      "pageTitle": "කොන්දේසි සහ නියමයන්",
+      "hero": {
+        "title": "කොන්දේසි සහ නියමයන්",
+        "description": "අපගේ සේවා භාවිතා කිරීමට පෙර මෙම කොන්දේසි ප්‍රවේශමෙන් කියවන්න. ඔබේ ප්‍රවේශය සහ භාවිතය එකඟතාවයක් සාදයි."
+      },
+      "lastUpdated": "අවසන් වරට යාවත්කාලීන කරන ලද්දේ:",
+      "version": "අනුවාදය",
+      "effectiveImmediately": "සියලුම පරිශීලකයන් සඳහා වහාම ක්‍රියාත්මක වේ",
+      "importantPoints": {
+        "updates": {
+          "title": "යාවත්කාලීන",
+          "description": "කොන්දේසි නිතිපතා යාවත්කාලීන කරනු ලැබේ"
+        },
+        "security": {
+          "title": "ආරක්ෂාව",
+          "description": "ඔබේ ආරක්ෂාව වැදගත්"
+        },
+        "compliance": {
+          "title": "අනුකූලතාව",
+          "description": "ප්‍රාදේශීය නීති අදාළ වේ"
+        },
+        "access": {
+          "title": "ප්‍රවේශය",
+          "description": "ජංගම කොන්දේසි අදාළ වේ"
+        }
+      },
+      "sections": {
+        "section": "කොටස",
+        "of": "හි",
+        "acceptance": {
+          "title": "කොන්දේසි පිළිගැනීම"
+        },
+        "account": {
+          "title": "ගිණුම් ලියාපදිංචි කිරීම"
+        },
+        "betting": {
+          "title": "බෙට් කිරීමේ නීති"
+        },
+        "financial": {
+          "title": "මූල්‍ය කොන්දේසි"
+        },
+        "responsible": {
+          "title": "වගකීම් සහිත ක්‍රීඩා"
+        },
+        "intellectual": {
+          "title": "බුද්ධිමය දේපළ"
+        },
+        "liability": {
+          "title": "වගකීම් සීමාකිරීම"
+        },
+        "termination": {
+          "title": "අවසන් කිරීම"
+        },
+        "governing": {
+          "title": "රාජ්‍ය නීතිය"
+        },
+        "contact": {
+          "title": "සම්බන්ධතා තොරතුරු"
+        }
+      },
+      "importantNotice": {
+        "title": "වැදගත් නීතිමය දැනුම්දීම",
+        "description": "මෙම කොන්දේසි සහ නියමයන් ඔබ සහ BetApp අතර නීත්‍යානුකූලව බැඳෙන එකඟතාවයක් සාදයි. අපගේ සේවා භාවිතා කිරීමෙන්, ඔබ මෙම කොන්දේසි කියවා, අවබෝධ කරගෙන, ඒවාට එකඟ වී ඇති බව පිළිගනී.",
+        "points": {
+          "ageRequirement": "අපගේ සේවා භාවිතා කිරීමට ඔබ වයස අවුරුදු 18+ විය යුතුය",
+          "responsibleGaming": "සූරාකෑම අභිබවා යා හැකිය - කරුණාකර වගකීම් සහිතව ක්‍රීඩා කරන්න",
+          "amendTerms": "අපට මෙම කොන්දේසි ඕනෑම වේලාවක වෙනස් කිරීමේ අයිතිය ඇත",
+          "violation": "කොන්දේසි උල්ලංඝනය කිරීම ගිණුම අවසන් කිරීමට හේතු විය හැකිය"
+        }
+      },
+      "acceptance": {
+        "title": "ඔබේ පිළිගැනීම",
+        "description": "ගිණුමක් සාදන, අරමුදල් තැන්පත් කරන, හෝ බෙට් තබන මගින්, ඔබ තහවුරු කරන්නේ ඔබ:",
+        "points": {
+          "age18": "වයස අවුරුදු 18 හෝ ඊට වැඩි",
+          "readTerms": "මෙම කොන්දේසි කියවා ඇත",
+          "agree": "ඒවාට බැඳීමට එකඟ",
+          "accept": "සියලුම විධිවිධාන පිළිගනී"
+        },
+        "disagree": "මෙම කොන්දේසිවල කිසිදු කොටසකට ඔබ එකඟ නොවන්නේ නම්, ඔබ අපගේ සේවා භාවිතා නොකළ යුතුය."
+      },
+      "cta": {
+        "title": "අපගේ කොන්දේසි ගැන ප්‍රශ්නද?",
+        "description": "මෙම කොන්දේසි සහ නියමයන් සම්බන්ධයෙන් ඕනෑම පැහැදිලි කිරීමක් සඳහා අපගේ නීතිමය කණ්ඩායම සම්බන්ධ වන්න.",
+        "contactLegal": "නීතිමය කණ්ඩායම සම්බන්ධ වන්න",
+        "downloadPDF": "PDF බාගත කරන්න"
+      }
+    },
+    "withdraw": {
+      "pageTitle": "අරමුදල් එළියට ගන්න",
+      "header": {
+        "title": "අරමුදල් එළියට ගන්න",
+        "availableBalance": "ලබා ගත හැකි ශේෂය:"
+      },
+      "turnover": {
+        "title": "විකුණුම් අවශ්‍යතාව",
+        "remaining": "ඉතිරි",
+        "allSet": "සියල්ල සූදානම්! ඔබට ඕනෑම වේලාවක අරමුදල් එළියට ගත හැකිය.",
+        "viewDetails": "විස්තර බලන්න",
+        "depositOn": "අරමුදල් තැන්පත් කරන ලද්දේ",
+        "completeMore": "අරමුදල් එළියට ගැනීම අගුළු හැරීමට තවත් ක්‍රීඩාව.",
+        "complete": "සම්පූර්ණ"
+      },
+      "form": {
+        "choosePaymentMethod": "ගෙවීම් ක්‍රමය තෝරන්න",
+        "accountDetails": "ගිණුම් විස්තර",
+        "accountNumber": "ගිණුම් අංකය",
+        "mobileNumber": "ජංගම දුරකථන අංකය",
+        "walletAddress": "පසුම්බිය ලිපිනය",
+        "accountHolderName": "ගිණුම් හිමිකරුගේ නම",
+        "walletLabel": "පසුම්බිය ලේබලය/නම",
+        "bankName": "බැංකුවේ නම",
+        "branchName": "ශාඛාවේ නම",
+        "routingNumber": "මාර්ගගත අංකය",
+        "network": "ජාලය",
+        "selectNetwork": "ජාලයක් තෝරන්න",
+        "chooseNetwork": "ඔබේ ප්‍රියතම බ්ලොක්චේන් ජාලය තෝරන්න",
+        "networkRequired": "ජාලය අවශ්‍ය",
+        "placeholders": {
+          "enterAccountNumber": "ගිණුම් අංකය ඇතුළු කරන්න",
+          "enterMobileNumber": "ජංගම දුරකථන අංකය ඇතුළු කරන්න (01XXXXXXXXX)",
+          "enterWalletAddress": "පසුම්බිය ලිපිනය ඇතුළු කරන්න (උදා: 0x... හෝ bc1...)",
+          "enterAccountHolderName": "ගිණුම් හිමිකරුගේ නම ඇතුළු කරන්න",
+          "enterWalletLabel": "පසුම්බිය ලේබලය ඇතුළු කරන්න (විකල්ප)",
+          "enterBankName": "බැංකුවේ නම ඇතුළු කරන්න",
+          "enterBranchName": "ශාඛාවේ නම ඇතුළු කරන්න",
+          "enterRoutingNumber": "මාර්ගගත අංකය ඇතුළු කරන්න"
+        },
+        "networks": {
+          "BEP20": "BEP20 (BSC)",
+          "BEP20Desc": "Binance Smart Chain",
+          "TRC20": "TRC20 (TRON)",
+          "TRC20Desc": "TRON Network",
+          "BTC": "Bitcoin Network",
+          "BTCDesc": "Native Bitcoin",
+          "ERC20": "ERC20 (Ethereum)",
+          "ERC20Desc": "Ethereum Mainnet"
+        },
+        "submit": "අරමුදල් එළියට ගැනීමේ ඉල්ලීම ඉදිරිපත් කරන්න",
+        "processing": "ඉල්ලීම සැකසීම...",
+        "insufficientBalance": "නොපොහොසත් ශේෂය"
+      },
+      "errors": {
+        "completeTurnover": "අරමුදල් එළියට ගැනීමට පෙර ඔබේ විකුණුම් අවශ්‍යතාව සම්පූර්ණ කරන්න.",
+        "completeTurnoverDesc": "අවශ්‍ය ප්‍රමාණය හරහා ක්‍රීඩා කර, පසුව අරමුදල් එළියට ගැනීමක් ඉල්ලීමට නැවත එන්න.",
+        "processingRequest": "අරමුදල් එළියට ගැනීමේ ඉල්ලීම සැකසීම...",
+        "submittedSuccessfully": "අරමුදල් එළියට ගැනීමේ ඉල්ලීම සාර්ථකව ඉදිරිපත් කරන ලදී!",
+        "submittedSuccessfullyDesc": "ඔබේ ඉල්ලීම සැකසෙමින් පවතී. සම්පූර්ණ වූ පසු ඔබට දැනුම් දෙනු ලැබේ.",
+        "failedToSubmit": "අරමුදල් එළියට ගැනීමේ ඉල්ලීම ඉදිරිපත් කිරීම අසාර්ථක විය",
+        "failedToSubmitDesc": "කරුණාකර ඔබේ විස්තර පරීක්ෂා කර නැවත උත්සාහ කරන්න.",
+        "unexpectedError": "අනපේක්ෂිත දෝෂයක් සිදු විය",
+        "unexpectedErrorDesc": "කරුණාකර පසුව නැවත උත්සාහ කරන්න හෝ ගැටලුව පවතී නම් සහාය සම්බන්ධ වන්න."
+      },
+      "processingInfo": {
+        "title": "සැකසීමේ තොරතුරු:",
+        "mobileBanking": "Mobile Banking: ৳500 - ৳25,000 (2-6 hours)",
+        "bankTransfer": "Bank Transfer: ৳500 - ৳50,000 (24-48 hours)",
+        "cryptoWallet": "Crypto Wallet: ৳500 - ৳100,000 (1-3 hours)",
+        "verifyDetails": "ඉදිරිපත් කිරීමට පෙර සියලුම විස්තර සත්‍යාපනය කරන්න",
+        "networkRequired": "ක්‍රිප්ටෝ සඳහා ජාලය තෝරාගැනීම අවශ්‍ය"
+      },
+      "history": {
+        "title": "අරමුදල් එළියට ගැනීමේ ඉතිහාසය",
+        "description": "ඔබේ අරමුදල් එළියට ගැනීමේ ඉල්ලීම් ඉතිහාසය",
+        "recentDescription": "ඔබේ මෑත අරමුදල් එළියට ගැනීමේ ඉල්ලීම් සහ ඒවායේ තත්ත්වය",
+        "noRequests": "තවමත් අරමුදල් එළියට ගැනීමේ ඉල්ලීම් නැත",
+        "noRequestsDesc": "ඔබේ පළමු ඉල්ලීම කළ පසු ඔබේ අරමුදල් එළියට ගැනීමේ ඉතිහාසය මෙහි දිස්වනු ඇත",
+        "requested": "ඉල්ලන ලද්දේ:",
+        "processed": "සැකසූ:",
+        "note": "සටහන:",
+        "viewDetails": "විස්තර බලන්න",
+        "viewAll": "සියලුම අරමුදල් එළියට ගැනීම් බලන්න",
+        "channels": {
+          "BKASH": "bKash",
+          "NAGAD": "Nagad",
+          "ROCKET": "Rocket",
+          "UPAY": "Upay",
+          "BANK": "බැංකු මාරුව",
+          "BINANCE": "Binance"
+        }
+      },
+      "limits": {
+        "title": "අරමුදල් එළියට ගැනීමේ සීමාවන්",
+        "description": "ඔබේ වර්තමාන අරමුදල් එළියට ගැනීමේ සීමාවන් සහ භාවිතය",
+        "dailyLimit": "දෛනික සීමාව",
+        "monthlyLimit": "මාසික සීමාව",
+        "remaining": "ඉතිරි",
+        "dailyLimitReached": "දෛනික සීමාව ළඟා විය. ඔබට හෙට නැවත අරමුදල් එළියට ගත හැකිය.",
+        "monthlyLimitReached": "මාසික සීමාව ළඟා විය. ඉහළ සීමාවන් සඳහා සහාය සම්බන්ධ වන්න.",
+        "limitInfo": {
+          "title": "සීමාව තොරතුරු",
+          "dailyReset": "දෛනික සීමාව මැදියම (12:00 AM) හිදී නැවත සැකසේ",
+          "monthlyReset": "මාසික සීමාව සෑම මාසයකම 1 වන දින නැවත සැකසේ",
+          "security": "සීමාවන් ආරක්ෂාව සහ අනුකූලතාව සඳහා සැකසී ඇත",
+          "contactSupport": "සීමාවන් වැඩි කිරීම ඉල්ලීමට සහාය සම්බන්ධ වන්න"
+        }
+      }
+    },
+    "turnover": {
+      "pageTitle": "විකුණුම්",
+      "summary": {
+        "remainingTurnover": "ඉතිරි විකුණුම්",
+        "totalTarget": "සම්පූර්ණ ඉලක්කය",
+        "progress": "ප්‍රගතිය",
+        "nextToClear": "මකා දැමීමට ඊළඟ",
+        "deposit": "අරමුදල් තැන්පත් කරන්න",
+        "placedOn": "තබන ලද්දේ",
+        "gameplayNeeded": "අවශ්‍ය ක්‍රීඩාව:",
+        "congratulations": "සුභ පැතුම්! ඔබ සියලුම විකුණුම් අවශ්‍යතා සම්පූර්ණ කර ඇත."
+      },
+      "requirementList": {
+        "noRequirements": "තවමත් විකුණුම් අවශ්‍යතා නැත",
+        "noRequirementsDesc": "ඔබේ ඊළඟ අරමුදල් තැන්පත් කිරීම විකුණුම් ඉලක්කයක් සාදනු ඇත. අරමුදල් එළියට ගැනීම වේගයෙන් අගුළු හැරීමට ක්‍රීඩා කිරීම දිගටම කරගෙන යන්න.",
+        "bonusAmount": "ප්‍රසාද ප්‍රමාණය",
+        "depositAmount": "අරමුදල් තැන්පත් කිරීමේ ප්‍රමාණය",
+        "addedOn": "එකතු කරන ලද්දේ",
+        "played": "ක්‍රීඩා කරන ලදී",
+        "target": "ඉලක්කය",
+        "remainingGameplay": "ඉතිරි ක්‍රීඩාව:",
+        "status": {
+          "pending": "පොරොත්තුවේ",
+          "completed": "සම්පූර්ණ",
+          "cancelled": "අවලංගු"
+        }
+      },
+      "howItWorks": {
+        "title": "විකුණුම් ක්‍රියා කරන ආකාරය",
+        "point1": "සෑම සාර්ථක අරමුදල් තැන්පත් කිරීමක්ම විකුණුම් ඉලක්කයක් සාදයි.",
+        "point2": "අවශ්‍යතාව දෙසට බෙට් ප්‍රමාණ පමණක් ගණනය කරයි.",
+        "point3": "ආපසු ගෙවීම් හෝ අවලංගු කරන ලද බෙට් ඒවායේ දායකත්වය ස්වයංක්‍රීයව ඉවත් කරයි.",
+        "point4": "අරමුදල් එළියට ගැනීම ක්ෂණිකව අගුළු හැරීමට සියලුම පොරොත්තු විකුණුම් මකා දමන්න."
+      },
+      "error": {
+        "unableToLoad": "දැනට විකුණුම් දත්ත පූරණය කිරීමට නොහැකිය. කරුණාකර පසුව නැවත උත්සාහ කරන්න."
+      }
+    },
+    "profile": {
+      "pageTitle": "පැතිකඩ",
+      "backToMenu": "මෙනුවට ආපසු",
+      "overview": {
+        "title": "පැතිකඩ දළ විශ්ලේෂණය",
+        "primaryMember": "ප්‍රාථමික සාමාජික",
+        "accountId": "ගිණුම් හැඳුනුම්පත",
+        "referralCode": "යොමු කිරීමේ කේතය",
+        "accountIdCopied": "ගිණුම් හැඳුනුම්පත පිටපත් කරන ලදී",
+        "referralCodeCopied": "යොමු කිරීමේ කේතය පිටපත් කරන ලදී"
+      },
+      "wallet": {
+        "mainAccount": "ප්‍රධාන ගිණුම",
+        "deposit": "අරමුදල් තැන්පත් කරන්න",
+        "withdraw": "අරමුදල් එළියට ගන්න"
+      },
+      "referral": {
+        "shareAndEarn": "බෙදාගෙන උපයන්න",
+        "inviteFriends": "මිතුරන් ආරාධනා කරන්න, ප්‍රසාද එකතු කරන්න",
+        "description": "ඔබේ කේතය යවන්න සහ ඔවුන්ගේ පළමු අරමුදල් තැන්පත් කිරීමේදී ක්ෂණික වාසි උපයන්න.",
+        "openReferralHub": "යොමු කිරීමේ මධ්‍යස්ථානය විවෘත කරන්න"
+      }
+    },
+    "settings": {
+      "pageTitle": "සැකසීම්",
+      "backToMenu": "මෙනුවට ආපසු",
+      "header": {
+        "account": "ගිණුම",
+        "title": "සැකසීම්",
+        "description": "ප්‍රධාන දත්ත, සත්‍යාපනය කරන ලද සම්බන්ධතා, සහ සංවේදී පාලන."
+      },
+      "mainData": {
+        "title": "ප්‍රධාන දත්ත",
+        "name": "නම",
+        "dateOfBirth": "උපන් දිනය",
+        "countryOfRegistration": "ලියාපදිංචි වූ රට",
+        "gender": "ලිංගය",
+        "nationality": "ජාතිකත්වය",
+        "address": "ලිපිනය",
+        "city": "නගරය",
+        "addDateOfBirth": "උපන් දිනය එකතු කරන්න",
+        "notSet": "සැකසී නැත"
+      },
+      "contactInfo": {
+        "title": "සම්බන්ධතා තොරතුරු",
+        "phoneNumber": "දුරකථන අංකය",
+        "addPhoneNumber": "දුරකථන අංකය එකතු කරන්න",
+        "email": "ඊමේල්",
+        "verified": "සත්‍යාපනය කරන ලදී",
+        "manage": "කළමනාකරණය",
+        "verify": "සත්‍යාපනය",
+        "needToChange": "තහවුරු කරන ලද දත්ත වෙනස් කිරීමට අවශ්‍යද?",
+        "contactSupport": "සහාය සම්බන්ධ වන්න"
+      },
+      "security": {
+        "title": "ආරක්ෂාව",
+        "password": "මුරපදය",
+        "passwordHelper": "මුරපදය ආරක්ෂිතව යාවත්කාලීන කිරීමට තට්ටු කරන්න",
+        "change": "වෙනස් කරන්න"
+      },
+      "otherSettings": {
+        "title": "වෙනත් සැකසීම්",
+        "language": "භාෂාව",
+        "languageDescription": "යෙදුමේ භාෂාව වෙනස් කරන්න",
+        "activeSessions": "සක්‍රිය සැසි",
+        "logOutOtherDevices": "වෙනත් උපාංගවලින් ඉවත් වන්න",
+        "end": "අවසන්"
+      },
+      "logOut": "ඉවත් වන්න",
+      "dialogs": {
+        "changePassword": {
+          "title": "මුරපදය වෙනස් කරන්න",
+          "description": "ඔබේ මුරපදය යාවත්කාලීන කරන්න සහ අපි ඔබව වෙනත් උපාංගවලින් ඉවත් කරනු ඇත.",
+          "currentPassword": "වර්තමාන මුරපදය",
+          "newPassword": "නව මුරපදය",
+          "confirmPassword": "මුරපදය තහවුරු කරන්න",
+          "saving": "සුරැකෙමින්...",
+          "savePassword": "මුරපදය සුරකින්න"
+        },
+        "profile": {
+          "saving": "සුරැකෙමින්..."
+        },
+        "emailVerification": {
+          "title": "ඊමේල් සත්‍යාපනය",
+          "description": "We'll send a six-digit code to {email}.",
+          "enterCode": "ඔබේ ඊමේල් වෙත යවන ලද සත්‍යාපන කේතය ඇතුළු කරන්න.",
+          "verificationCode": "සත්‍යාපන කේතය",
+          "confirmEmail": "ඊමේල් තහවුරු කරන්න",
+          "resendCode": "කේතය නැවත යවන්න"
+        },
+        "phoneVerification": {
+          "managePhoneNumber": "දුරකථන අංකය කළමනාකරණය",
+          "verifyPhoneNumber": "දුරකථන අංකය සත්‍යාපනය",
+          "description": "ඔබේ අංකය සහ SMS හරහා අප යවන OTP ඇතුළු කරන්න.",
+          "phoneNumber": "දුරකථන අංකය",
+          "oneTimeCode": "එක් වරක් කේතය",
+          "verifyNumber": "අංකය සත්‍යාපනය",
+          "resendSMS": "SMS නැවත යවන්න"
+        }
+      }
+    },
+    "language": {
+      "pageTitle": "භාෂා සැකසීම්",
+      "header": {
+        "category": "අභිමතාර්ථ",
+        "title": "භාෂාව",
+        "description": "යෙදුමේ අතුරුමුහුණත සඳහා ඔබේ ප්‍රියතම භාෂාව තෝරන්න."
+      },
+      "selectLanguage": "භාෂාව තෝරන්න",
+      "active": "සක්‍රිය",
+      "info": {
+        "title": "භාෂා අභිමතාර්ථ",
+        "description": "ඔබේ භාෂා අභිමතාර්ථ සියලුම පිටුවල සුරැකී සහ යොදනු ලැබේ. වෙනස්කම් යොදනු ලබනු පිණිස යෙදුම නැවුම් කරනු ඇත."
+      }
+    },
+    "offers": {
+      "pageTitle": "විශේෂ පිරිනැමීම්",
+      "header": {
+        "title": "විශේෂ පිරිනැමීම්",
+        "description": "විශ්මයජනක ප්‍රසාද සහ ප්‍රසාද ඉල්ලා සිටින්න"
+      },
+      "stats": {
+        "activeOffers": "සක්‍රිය පිරිනැමීම්",
+        "categories": "කාණ්ඩ",
+        "available": "ලබා ගත හැකිය"
+      },
+      "categories": {
+        "all": "සියලුම පිරිනැමීම්",
+        "welcome": "සාදරයෙන් පිළිගනිමු",
+        "deposit": "අරමුදල් තැන්පත් කරන්න",
+        "vip": "VIP",
+        "special": "විශේෂ"
+      },
+      "offer": {
+        "bonus": "ප්‍රසාදය",
+        "bonusAmount": "ප්‍රසාද ප්‍රමාණය",
+        "upTo": "ඊට",
+        "minDeposit": "අවම අරමුදල් තැන්පත් කිරීම",
+        "maxBonus": "උපරිම ප්‍රසාදය",
+        "claimOffer": "පිරිනැමීම ඉල්ලා සිටින්න",
+        "termsApply": "කොන්දේසි සහ නියමයන් අදාළ වේ",
+        "expires": "කල් ඉකුත් වේ",
+        "ongoing": "අඛණ්ඩව",
+        "highlight": "ඉස්මතු"
+      },
+      "importantNotice": {
+        "title": "Important Notice",
+        "point1": "සියලුම ප්‍රසාද කොන්දේසි සහ නියමයන්ට යටත් වේ",
+        "point2": "පුද්ගලයෙකුට, නිවසකට එක් පිරිනැමීමක්",
+        "point3": "අරමුදල් තැන්පත් කිරීමේ අවශ්‍යතා අදාළ විය හැකිය",
+        "point4": "කරුණාකර වගකීම් සහිතව සූරාකෑම"
+      },
+      "noOffers": {
+        "title": "පිරිනැමීම් නොමැත",
+        "description": "නව ප්‍රවර්ධන සහ ප්‍රසාද සඳහා පසුව නැවත පරීක්ෂා කරන්න!"
+      },
+      "carousel": {
+        "previousSlide": "පෙර ස්ලයිඩය",
+        "nextSlide": "ඊළඟ ස්ලයිඩය",
+        "goToSlide": "Go to slide {index}"
+      }
+    },
+    "menu": {
+      "profile": {
+        "title": "පැතිකඩ",
+        "description": "ඔබේ පුද්ගලික තොරතුරු සංස්කරණය කරන්න"
+      },
+      "settings": {
+        "title": "සැකසීම්",
+        "description": "යෙදුමේ අභිමතාර්ථ සහ ආරක්ෂාව"
+      },
+      "transactionHistory": {
+        "title": "ගනුදෙනු ඉතිහාසය",
+        "description": "ඔබේ පසුම්බිය ගනුදෙනු",
+        "pageTitle": "ගනුදෙනු ඉතිහාසය",
+        "filterByStatus": "තත්ත්වය සහ වර්ගය අනුව පෙරහන්",
+        "reset": "නැවත සැකසීම",
+        "filters": {
+          "status": {
+            "all": "සියල්ල",
+            "pending": "පොරොත්තුවේ",
+            "success": "සාර්ථක",
+            "failed": "අසාර්ථක"
+          },
+          "type": {
+            "deposits": "අරමුදල් තැන්පත් කිරීම්",
+            "withdrawals": "අරමුදල් එළියට ගැනීම්",
+            "bonuses": "ප්‍රසාද"
+          }
+        },
+        "card": {
+          "viewDetails": "විස්තර බලන්න",
+          "hideDetails": "විස්තර සඟවන්න",
+          "copyTrxId": "ගනුදෙනු හැඳුනුම්පත පිටපත් කරන්න"
+        },
+        "details": {
+          "trxId": "ගනුදෙනු හැඳුනුම්පත",
+          "providerId": "සැපයුම්කරු හැඳුනුම්පත",
+          "reference": "යොමුව",
+          "channel": "නාලිකාව",
+          "netAmount": "ශුද්ධ ප්‍රමාණය",
+          "balanceAfter": "පසුව ශේෂය",
+          "description": "විස්තර"
+        },
+        "status": {
+          "success": "සාර්ථක",
+          "pending": "පොරොත්තුවේ",
+          "failed": "අසාර්ථක",
+          "cancelled": "අවලංගු",
+          "reversed": "ප්‍රතිලෝම"
+        },
+        "types": {
+          "deposit": "අරමුදල් තැන්පත් කරන්න",
+          "withdrawal": "අරමුදල් එළියට ගැනීම",
+          "bonus": "ප්‍රසාදය",
+          "win": "ජයග්‍රහණය",
+          "bet": "බෙට්",
+          "refund": "ආපසු ගෙවීම",
+          "rollback": "ප්‍රතිලෝම"
+        },
+        "empty": {
+          "noTransactions": "තවමත් ගනුදෙනු නැත",
+          "noTransactionsDesc": "ඔබේ පළමු අරමුදල් තැන්පත් කිරීම කළ පසු ඔබේ ගනුදෙනු මෙහි දිස්වනු ඇත",
+          "noTransactionsFound": "ගනුදෙනු හමු නොවීය",
+          "tryAdjusting": "ඔබේ සෙවීම හෝ පෙරහන් නිර්ණායක සකස් කිරීමට උත්සාහ කරන්න",
+          "makeFirstDeposit": "පළමු අරමුදල් තැන්පත් කිරීම කරන්න"
+        },
+        "errors": {
+          "somethingWentWrong": "ගනුදෙනු පූරණය කිරීමේදී යමක් වැරදී ගියේය."
+        }
+      },
+      "betHistory": {
+        "title": "බෙට් ඉතිහාසය",
+        "description": "තබන ලද සියලුම බෙට් බලන්න",
+        "pageTitle": "බෙට් ඉතිහාසය",
+        "filterResults": "ප්‍රතිඵල පෙරහන්",
+        "filters": {
+          "all": "සියල්ල",
+          "bets": "බෙට්ස්",
+          "wins": "ජයග්‍රහණ",
+          "refunds": "ආපසු ගෙවීම්"
+        },
+        "empty": {
+          "title": "බෙට් හමු නොවීය",
+          "description": "ඔබේ බෙට් ඉතිහාසය මෙහි දැකීමට ක්‍රීඩා කිරීම ආරම්භ කරන්න."
+        },
+        "details": {
+          "description": "විස්තර",
+          "game": "ක්‍රීඩාව",
+          "round": "රවුම",
+          "provider": "සැපයුම්කරු"
+        },
+        "messages": {
+          "refunded": "ඔබේ පසුම්බියට ආපසු ගෙවන ලදී",
+          "winnings": "සුභ පැතුම්! ජයග්‍රහණ ණය ලබා දෙන ලදී.",
+          "failedToLoad": "බෙට් ඉතිහාසය පූරණය කිරීම අසාර්ථක විය.",
+          "somethingWentWrong": "බෙට් ඉතිහාසය පූරණය කිරීමේදී යමක් වැරදී ගියේය."
+        },
+        "status": {
+          "bet": "බෙට්",
+          "win": "ජයග්‍රහණය",
+          "refund": "ආපසු ගෙවීම",
+          "rollback": "ප්‍රතිලෝම"
+        }
+      },
+      "turnover": {
+        "title": "විකුණුම්",
+        "description": "ඔබේ විකුණුම් සංඛ්‍යාලේඛන"
+      },
+      "bonuses": {
+        "title": "ප්‍රසාද",
+        "description": "ඔබ උපයාගත් ප්‍රසාද"
+      },
+      "referEarn": {
+        "title": "යොමු කරන්න සහ උපයන්න",
+        "description": "මිතුරන් ආරාධනා කිරීමෙන් ණය උපයන්න"
+      },
+      "liveChatSupport": {
+        "title": "සජීවී චැට් සහ සහාය",
+        "description": "24/7 සජීවී සහාය",
+        "pageTitle": "සජීවී චැට් සහාය",
+        "pageSubtitle": "අපි 24/7 ඔබට උදව් කිරීමට මෙහි සිටිමු",
+        "pageDescription": "චැට් කවුළුව ස්වයංක්‍රීයව විවෘත වනු ඇත. අපගේ සහාය කණ්ඩායම සමඟ සංවාදයක් ආරම්භ කරන්න."
+      },
+      "favorites": {
+        "title": "ප්‍රියතම",
+        "description": "ඔබේ සුරැකූ ක්‍රීඩා"
+      },
+      "responsibleGaming": {
+        "title": "වගකීම් සහිත ක්‍රීඩා",
+        "description": "සීමාවන් සහ පාලන සකසන්න"
+      },
+      "helpCenter": {
+        "title": "උදව් මධ්‍යස්ථානය",
+        "description": "උදව්, මාර්ගෝපදේශ සහ පිළිතුරු"
+      },
+      "deposit": "අරමුදල් තැන්පත් කරන්න",
+      "withdraw": "අරමුදල් එළියට ගන්න",
+      "signOut": "ඉවත් වන්න"
+    }
+  },
+  "help_center": {
+    "Getting Started": [
+      {
+        "question": "Betheven යනු කුමක්ද?",
+        "answer": "Betheven යනු ක්‍රීඩා බෙට්, කැසිනෝ ක්‍රීඩා, සජීවී ක්‍රීඩා සහ වෙනත් විනෝදාත්මක නිෂ්පාදන පිරිනැමෙන මාර්ගගත බෙට් වේදිකාවකි."
+      },
+      {
+        "question": "Betheven හි ගිණුමක් සාදන්නේ කෙසේද?",
+        "answer": "මුල් පිටුවේ 'ලියාපදිංචි වන්න' බොත්තම ක්ලික් කරන්න, ඔබේ මූලික විස්තර පුරවන්න, ඔබේ තොරතුරු සත්‍යාපනය කරන්න, සහ ලියාපදිංචි කිරීම සම්පූර්ණ කරන්න."
+      },
+      {
+        "question": "Betheven ජංගම දුරකථනවල ලබා ගත හැකිද?",
+        "answer": "ඔව්, ඔබට ඕනෑම ජංගම බ්‍රවුසරයක් හරහා Betheven වෙත ප්‍රවේශ විය හැකිය. ඔබේ කලාපය අනුව ජංගම යෙදුමක් ද ලබා ගත හැකිය."
+      }
+    ],
+    "Registration and Login": [
+      {
+        "question": "නව ගිණුමක් ලියාපදිංචි කරන්නේ කෙසේද?",
+        "answer": "ඔබේ ඊමේල්, දුරකථන අංකය, මුරපදය, සහ අවශ්‍ය ඕනෑම හැඳුනුම්පත් තොරතුරු සපයන්න. කොන්දේසිවලට එකඟ වී පෝරමය ඉදිරිපත් කරන්න."
+      },
+      {
+        "question": "මගේ මුරපදය අමතක විය. මම කුමක් කළ යුතුද?",
+        "answer": "'මුරපදය අමතකයි' විකල්පය භාවිතා කර ඔබේ ඊමේල් හෝ දුරකථනයට යවන ලද උපදෙස් අනුගමනය කරන්න."
+      },
+      {
+        "question": "මට ඇතුළු විය නොහැක්කේ ඇයි?",
+        "answer": "ඔබේ ඇතුළු වීමේ විස්තර නිවැරදිදැයි පරීක්ෂා කරන්න. ගැටලුව පවතී නම්, ඔබේ ගිණුම තාවකාලිකව නවත්වනු ලැබීමට හෝ සත්‍යාපනය අවශ්‍ය විය හැකිය."
+      }
+    ],
+    "Depositing": [
+      {
+        "question": "How do I deposit funds?",
+        "answer": "Go to the 'Wallet' or 'Deposit' section, select your preferred payment method, enter the amount, and confirm."
+      },
+      {
+        "question": "What payment methods does Betheven accept?",
+        "answer": "We support bank transfers, mobile money, cryptocurrency, and other regional payment options."
+      },
+      {
+        "question": "My deposit has not arrived. What should I do?",
+        "answer": "Check your transaction status. If delayed, contact support with proof of payment."
+      },
+      {
+        "question": "Why was my deposit declined?",
+        "answer": "There are several possible reasons: your payment method may not support online gaming transactions; the payment details may be incorrect; your account may require verification; you may have exceeded deposit limits or the transfer may have failed due to technical or network issues."
+      },
+      {
+        "question": "Is there a minimum deposit amount?",
+        "answer": "Yes. Most payment methods have a minimum deposit amount that can depend on your region or the method you choose. Please check the 'Deposit' page or your payment method’s terms for the exact minimum."
+      },
+      {
+        "question": "Can I use more than one payment method for deposits?",
+        "answer": "Yes. You may use multiple deposit methods (for example cards, mobile money, bank transfer), provided they are registered in your name and verified. Some methods may be restricted by region."
+      },
+      {
+        "question": "How long does my deposit take to reflect in my account?",
+        "answer": "Deposits via mobile money or e-wallets are often processed instantly. Other methods may take a few minutes to a few hours depending on verification, your bank, or regional conditions. If it’s been more than 30 minutes, contact support with your transaction details."
+      },
+      {
+        "question": "Are there fees for depositing?",
+        "answer": "Some payment methods may charge a fee, either from your payment provider or from the platform. Always check the payment method details to know if any fee applies."
+      },
+      {
+        "question": "What happens if I send money to the wrong account number or reference?",
+        "answer": "If you use the wrong account number, agent number, or reference, your transaction may be delayed or rejected. You should keep your payment receipt or screenshot, provide correct details to support, and wait while the issue is resolved."
+      }
+    ],
+    "Account Dashboard": [
+      {
+        "question": "What can I do in my dashboard?",
+        "answer": "You can view your balance, track bets, update profile details, check bonuses, and manage security settings."
+      },
+      {
+        "question": "How can I update my personal information?",
+        "answer": "Go to 'Profile Settings' and update the available fields. Some details may require verification."
+      }
+    ],
+    "Casino": [
+      {
+        "question": "What casino games are available?",
+        "answer": "Betheven offers slots, live casino tables, roulette, blackjack, crash games, and more."
+      },
+      {
+        "question": "Are the casino games fair?",
+        "answer": "Yes, games are provided by certified developers and use RNG technology to ensure fairness."
+      }
+    ],
+    "Bonuses and Referrals": [
+      {
+        "question": "How do I claim a bonus?",
+        "answer": "Visit the 'Bonuses' section, select the offer you want, and follow the instructions."
+      },
+      {
+        "question": "How does the referral program work?",
+        "answer": "Share your referral link. When users register and play using your link, you earn rewards based on their activity."
+      },
+      {
+        "question": "Why didn't I receive my bonus?",
+        "answer": "Ensure you met all bonus requirements such as minimum deposit or wagering rules."
+      }
+    ],
+    "Sports Betting": [
+      {
+        "question": "How do I place a sports bet?",
+        "answer": "Choose a sport, select a match, pick your odds, enter your stake, and confirm your bet."
+      },
+      {
+        "question": "What is live betting?",
+        "answer": "Live betting allows you to place bets on matches while they are happening in real time."
+      },
+      {
+        "question": "What are betting odds?",
+        "answer": "Odds represent the probability of an outcome and determine how much you can win."
+      }
+    ],
+    "Other Games and Products": [
+      {
+        "question": "What other games does Betheven provide?",
+        "answer": "In addition to sports and casino, we offer virtual games, esports, crash games, aviator, and other instant win products."
+      },
+      {
+        "question": "Are these games available 24/7?",
+        "answer": "Yes, most virtual and instant games are available at all times."
+      }
+    ],
+    "Withdraw": [
+      {
+        "question": "How do I withdraw my funds?",
+        "answer": "Go to the 'Withdraw' section, select a payment method, enter the amount, and submit your request."
+      },
+      {
+        "question": "How long do withdrawals take?",
+        "answer": "Withdrawal times vary depending on your payment method and verification status."
+      },
+      {
+        "question": "Why was my withdrawal declined?",
+        "answer": "Common reasons include incomplete verification, bonus wagering requirements, or incorrect payment details."
+      }
+    ],
+    "General Questions": [
+      {
+        "question": "Is Betheven safe?",
+        "answer": "Yes, Betheven uses secure encryption and follows industry standards to protect your data and funds."
+      },
+      {
+        "question": "How can I contact support?",
+        "answer": "You can reach us through live chat, email, or the support ticket system."
+      },
+      {
+        "question": "Does Betheven have responsible gaming tools?",
+        "answer": "Yes, we offer deposit limits, self-exclusion options, and activity control features."
+      }
+    ]
+  },
+  "Depositing Methods": {
+    "bKash": [
+      {
+        "question": "How do I deposit using bKash?",
+        "answer": "Go to the Deposit section on Betheven, select bKash as your payment method, enter the amount, and you will receive a bKash number. Send the exact amount to that number using 'Send Money'. After payment, submit the Transaction ID to confirm your deposit."
+      },
+      {
+        "question": "Is there any charge for bKash deposits?",
+        "answer": "Yes, standard bKash send money fees may apply depending on your amount."
+      },
+      {
+        "question": "How long does a bKash deposit take?",
+        "answer": "Deposits are usually processed instantly, but may take up to a few minutes during busy times."
+      }
+    ],
+    "Nagad": [
+      {
+        "question": "How do I deposit using Nagad?",
+        "answer": "Open the Deposit page on Betheven, choose Nagad, enter your deposit amount, and send the payment to the provided Nagad number using the ‘Send Money’ option. Enter your Transaction ID to confirm the deposit."
+      },
+      {
+        "question": "Do Nagad deposits require a Transaction ID?",
+        "answer": "Yes, you must enter your correct Transaction ID for fast and successful verification."
+      },
+      {
+        "question": "How long does a Nagad deposit take?",
+        "answer": "Nagad deposits are typically confirmed within 1–3 minutes."
+      }
+    ],
+    "Rocket": [
+      {
+        "question": "How do I deposit using Rocket?",
+        "answer": "Go to the Betheven Deposit section, choose Rocket, enter your deposit amount, and you will be shown a Rocket account number. Use the 'Send Money' or 'Cash Out' feature from your Rocket app or dial *322#. After sending the amount, submit your Transaction ID."
+      },
+      {
+        "question": "Do I need an agent number for Rocket deposits?",
+        "answer": "Betheven will provide the correct personal or agent Rocket number during the deposit process. Use only that number."
+      },
+      {
+        "question": "How long do Rocket deposits take?",
+        "answer": "Rocket deposits typically take 1–5 minutes depending on network conditions."
+      }
+    ],
+    "Upay": [
+      {
+        "question": "How do I deposit using Upay?",
+        "answer": "Go to the Deposit page, select Upay as your payment method, enter your amount, and send the money to the provided Upay number using the Upay app. After sending the funds, submit your Transaction ID for confirmation."
+      },
+      {
+        "question": "Are Upay deposits instant?",
+        "answer": "Yes, Upay deposits are usually instant, but may take up to 2 minutes during high traffic."
+      },
+      {
+        "question": "Is there any fee for Upay deposits?",
+        "answer": "Upay may charge a small transaction fee depending on the amount you deposit."
+      }
+    ]
+  }
+}

@@ -1,0 +1,1505 @@
+{
+  "TabTitles": {
+    "home": "Home",
+    "casino": "Casino",
+    "profile": "Profile",
+    "settings": "Settings"
+  },
+  "bottomNavigation": {
+    "home": "Home",
+    "sports": "Sports",
+    "myBets": "My Bets",
+    "casino": "Casino",
+    "menu": "Menu"
+  },
+  "Home": {
+    "title1": "Welcome to the Bet Heven",
+    "description": "This is a placeholder for the web app. You can add your content here.",
+    "login": "Go to Login",
+    "register": "Go to Register",
+    "forgotPassword": "Go to Forgot Password",
+    "resetPassword": "Go to Reset Password",
+    "verifyEmail": "Go to Verify Email",
+    "verifyPhone": "Go to Verify Phone",
+    "sessionTitle": "Session Information",
+    "sessionDescription": "This is a placeholder for the session information. You can add your content here."
+  },
+  "BettingHomePage": {
+    "auth": {
+      "login": {
+        "title": "Log in to Your Account",
+        "subtitle": "Welcome back, please log in to continue",
+        "formTitle": "Login Details",
+        "username": "Username",
+        "usernamePlaceholder": "Enter your username",
+        "password": "Password",
+        "passwordPlaceholder": "Enter your password",
+        "forgotPassword": "Forgot Password?",
+        "logIn": "Log In",
+        "loggingIn": "Logging In...",
+        "noAccount": "Don't have an account?",
+        "signUp": "Sign Up",
+        "success": "Logged in successfully",
+        "errors": {
+          "incorrectPassword": "This password is incorrect",
+          "userNotFound": "No user found with this username"
+        }
+      },
+      "register": {
+        "title": "Create Your Account",
+        "subtitle": "Join millions of users and start your journey today",
+        "benefits": {
+          "welcomeBonus": "Welcome Bonus",
+          "secure": "Secure & Safe",
+          "support": "24/7 Support"
+        },
+        "form": {
+          "referralBonusActive": "Referral Bonus Active!",
+          "promoCodeActive": "Promo Code Active!",
+          "code": "Code",
+          "bonus": "+Bonus",
+          "active": "Active",
+          "currency": "currency",
+          "personalInformation": "Personal Information",
+          "fullName": "Full Name",
+          "fullNamePlaceholder": "Enter your full name",
+          "emailAddress": "Email Address",
+          "emailPlaceholder": "your.email@example.com",
+          "phoneNumber": "Phone Number",
+          "phonePlaceholder": "Enter your phone number",
+          "accountCredentials": "Account Credentials",
+          "username": "Username",
+          "usernamePlaceholder": "Choose a unique username",
+          "password": "Password",
+          "passwordPlaceholder": "Create a strong password",
+          "passwordRequirement": "Must contain uppercase, lowercase, and number",
+          "selectBonus": "Select Your Welcome Bonus",
+          "noBonus": "I don't want a bonus",
+          "promoCodeOptional": "Promo Code (Optional)",
+          "promoCode": "Promo Code",
+          "promoCodePlaceholder": "Enter promo code",
+          "enterCode": "Enter code",
+          "newCode": "New Code",
+          "loading": "Loading...",
+          "creatingAccount": "Creating Account...",
+          "createAccount": "Create Account",
+          "alreadyHaveAccount": "Already have an account?",
+          "signIn": "Sign In",
+          "agreeToTerms": "By creating an account, you agree to our",
+          "terms": "Terms",
+          "and": "and",
+          "privacyPolicy": "Privacy Policy",
+          "checkingAvailability": "Checking availability...",
+          "usernameAvailable": "Username available",
+          "validatingPromo": "Validating promo code...",
+          "validPromoCode": "Valid promo code",
+          "discount": "discount",
+          "success": {
+            "accountCreated": "Account created successfully",
+            "signedIn": "Signed in successfully"
+          },
+          "errors": {
+            "usernameTaken": "Username is already taken",
+            "invalidPromoCode": "Invalid promo code",
+            "pleaseEnterValidPromo": "Please enter a valid promo code",
+            "captchaMismatch": "Verification code does not match",
+            "registrationFailed": "Registration failed. Please try again.",
+            "failedToSignIn": "Failed to sign in after registration",
+            "unexpectedResponse": "Unexpected response from server. Please try again.",
+            "networkError": "Network error. Please check your connection and try again.",
+            "failedToValidatePromo": "Failed to validate promo code"
+          }
+        }
+      },
+      "forgotPassword": {
+        "title": "Forgot Password",
+        "subtitle": "Enter your correct email & username to reset your password.",
+        "secure": "Secure & Safe",
+        "support": "24/7 Support",
+        "form": {
+          "compareDetails": "Compare Details",
+          "username": "Username",
+          "usernamePlaceholder": "Enter your username",
+          "email": "Email",
+          "emailPlaceholder": "Enter your email",
+          "submit": "Compare Details",
+          "submitting": "Submitting...",
+          "errors": {
+            "failedToSendOTP": "Failed to send OTP",
+            "invalidCredentials": "Invalid credentials"
+          }
+        }
+      },
+      "otp": {
+        "title": "Provide OTP to Reset Password",
+        "subtitle": "Welcome back, please enter the OTP sent to your email",
+        "secureOTP": "Secure OTP",
+        "sendOTP": "Send OTP",
+        "sending": "Sending OTP...",
+        "resendOTP": "Resend OTP",
+        "waitTime": "Please wait before entering OTP:",
+        "expired": "OTP expired. Please resend.",
+        "emailSentTo": "Email sent to:",
+        "verifying": "Verifying OTP...",
+        "errors": {
+          "invalidRequest": "Invalid request",
+          "invalidOTP": "Invalid OTP",
+          "tokenNotReceived": "Verification token not received"
+        }
+      },
+      "resetPassword": {
+        "title": "Create New Password",
+        "subtitle": "Create a new password to get back your account.",
+        "ensureRequirements": "Ensure requirements",
+        "verifyingToken": "Verifying reset token...",
+        "form": {
+          "newPassword": "New Password",
+          "newPasswordPlaceholder": "Enter your password",
+          "confirmPassword": "Confirm Password",
+          "confirmPasswordPlaceholder": "Re-type your password",
+          "passwordsMatched": "Passwords matched!",
+          "resetPassword": "Reset Password",
+          "resetting": "Resetting...",
+          "errors": {
+            "passwordsDoNotMatch": "Passwords do not match",
+            "invalidResetLink": "Invalid reset link. Please request a new password reset.",
+            "invalidOrExpiredToken": "Invalid or expired reset token",
+            "failedToVerifyToken": "Failed to verify reset token. Please try again.",
+            "failedToReset": "Failed to reset password. Please try again.",
+            "errorResetting": "Error resetting password"
+          },
+          "requestNewReset": "Request new password reset"
+        }
+      }
+    },
+    "football": "Football",
+    "cricket": "Cricket",
+    "tennis": "Tennis",
+    "basketball": "Basketball",
+    "baseball": "Baseball",
+    "hockey": "Hockey",
+    "volleyball": "Volleyball",
+    "esports": "eSports",
+    "olympics": "Olympics",
+    "specials": "Specials",
+    "sports": "Sports",
+    "live": "Live",
+    "casino": "Casino",
+    "liveCasino": "Live Casino",
+    "promotions": "Promotions",
+
+    "liveTitle": "Live",
+    "game1": {
+      "title": "UEFA Champions League English",
+      "team1": "Manchester City",
+      "team2": "Bayern Munich"
+    },
+    "game2": {
+      "title": "ATP Tour",
+      "player1": "Herbert A.",
+      "player2": "Zverev A."
+    },
+    "popularSlots": "Popular Slots",
+    "footer": {
+      "premierExperience": "Providing a premier online gaming experience.",
+      "licensed": "BetHeven is licensed and regulated.",
+      "settings": "Settings",
+      "languages": "Language",
+      "support": "Support",
+      "contactUs": "Contact Us",
+      "responsibleGaming": "Responsible Gambling",
+      "legal": "Legal",
+      "terms": "Terms of Service",
+      "privacy": "Privacy Policy",
+      "playResponsibly": "Play Responsibly.",
+      "addictive": "Gambling can be addictive.",
+      "copyright": "| BetHeven | All rights reserved.",
+      "socialSupport": "Social & Support",
+      "stayConnected": "Stay connected & protected",
+      "trustProcess": "Trust the process"
+    },
+    "locale": {
+      "en": "🇺🇸 English",
+      "bn": "🇧🇩 Bangla",
+      "hi": "🇮🇳 Hindi",
+      "ru": "🇷🇺 Russian",
+      "ne": "🇳🇵 Nepali",
+      "ar": "🇸🇦 Arabic",
+      "si": "🇱🇰 Sinhala"
+    },
+    "header": {
+      "offers": "Offers",
+      "join": "Join",
+      "logIn": "Log In"
+    },
+    "mainNavigation": {
+      "allSports": "All Sports",
+      "inPlay": "In-Play",
+      "casino": "Casino"
+    },
+    "mobileMenu": {
+      "sections": {
+        "main": "Main",
+        "account": "Account",
+        "more": "More"
+      },
+      "items": {
+        "sports": "Sports",
+        "casino": "Casino",
+        "referEarn": "Refer & Earn",
+        "notifications": "Notifications",
+        "chatSupport": "Chat & Support",
+        "responsibleGaming": "Responsible Gaming",
+        "settings": "Settings",
+        "language": "Language",
+        "offers": "Offers",
+        "androidIos": "Android / IOS",
+        "affiliate": "Partner Program & Affiliate"
+      },
+      "other": {
+        "welcome": "Welcome",
+        "id": "ID:",
+        "launchingGame": "Launching your game...",
+        "openMenu": "Open menu",
+        "mobileMenu": "Mobile Menu",
+        "deposit": "Deposit",
+        "withdraw": "Withdraw",
+        "signOut": "Sign Out",
+        "crash": "Crash",
+        "esports": "Esports"
+      },
+      "badges": {
+        "hot": "Hot",
+        "live": "Live"
+      }
+    },
+    "casinoSearch": {
+      "search": "Search",
+      "placeholder": "Search games, events, or providers",
+      "clearSearch": "Clear search",
+      "popularNow": "Popular Now",
+      "recentlyPlayed": "Recently played",
+      "viewAllGames": "View all games",
+      "popularCategories": "Popular Categories",
+      "launchingGame": "Launching game...",
+      "searching": "Searching...",
+      "unknownProvider": "Unknown provider",
+      "noGamesFound": "No games found for"
+    },
+    "scrollTabNavigation": {
+      "live": "Live",
+      "topEvents": "Top Events",
+      "popularGames": "Popular Games",
+      "bethevenExclusive": "Betheven Exclusive",
+      "liveCasino": "Live Casino",
+      "slots": "Slots",
+      "crash": "Crash",
+      "virtualGames": "Virtual Games",
+      "tableAndCard": "Table & Card",
+      "blackjack": "Blackjack",
+      "roulette": "Roulette",
+      "fishingAndArcade": "Fishing & Arcade",
+      "lotteryAndPoker": "Lottery & Poker",
+      "dragonTigerAndDice": "Dragon Tiger & Dice",
+      "others": "Others",
+      "sicBoAndOthers": "Sic Bo & Others"
+    },
+    "homePage": {
+      "placeBet": "Place Bet",
+      "seeAllLive": "See All Live",
+      "popularGames": "Popular Games",
+      "bethevenExclusive": "Betheven Exclusive",
+      "liveCasino": "Live Casino",
+      "slots": "Slots",
+      "crash": "Crash",
+      "virtualGames": "Virtual Games",
+      "tableAndCard": "Table & Card",
+      "blackjack": "Blackjack",
+      "roulette": "Roulette",
+      "fishingAndArcade": "Fishing & Arcade",
+      "lotteryAndPoker": "Lottery & Poker",
+      "dragonTigerAndDice": "Dragon Tiger & Dice",
+      "sicBoAndOthers": "Sic Bo & Others",
+      "topEvents": "Top Events"
+    },
+    "gameComponents": {
+      "subtitles": {
+        "dragonTigerAndDice": "Face the beast and roll the dice",
+        "lotteryAndPoker": "Test your luck and skill",
+        "fishingAndArcade": "Reel in arcade action",
+        "blackjack": "Go to the blackjack of games",
+        "roulette": "Spin to win big"
+      },
+      "buttonTexts": {
+        "explore": "Explore",
+        "viewAll": "View All",
+        "more": "More",
+        "goToBlackjack": "Go to Blackjack",
+        "goToHeven": "Go to Heven",
+        "heven": "Heven",
+        "goToHevenSubtitle": "Go to the heven of games"
+      },
+      "messages": {
+        "launchingGame": "Launching your game...",
+        "syncingFavorites": "Syncing favorites…",
+        "pleaseLoginToPlay": "Please log in to start playing.",
+        "pleaseLoginToManageFavorites": "Please log in to manage favorites.",
+        "unableToFavorite": "Unable to favorite this game.",
+        "unableToUpdateFavorites": "Unable to update favorites right now.",
+        "addedToFavorites": "added to favorites",
+        "removedFromFavorites": "removed from favorites"
+      }
+    },
+    "gamesProvider": {
+      "title": "Providers",
+      "viewAll": "View All",
+      "noProvidersAvailable": "No providers are available right now.",
+      "provider": "provider",
+      "providers": "providers"
+    },
+    "casinoPage": {
+      "all": "All",
+      "games": "Games",
+      "loadingProviders": "Loading providers...",
+      "failedToLoadProviders": "⚠️ Failed to load providers.",
+      "noProvidersAvailable": "No providers available.",
+      "myFavorites": "My Favorites",
+      "recentlyPlayed": "Recently Played",
+      "gamesCount": "games",
+      "showingGames": "Showing {count} of {total} games",
+      "showingGamesSimple": "Showing {count} games",
+      "noGamesFoundForFilter": "No games found for {filter}. Showing all games instead.",
+      "couldNotRefreshGamesList": "Could not refresh games list",
+      "errorOccurred": "An error occurred. Please try again later or check your connection.",
+      "somethingWentWrong": "Something went wrong",
+      "noGamesFound": "No games found",
+      "unableToLoadGames": "Unable to load games. Please refresh or try again.",
+      "noGamesMatchFilters": "No games match your filters or search. Try changing your search or filters and try again.",
+      "unableToLoadMoreGames": "Unable to load more games. Tap to retry.",
+      "loadingMore": "Loading more...",
+      "scrollToLoadMore": "Scroll to load more",
+      "allCaughtUp": "🎯 You're all caught up!",
+      "launchingGame": "Launching game...",
+      "missingGameReference": "Missing game reference.",
+      "mustBeLoggedInToAddFavorites": "You must be logged in to add games to favorites.",
+      "mustBeLoggedInToPlay": "You must be logged in to play games.",
+      "removedFromFavorites": "removed from favorites",
+      "addedToFavorites": "added to favorites",
+      "unableToUpdateFavorites": "Unable to update favorites right now.",
+      "failedToLoadMoreGames": "Failed to load more games",
+      "noPromotionsAvailable": "No promotions are available right now.",
+      "specialPromotion": "Special Promotion",
+      "viewDetails": "View details",
+      "previousSlide": "Previous slide",
+      "nextSlide": "Next slide",
+      "goToSlide": "Go to slide {number}",
+      "clearSearch": "Clear search",
+      "searchPlaceholder": "Search games, events, or providers",
+      "categories": {
+        "popular": "Popular",
+        "exclusive": "Betheven Exclusive",
+        "virtual": "Virtual Games",
+        "liveCasino": "Live Casino",
+        "slots": "Slots",
+        "crash": "Crash",
+        "blackjack": "Blackjack",
+        "tableAndCard": "Table & Card",
+        "roulette": "Roulette",
+        "fishingAndArcade": "Fishing & Arcade",
+        "lotteryAndPoker": "Lottery & Poker",
+        "dragonTigerAndDice": "Dragon Tiger & Dice",
+        "sicBoAndOthers": "Sic Bo & Others"
+      }
+    },
+    "notFound": {
+      "pageNotFound": "Page Not Found",
+      "somethingsMissing": "Something's missing",
+      "description": "Sorry, the page you are looking for doesn't exist or has been moved.",
+      "goBack": "Go Back",
+      "backToHome": "Back to Home"
+    },
+    "responsibleGaming": {
+      "title": "Responsible Gaming",
+      "heroDescription": "Mega Casino World is here to provide an excellent and enjoyable gaming experience and recognize our responsibility in preventing problematic activity.",
+      "ourCommitment": {
+        "title": "Our Commitment",
+        "description": "We advise all players to take into account the following, and not game irresponsibly:"
+      },
+      "advice": {
+        "title": "Advice for Responsible Gaming",
+        "subtitle": "Essential Guidelines",
+        "items": {
+          "playForEntertainment": "Play for entertainment, not to make money.",
+          "avoidChasingLosses": "Avoid chasing losses.",
+          "establishLimits": "Establish limits for yourself.",
+          "doNotInterfere": "Do not let gambling interfere with your daily responsibilities.",
+          "neverGambleUnless": "Never gamble unless you can cover losses.",
+          "takeBreaks": "Take breaks."
+        }
+      },
+      "selfAssessment": {
+        "title": "Self-Assessment Questions",
+        "subtitle": "Take Action if Most Answers are \"YES\"",
+        "description": "See the below questions. If your answer to the majority of them is \"YES\", we advise you take action to prevent gambling from negatively impacting your life:",
+        "questions": {
+          "affectWork": "Does gambling affect your work?",
+          "causedArguments": "Has gambling caused arguments with family/friends?",
+          "returnToWinBack": "Do you always return to win back your losses?",
+          "borrowedMoney": "Have you borrowed money to gamble?",
+          "sourceOfIncome": "Do you see gambling as a source of income?",
+          "difficultToLimit": "Do you find it difficult to limit your gambling?"
+        }
+      },
+      "whatToDo": {
+        "title": "What to Do?",
+        "subtitle": "Get Help & Support",
+        "description": "Listed below are reputed organizations committed to helping those who struggle with gambling problems, and can be contacted at any time:",
+        "organizations": {
+          "gamblersAnonymous": {
+            "name": "Gamblers Anonymous",
+            "description": "A fellowship of men and women who share their experience, strength and hope with each other."
+          },
+          "gamblingTherapy": {
+            "name": "Gambling Therapy",
+            "description": "Global service offering support and advice to anyone affected by problem gambling."
+          },
+          "gamCare": {
+            "name": "GamCare",
+            "description": "Leading provider of support, advice and free counseling for the prevention and treatment of problem gambling."
+          }
+        }
+      },
+      "howWeCanHelp": {
+        "title": "How We Can Help?",
+        "subtitle": "Self-Exclusion & Support",
+        "description": "We advise all players who are concerned about their gambling behavior to take a break by excluding themselves from their gaming account. Self-exclusion will lock your account for a minimum of 6 months and no promotional material will be sent.",
+        "contactSupport": "Contact our experienced Customer Support team at any time to request this and they will kindly assist you.",
+        "coolingOffPeriod": "A 7 day cooling off period is also available.",
+        "contactOtherSites": "We recommend that you contact all other gambling sites where you have an account and request self-exclusion there also."
+      },
+      "underageGambling": {
+        "title": "Underage Gambling",
+        "subtitle": "Age Restrictions & Protection",
+        "description": "Players must be of legal gambling age in their jurisdiction (at least 18+) in order to play at Site Name. It is their responsibility to be aware of the age restriction where they reside and play, and to confirm their legitimacy when creating an account at Site Name.",
+        "adviseParents": "We also advise parents to do the following:",
+        "tips": {
+          "passwordProtect": "Password protect computer, mobile, and/or tablet.",
+          "doNotLeaveDevice": "Do not leave device unattended when logged into your account.",
+          "makeSureDetails": "Make sure all account details and credit cards are inaccessible to children.",
+          "doNotSavePasswords": "Do not save passwords on your computer, write them down and keep somewhere out of reach.",
+          "downloadFiltering": "Download filtering software (e.g. Net Nanny) to prevent minors from accessing inappropriate sites."
+        }
+      },
+      "importantReminder": {
+        "title": "Important Reminder",
+        "description": "Gambling should be fun and entertaining. If you feel that gambling is becoming a problem, please seek help immediately. Our Customer Support team is available 24/7 to assist with self-exclusion requests.",
+        "mustBe18": "You must be 18+ years old to use our services",
+        "canBeAddictive": "Gambling can be addictive - please play responsibly",
+        "setLimits": "Set limits and stick to them"
+      }
+    },
+    "referral": {
+      "poster": {
+        "alt": "Referral Program Banner",
+        "closeBanner": "Close banner"
+      },
+      "hero": {
+        "title": "Earn with every friend who plays",
+        "description": "Share your code, let friends deposit, and watch your referral wallet climb toward the next transfer.",
+        "earnPerFriend": "Earn ৳{amount} per friend",
+        "transferWhenWallet": "Transfer when wallet ≥ ৳{amount}",
+        "friendsDeposit": "Friends deposit ৳{amount}+"
+      },
+      "share": {
+        "shareInstantly": "Share instantly",
+        "copyCodeOrOpen": "Copy your code or open the share kit to broadcast everywhere.",
+        "referralCode": "Referral code",
+        "copyLink": "Copy link",
+        "copied": "Copied",
+        "shareKit": "Share kit",
+        "referralLinkCopied": "Referral link copied to clipboard"
+      },
+      "wallet": {
+        "referralWallet": "Referral wallet",
+        "goal": "Goal",
+        "progressToNextTransfer": "Progress to next transfer",
+        "canTransferNow": "You can transfer the full referral wallet now.",
+        "needMoreToUnlock": "Need {amount} more to unlock the transfer.",
+        "transfer": "Transfer",
+        "transferring": "Transferring...",
+        "viewHistory": "View history",
+        "transferredToMainWallet": "Transferred ৳{amount} to your main wallet.",
+        "needAmountToTransfer": "You need ৳{amount} in your referral wallet to transfer.",
+        "failedToTransfer": "Failed to transfer referral balance. Please try again."
+      },
+      "overview": {
+        "totalReferrals": "Total Referrals",
+        "earnedSoFar": "{amount} earned so far",
+        "pendingRewards": "Pending Rewards",
+        "waiting": "{amount} waiting",
+        "activeTransfers": "Active Transfers",
+        "movedToMainWallet": "{amount} moved to main wallet"
+      },
+      "insights": {
+        "pendingRewards": "Pending rewards",
+        "friendsMatched": "{count} friend{plural} already matched",
+        "inviteMoreFriends": "Invite more friends to unlock rewards",
+        "walletReady": "Wallet ready to transfer now",
+        "needMoreToTransfer": "Need {amount} more to transfer"
+      },
+      "benefits": {
+        "instantTracking": {
+          "title": "Instant tracking",
+          "description": "See every referral move from Pending → Ready → Transferred with real-time stats."
+        },
+        "transparentRules": {
+          "title": "Transparent rules",
+          "description": "Friends only need one qualifying deposit of ৳{amount} to credit your wallet."
+        },
+        "fastPayouts": {
+          "title": "Fast payouts",
+          "description": "Reach ৳{amount} and move the entire referral wallet to your main balance instantly."
+        }
+      },
+      "howItWorks": {
+        "title": "How it works",
+        "description": "Just three simple steps to turn invites into balance.",
+        "step": "Step {number}",
+        "shareYourCode": {
+          "title": "Share Your Code",
+          "description": "Send your referral code to friends"
+        },
+        "theyDeposit": {
+          "title": "They Deposit",
+          "description": "Friends deposit at least ৳{amount}"
+        },
+        "earnAndTransfer": {
+          "title": "Earn & Transfer",
+          "description": "Earn ৳{rewardAmount} per friend and transfer at ৳{transferThreshold}"
+        }
+      },
+      "benefitsAndFaqs": {
+        "title": "Benefits & FAQs",
+        "description": "Keep these points in mind while sharing your code."
+      },
+      "rewardsReady": {
+        "title": "Referral rewards ready",
+        "description": "{amount} from {count} referral{plural} waiting in your referral wallet.",
+        "transferToMainWallet": "Transfer to main wallet"
+      },
+      "history": {
+        "title": "Referral History",
+        "description": "Track your referrals and rewards",
+        "total": "Total",
+        "allTime": "All Time",
+        "filters": {
+          "all": "All",
+          "awaitingDeposit": "Awaiting deposit",
+          "readyToTransfer": "Ready to transfer",
+          "transferred": "Transferred"
+        },
+        "status": {
+          "transferred": "Transferred",
+          "awaitingDeposit": "Awaiting Deposit",
+          "readyToTransfer": "Ready to Transfer",
+          "expired": "Expired",
+          "unknown": "Unknown"
+        },
+        "statusMessages": {
+          "transferredToMainWallet": "Transferred to your main wallet.",
+          "addedToReferralWallet": "৳{amount} added to your referral wallet. Transfer once wallet ≥ ৳{threshold}.",
+          "waitingForDeposit": "Waiting for their first deposit of ৳{amount} or more."
+        },
+        "readyAmount": "Ready amount: {amount}",
+        "transferAt": "Transfer at {amount}",
+        "noReferralsYet": "No referrals yet",
+        "nothingHere": "Nothing here",
+        "shareCodeToEarn": "Share your referral code and start earning rewards.",
+        "trySwitchingFilters": "Try switching filters.",
+        "showingReferrals": "Showing {filtered} of {total} referral{plural}",
+        "totalRewards": "Total Rewards"
+      },
+      "socialShare": {
+        "title": "Share with Friends",
+        "description": "Spread the word and earn rewards",
+        "whatsapp": "WhatsApp",
+        "telegram": "Telegram",
+        "facebook": "Facebook",
+        "twitter": "Twitter",
+        "moreShareOptions": "More Share Options",
+        "yourReferralCode": "Your Referral Code",
+        "shareText": "Join me on BetApp and get amazing bonuses! Use my referral code: {code}",
+        "shareTitle": "Join BetApp"
+      }
+    },
+    "bonuses": {
+      "pageTitle": "Bonuses",
+      "wallet": {
+        "title": "Bonus Wallet",
+        "bonusBalance": "Bonus Balance",
+        "transferUnlocked": "Transfer unlocked when Main ≤ 50 BDT",
+        "transfer": "Transfer",
+        "transferring": "Transferring…",
+        "locked": "Locked (Main > 50 or No Bonus)"
+      },
+      "sections": {
+        "firstDeposit": {
+          "title": "First Deposit Bonus",
+          "badgeLabel": "First Deposit"
+        },
+        "dailyLoss": {
+          "title": "Daily Loss Bonus",
+          "badgeLabel": "Daily Loss"
+        },
+        "other": {
+          "title": "Other Bonuses",
+          "badgeLabel": "Bonus"
+        }
+      },
+      "card": {
+        "goesToMain": "Goes to Main Wallet",
+        "goesToBonus": "Goes to Bonus Wallet",
+        "expires": "Expires:",
+        "claimNow": "Claim Now",
+        "claiming": "Claiming…",
+        "expired": "Expired",
+        "pending": "Pending",
+        "claimed": "Claimed",
+        "rejected": "Rejected",
+        "alreadyClaimed": "Already claimed",
+        "cashBonus": "Cash bonus",
+        "walletBonus": "Wallet bonus"
+      }
+    },
+    "privacy": {
+      "pageTitle": "Privacy Policy",
+      "hero": {
+        "title": "Privacy Policy",
+        "description": "Your privacy and data security are our top priority. Learn how we protect and handle your information."
+      },
+      "lastUpdated": "Last Updated:",
+      "version": "Version",
+      "quickActions": {
+        "exportData": {
+          "title": "Export Data",
+          "description": "Download your personal data"
+        },
+        "deleteAccount": {
+          "title": "Delete Account",
+          "description": "Permanently remove your data"
+        },
+        "privacySettings": {
+          "title": "Privacy Settings",
+          "description": "Manage your preferences"
+        },
+        "requestInfo": {
+          "title": "Request Info",
+          "description": "Ask about your data"
+        }
+      },
+      "sections": {
+        "section": "Section",
+        "of": "of",
+        "information": {
+          "title": "Information We Collect"
+        },
+        "usage": {
+          "title": "How We Use Your Information"
+        },
+        "protection": {
+          "title": "Data Protection"
+        },
+        "sharing": {
+          "title": "Information Sharing"
+        },
+        "cookies": {
+          "title": "Cookies & Tracking"
+        },
+        "rights": {
+          "title": "Your Rights"
+        },
+        "retention": {
+          "title": "Data Retention"
+        },
+        "contact": {
+          "title": "Contact & Support"
+        }
+      },
+      "importantNotice": {
+        "title": "Important Security Notice",
+        "description": "We take your privacy seriously and are committed to protecting your personal information. Our security measures are regularly updated to ensure the highest level of protection.",
+        "tips": {
+          "strongPasswords": "Always use strong, unique passwords",
+          "twoFactor": "Enable two-factor authentication when available",
+          "updateContact": "Keep your contact information up to date",
+          "reviewActivity": "Review your account activity regularly"
+        }
+      },
+      "compliance": {
+        "title": "Compliance & Regulations",
+        "description": "Our privacy practices comply with international data protection regulations including:",
+        "updateNote": "We regularly update our policies to ensure compliance with evolving global privacy standards."
+      },
+      "cta": {
+        "title": "Questions About Your Privacy?",
+        "description": "Our support team is here to help with any privacy-related questions or concerns.",
+        "contactSupport": "Contact Support",
+        "downloadPDF": "Download PDF"
+      }
+    },
+    "terms": {
+      "pageTitle": "Terms & Conditions",
+      "hero": {
+        "title": "Terms & Conditions",
+        "description": "Please read these terms carefully before using our services. Your access and use constitutes agreement."
+      },
+      "lastUpdated": "Last Updated:",
+      "version": "Version",
+      "effectiveImmediately": "Effective immediately for all users",
+      "importantPoints": {
+        "updates": {
+          "title": "Updates",
+          "description": "Terms updated regularly"
+        },
+        "security": {
+          "title": "Security",
+          "description": "Your protection matters"
+        },
+        "compliance": {
+          "title": "Compliance",
+          "description": "Local laws apply"
+        },
+        "access": {
+          "title": "Access",
+          "description": "Mobile terms apply"
+        }
+      },
+      "sections": {
+        "section": "Section",
+        "of": "of",
+        "acceptance": {
+          "title": "Acceptance of Terms"
+        },
+        "account": {
+          "title": "Account Registration"
+        },
+        "betting": {
+          "title": "Betting Rules"
+        },
+        "financial": {
+          "title": "Financial Terms"
+        },
+        "responsible": {
+          "title": "Responsible Gaming"
+        },
+        "intellectual": {
+          "title": "Intellectual Property"
+        },
+        "liability": {
+          "title": "Limitation of Liability"
+        },
+        "termination": {
+          "title": "Termination"
+        },
+        "governing": {
+          "title": "Governing Law"
+        },
+        "contact": {
+          "title": "Contact Information"
+        }
+      },
+      "importantNotice": {
+        "title": "Important Legal Notice",
+        "description": "These Terms and Conditions constitute a legally binding agreement between you and BetApp. By using our services, you acknowledge that you have read, understood, and agreed to these terms.",
+        "points": {
+          "ageRequirement": "You must be 18+ years old to use our services",
+          "responsibleGaming": "Gambling can be addictive - please play responsibly",
+          "amendTerms": "We reserve the right to amend these terms at any time",
+          "violation": "Violation of terms may result in account termination"
+        }
+      },
+      "acceptance": {
+        "title": "Your Acceptance",
+        "description": "By creating an account, making a deposit, or placing a bet, you confirm that you:",
+        "points": {
+          "age18": "Are 18 years or older",
+          "readTerms": "Have read these terms",
+          "agree": "Agree to be bound by them",
+          "accept": "Accept all provisions"
+        },
+        "disagree": "If you do not agree with any part of these terms, you must not use our services."
+      },
+      "cta": {
+        "title": "Questions About Our Terms?",
+        "description": "Contact our legal team for any clarification regarding these terms and conditions.",
+        "contactLegal": "Contact Legal Team",
+        "downloadPDF": "Download PDF"
+      }
+    },
+    "withdraw": {
+      "pageTitle": "Withdraw Funds",
+      "header": {
+        "title": "Withdraw Funds",
+        "availableBalance": "Available Balance:"
+      },
+      "turnover": {
+        "title": "Turnover requirement",
+        "remaining": "remaining",
+        "allSet": "All set! You can withdraw anytime.",
+        "viewDetails": "View details",
+        "depositOn": "Deposit on",
+        "completeMore": "more gameplay to unlock withdrawals.",
+        "complete": "Complete"
+      },
+      "form": {
+        "choosePaymentMethod": "Choose Payment Method",
+        "accountDetails": "Account Details",
+        "accountNumber": "Account Number",
+        "mobileNumber": "Mobile Number",
+        "walletAddress": "Wallet Address",
+        "accountHolderName": "Account Holder Name",
+        "walletLabel": "Wallet Label/Name",
+        "bankName": "Bank Name",
+        "branchName": "Branch Name",
+        "routingNumber": "Routing Number",
+        "network": "Network",
+        "selectNetwork": "Select a Network",
+        "chooseNetwork": "Choose your preferred blockchain network",
+        "networkRequired": "Network Required",
+        "placeholders": {
+          "enterAccountNumber": "Enter account number",
+          "enterMobileNumber": "Enter mobile number (01XXXXXXXXX)",
+          "enterWalletAddress": "Enter wallet address (e.g., 0x... or bc1...)",
+          "enterAccountHolderName": "Enter account holder name",
+          "enterWalletLabel": "Enter wallet label (optional)",
+          "enterBankName": "Enter bank name",
+          "enterBranchName": "Enter branch name",
+          "enterRoutingNumber": "Enter routing number"
+        },
+        "networks": {
+          "BEP20": "BEP20 (BSC)",
+          "BEP20Desc": "Binance Smart Chain",
+          "TRC20": "TRC20 (TRON)",
+          "TRC20Desc": "TRON Network",
+          "BTC": "Bitcoin Network",
+          "BTCDesc": "Native Bitcoin",
+          "ERC20": "ERC20 (Ethereum)",
+          "ERC20Desc": "Ethereum Mainnet"
+        },
+        "submit": "Submit Withdrawal Request",
+        "processing": "Processing Request...",
+        "insufficientBalance": "Insufficient balance"
+      },
+      "errors": {
+        "completeTurnover": "Complete your turnover requirement before withdrawing.",
+        "completeTurnoverDesc": "Play through the required amount, then come back to request a withdrawal.",
+        "processingRequest": "Processing withdrawal request...",
+        "submittedSuccessfully": "Withdrawal request submitted successfully!",
+        "submittedSuccessfullyDesc": "Your request is being processed. You will be notified once completed.",
+        "failedToSubmit": "Failed to submit withdrawal request",
+        "failedToSubmitDesc": "Please check your details and try again.",
+        "unexpectedError": "An unexpected error occurred",
+        "unexpectedErrorDesc": "Please try again later or contact support if the problem persists."
+      },
+      "processingInfo": {
+        "title": "Processing Information:",
+        "mobileBanking": "Mobile Banking: ৳500 - ৳25,000 (2-6 hours)",
+        "bankTransfer": "Bank Transfer: ৳500 - ৳50,000 (24-48 hours)",
+        "cryptoWallet": "Crypto Wallet: ৳500 - ৳100,000 (1-3 hours)",
+        "verifyDetails": "Verify all details before submitting",
+        "networkRequired": "Network selection required for crypto"
+      },
+      "history": {
+        "title": "Withdrawal History",
+        "description": "Your withdrawal request history",
+        "recentDescription": "Your recent withdrawal requests and their status",
+        "noRequests": "No withdrawal requests yet",
+        "noRequestsDesc": "Your withdrawal history will appear here once you make your first request",
+        "requested": "Requested:",
+        "processed": "Processed:",
+        "note": "Note:",
+        "viewDetails": "View Details",
+        "viewAll": "View All Withdrawals",
+        "channels": {
+          "BKASH": "bKash",
+          "NAGAD": "Nagad",
+          "ROCKET": "Rocket",
+          "UPAY": "Upay",
+          "BANK": "Bank Transfer",
+          "BINANCE": "Binance"
+        }
+      },
+      "limits": {
+        "title": "Withdrawal Limits",
+        "description": "Your current withdrawal limits and usage",
+        "dailyLimit": "Daily Limit",
+        "monthlyLimit": "Monthly Limit",
+        "remaining": "remaining",
+        "dailyLimitReached": "Daily limit reached. You can withdraw again tomorrow.",
+        "monthlyLimitReached": "Monthly limit reached. Contact support for higher limits.",
+        "limitInfo": {
+          "title": "Limit Information",
+          "dailyReset": "Daily limit resets at midnight (12:00 AM)",
+          "monthlyReset": "Monthly limit resets on the 1st of each month",
+          "security": "Limits are set for security and compliance",
+          "contactSupport": "Contact support to request limit increases"
+        }
+      }
+    },
+    "turnover": {
+      "pageTitle": "Turnover",
+      "summary": {
+        "remainingTurnover": "Remaining turnover",
+        "totalTarget": "Total target",
+        "progress": "Progress",
+        "nextToClear": "Next to clear",
+        "deposit": "Deposit",
+        "placedOn": "Placed on",
+        "gameplayNeeded": "Gameplay needed:",
+        "congratulations": "Congratulations! You have fulfilled all turnover requirements.",
+        "distinctMatches": "Distinct Live Matches",
+        "matchesNeeded": "More live matches needed",
+        "distinctMatchesInfo": "Must bet on 4 different live sports matches"
+      },
+      "requirementList": {
+        "noRequirements": "No turnover requirements yet",
+        "noRequirementsDesc": "Your next deposit will create a turnover target. Keep playing to unlock withdrawals faster.",
+        "bonusAmount": "Bonus amount",
+        "depositAmount": "Deposit amount",
+        "addedOn": "Added on",
+        "played": "Played",
+        "target": "Target",
+        "remainingGameplay": "Remaining gameplay:",
+        "distinctMatches": "Distinct matches",
+        "matchesRequired": "matches required",
+        "status": {
+          "pending": "Pending",
+          "completed": "Completed",
+          "cancelled": "Cancelled"
+        }
+      },
+      "howItWorks": {
+        "title": "How turnover works",
+        "point1": "Every successful deposit creates a turnover target.",
+        "point2": "Only LIVE sports bets count toward the requirement.",
+        "point3": "You must bet on at least 4 different live matches.",
+        "point4": "Clear all pending turnover to unlock withdrawals instantly."
+      },
+      "error": {
+        "unableToLoad": "Unable to load turnover data right now. Please try again later."
+      }
+    },
+    "profile": {
+      "pageTitle": "Profile",
+      "backToMenu": "Back to menu",
+      "overview": {
+        "title": "Profile overview",
+        "primaryMember": "Primary member",
+        "accountId": "Account ID",
+        "referralCode": "Referral code",
+        "accountIdCopied": "Account ID copied",
+        "referralCodeCopied": "Referral code copied"
+      },
+      "wallet": {
+        "mainAccount": "Main account",
+        "deposit": "Deposit",
+        "withdraw": "Withdraw"
+      },
+      "referral": {
+        "shareAndEarn": "Share & earn",
+        "inviteFriends": "Invite friends, collect rewards",
+        "description": "Send your code and earn instant perks on their first deposit.",
+        "openReferralHub": "Open referral hub"
+      }
+    },
+    "settings": {
+      "pageTitle": "Settings",
+      "backToMenu": "Back to menu",
+      "header": {
+        "account": "Account",
+        "title": "Settings",
+        "description": "Main data, verified contacts, and sensitive controls."
+      },
+      "mainData": {
+        "title": "Main data",
+        "name": "Name",
+        "dateOfBirth": "Date of birth",
+        "countryOfRegistration": "Country of registration",
+        "gender": "Gender",
+        "nationality": "Nationality",
+        "address": "Address",
+        "city": "City",
+        "addDateOfBirth": "Add date of birth",
+        "notSet": "Not set"
+      },
+      "contactInfo": {
+        "title": "Contact info",
+        "phoneNumber": "Phone number",
+        "addPhoneNumber": "Add phone number",
+        "email": "Email",
+        "verified": "Verified",
+        "manage": "Manage",
+        "verify": "Verify",
+        "needToChange": "Need to change confirmed data?",
+        "contactSupport": "Contact support"
+      },
+      "security": {
+        "title": "Security",
+        "password": "Password",
+        "passwordHelper": "Tap to update password securely",
+        "change": "Change"
+      },
+      "otherSettings": {
+        "title": "Other settings",
+        "language": "Language",
+        "languageDescription": "Change app language",
+        "activeSessions": "Active sessions",
+        "logOutOtherDevices": "Log out on other devices",
+        "end": "End"
+      },
+      "logOut": "Log out",
+      "dialogs": {
+        "changePassword": {
+          "title": "Change password",
+          "description": "Update your password and we'll sign you out of other devices.",
+          "currentPassword": "Current password",
+          "newPassword": "New password",
+          "confirmPassword": "Confirm password",
+          "saving": "Saving...",
+          "savePassword": "Save password"
+        },
+        "profile": {
+          "saving": "Saving..."
+        },
+        "emailVerification": {
+          "title": "Email verification",
+          "description": "We'll send a six-digit code to {email}.",
+          "enterCode": "Enter the verification code sent to your email.",
+          "verificationCode": "Verification code",
+          "confirmEmail": "Confirm email",
+          "resendCode": "Resend code"
+        },
+        "phoneVerification": {
+          "managePhoneNumber": "Manage phone number",
+          "verifyPhoneNumber": "Verify phone number",
+          "description": "Enter your number and the OTP we send via SMS.",
+          "phoneNumber": "Phone number",
+          "oneTimeCode": "One-time code",
+          "verifyNumber": "Verify number",
+          "resendSMS": "Resend SMS"
+        }
+      }
+    },
+    "language": {
+      "pageTitle": "Language Settings",
+      "header": {
+        "category": "Preferences",
+        "title": "Language",
+        "description": "Choose your preferred language for the app interface."
+      },
+      "selectLanguage": "Select Language",
+      "active": "Active",
+      "info": {
+        "title": "Language Preference",
+        "description": "Your language preference will be saved and applied across all pages. The app will refresh to apply the changes."
+      }
+    },
+    "offers": {
+      "pageTitle": "Exclusive Offers",
+      "header": {
+        "title": "Exclusive Offers",
+        "description": "Claim amazing bonuses and rewards"
+      },
+      "stats": {
+        "activeOffers": "Active Offers",
+        "categories": "Categories",
+        "available": "Available"
+      },
+      "categories": {
+        "all": "All Offers",
+        "welcome": "Welcome",
+        "deposit": "Deposit",
+        "vip": "VIP",
+        "special": "Special"
+      },
+      "offer": {
+        "bonus": "Bonus",
+        "bonusAmount": "Bonus Amount",
+        "upTo": "Up to",
+        "minDeposit": "Min Deposit",
+        "maxBonus": "Max Bonus",
+        "claimOffer": "Claim Offer",
+        "termsApply": "Terms & Conditions apply",
+        "expires": "Expires",
+        "ongoing": "Ongoing",
+        "highlight": "Highlight"
+      },
+      "importantNotice": {
+        "title": "Important Notice",
+        "point1": "All bonuses are subject to terms and conditions",
+        "point2": "One offer per person, per household",
+        "point3": "Wagering requirements may apply",
+        "point4": "Please gamble responsibly"
+      },
+      "noOffers": {
+        "title": "No Offers Available",
+        "description": "Check back later for new promotions and bonuses!"
+      },
+      "carousel": {
+        "previousSlide": "Previous slide",
+        "nextSlide": "Next slide",
+        "goToSlide": "Go to slide {index}"
+      }
+    },
+    "menu": {
+      "profile": {
+        "title": "Profile",
+        "description": "Edit your personal information"
+      },
+      "settings": {
+        "title": "Settings",
+        "description": "App preferences and security"
+      },
+      "transactionHistory": {
+        "title": "Transaction History",
+        "description": "Your wallet transactions",
+        "pageTitle": "Transaction History",
+        "filterByStatus": "Filter by status & type",
+        "reset": "Reset",
+        "filters": {
+          "status": {
+            "all": "All",
+            "pending": "Pending",
+            "success": "Success",
+            "failed": "Failed"
+          },
+          "type": {
+            "deposits": "Deposits",
+            "withdrawals": "Withdrawals",
+            "bonuses": "Bonuses"
+          }
+        },
+        "card": {
+          "viewDetails": "View details",
+          "hideDetails": "Hide details",
+          "copyTrxId": "Copy trx id"
+        },
+        "details": {
+          "trxId": "Trx ID",
+          "providerId": "Provider ID",
+          "reference": "Reference",
+          "channel": "Channel",
+          "netAmount": "Net amount",
+          "balanceAfter": "Balance after",
+          "description": "Description"
+        },
+        "status": {
+          "success": "Success",
+          "pending": "Pending",
+          "failed": "Failed",
+          "cancelled": "Cancelled",
+          "reversed": "Reversed"
+        },
+        "types": {
+          "deposit": "Deposit",
+          "withdrawal": "Withdrawal",
+          "bonus": "Bonus",
+          "win": "Win",
+          "bet": "Bet",
+          "refund": "Refund",
+          "rollback": "Rollback"
+        },
+        "empty": {
+          "noTransactions": "No transactions yet",
+          "noTransactionsDesc": "Your transactions will appear here once you make your first deposit",
+          "noTransactionsFound": "No transactions found",
+          "tryAdjusting": "Try adjusting your search or filter criteria",
+          "makeFirstDeposit": "Make First Deposit"
+        },
+        "errors": {
+          "somethingWentWrong": "Something went wrong while loading transactions."
+        }
+      },
+      "betHistory": {
+        "title": "Bet History",
+        "description": "View all placed bets",
+        "pageTitle": "Bet History",
+        "filterResults": "Filter results",
+        "filters": {
+          "all": "All",
+          "bets": "Bets",
+          "wins": "Wins",
+          "refunds": "Refunds"
+        },
+        "empty": {
+          "title": "No bets found",
+          "description": "Start playing to see your betting history here."
+        },
+        "details": {
+          "description": "Description",
+          "game": "Game",
+          "round": "Round",
+          "provider": "Provider"
+        },
+        "messages": {
+          "refunded": "Refunded back to your wallet",
+          "winnings": "Congratulations! Winnings credited.",
+          "failedToLoad": "Failed to load bet history.",
+          "somethingWentWrong": "Something went wrong while loading bet history."
+        },
+        "status": {
+          "bet": "Bet",
+          "win": "Win",
+          "refund": "Refund",
+          "rollback": "Rollback"
+        }
+      },
+      "turnover": {
+        "title": "Turnover",
+        "description": "Your turnover stats"
+      },
+      "bonuses": {
+        "title": "Bonuses",
+        "description": "Your earned bonuses"
+      },
+      "referEarn": {
+        "title": "Refer & Earn",
+        "description": "Earn credit by inviting friends"
+      },
+      "liveChatSupport": {
+        "title": "Live Chat & Support",
+        "description": "24/7 live support",
+        "pageTitle": "Live Chat Support",
+        "pageSubtitle": "We're here to help you 24/7",
+        "pageDescription": "Chat window will open automatically. Start a conversation with our support team."
+      },
+      "favorites": {
+        "title": "Favorites",
+        "description": "Your saved games"
+      },
+      "responsibleGaming": {
+        "title": "Responsible Gaming",
+        "description": "Set limits & controls"
+      },
+      "helpCenter": {
+        "title": "Help Center",
+        "description": "Help, guides & answers"
+      },
+      "deposit": "Deposit",
+      "withdraw": "Withdraw",
+      "signOut": "Sign Out"
+    }
+  },
+  "help_center": {
+    "Getting Started": [
+      {
+        "question": "What is Betheven?",
+        "answer": "Betheven is an online betting platform offering sports betting, casino games, live games, and other entertainment products."
+      },
+      {
+        "question": "How do I create an account on Betheven?",
+        "answer": "Click the 'Sign Up' button on the homepage, fill in your basic details, verify your information, and complete registration."
+      },
+      {
+        "question": "Is Betheven available on mobile?",
+        "answer": "Yes, you can access Betheven through any mobile browser. A mobile app may also be available depending on your region."
+      }
+    ],
+    "Registration and Login": [
+      {
+        "question": "How do I register a new account?",
+        "answer": "Provide your email, phone number, password, and any required ID information. Agree to the terms and submit the form."
+      },
+      {
+        "question": "I forgot my password. What should I do?",
+        "answer": "Use the 'Forgot Password' option and follow the instructions sent to your email or phone."
+      },
+      {
+        "question": "Why can't I log in?",
+        "answer": "Check if your login details are correct. If the issue persists, your account may be suspended or require verification."
+      }
+    ],
+    "Depositing": [
+      {
+        "question": "How do I deposit funds?",
+        "answer": "Go to the 'Wallet' or 'Deposit' section, select your preferred payment method, enter the amount, and confirm."
+      },
+      {
+        "question": "What payment methods does Betheven accept?",
+        "answer": "We support bank transfers, mobile money, cryptocurrency, and other regional payment options."
+      },
+      {
+        "question": "My deposit has not arrived. What should I do?",
+        "answer": "Check your transaction status. If delayed, contact support with proof of payment."
+      },
+      {
+        "question": "Why was my deposit declined?",
+        "answer": "There are several possible reasons: your payment method may not support online gaming transactions; the payment details may be incorrect; your account may require verification; you may have exceeded deposit limits or the transfer may have failed due to technical or network issues."
+      },
+      {
+        "question": "Is there a minimum deposit amount?",
+        "answer": "Yes. Most payment methods have a minimum deposit amount that can depend on your region or the method you choose. Please check the 'Deposit' page or your payment method’s terms for the exact minimum."
+      },
+      {
+        "question": "Can I use more than one payment method for deposits?",
+        "answer": "Yes. You may use multiple deposit methods (for example cards, mobile money, bank transfer), provided they are registered in your name and verified. Some methods may be restricted by region."
+      },
+      {
+        "question": "How long does my deposit take to reflect in my account?",
+        "answer": "Deposits via mobile money or e-wallets are often processed instantly. Other methods may take a few minutes to a few hours depending on verification, your bank, or regional conditions. If it’s been more than 30 minutes, contact support with your transaction details."
+      },
+      {
+        "question": "Are there fees for depositing?",
+        "answer": "Some payment methods may charge a fee, either from your payment provider or from the platform. Always check the payment method details to know if any fee applies."
+      },
+      {
+        "question": "What happens if I send money to the wrong account number or reference?",
+        "answer": "If you use the wrong account number, agent number, or reference, your transaction may be delayed or rejected. You should keep your payment receipt or screenshot, provide correct details to support, and wait while the issue is resolved."
+      }
+    ],
+    "Account Dashboard": [
+      {
+        "question": "What can I do in my dashboard?",
+        "answer": "You can view your balance, track bets, update profile details, check bonuses, and manage security settings."
+      },
+      {
+        "question": "How can I update my personal information?",
+        "answer": "Go to 'Profile Settings' and update the available fields. Some details may require verification."
+      }
+    ],
+    "Casino": [
+      {
+        "question": "What casino games are available?",
+        "answer": "Betheven offers slots, live casino tables, roulette, blackjack, crash games, and more."
+      },
+      {
+        "question": "Are the casino games fair?",
+        "answer": "Yes, games are provided by certified developers and use RNG technology to ensure fairness."
+      }
+    ],
+    "Bonuses and Referrals": [
+      {
+        "question": "How do I claim a bonus?",
+        "answer": "Visit the 'Bonuses' section, select the offer you want, and follow the instructions."
+      },
+      {
+        "question": "How does the referral program work?",
+        "answer": "Share your referral link. When users register and play using your link, you earn rewards based on their activity."
+      },
+      {
+        "question": "Why didn't I receive my bonus?",
+        "answer": "Ensure you met all bonus requirements such as minimum deposit or wagering rules."
+      }
+    ],
+    "Sports Betting": [
+      {
+        "question": "How do I place a sports bet?",
+        "answer": "Choose a sport, select a match, pick your odds, enter your stake, and confirm your bet."
+      },
+      {
+        "question": "What is live betting?",
+        "answer": "Live betting allows you to place bets on matches while they are happening in real time."
+      },
+      {
+        "question": "What are betting odds?",
+        "answer": "Odds represent the probability of an outcome and determine how much you can win."
+      }
+    ],
+    "Other Games and Products": [
+      {
+        "question": "What other games does Betheven provide?",
+        "answer": "In addition to sports and casino, we offer virtual games, esports, crash games, aviator, and other instant win products."
+      },
+      {
+        "question": "Are these games available 24/7?",
+        "answer": "Yes, most virtual and instant games are available at all times."
+      }
+    ],
+    "Withdraw": [
+      {
+        "question": "How do I withdraw my funds?",
+        "answer": "Go to the 'Withdraw' section, select a payment method, enter the amount, and submit your request."
+      },
+      {
+        "question": "How long do withdrawals take?",
+        "answer": "Withdrawal times vary depending on your payment method and verification status."
+      },
+      {
+        "question": "Why was my withdrawal declined?",
+        "answer": "Common reasons include incomplete verification, bonus wagering requirements, or incorrect payment details."
+      }
+    ],
+    "General Questions": [
+      {
+        "question": "Is Betheven safe?",
+        "answer": "Yes, Betheven uses secure encryption and follows industry standards to protect your data and funds."
+      },
+      {
+        "question": "How can I contact support?",
+        "answer": "You can reach us through live chat, email, or the support ticket system."
+      },
+      {
+        "question": "Does Betheven have responsible gaming tools?",
+        "answer": "Yes, we offer deposit limits, self-exclusion options, and activity control features."
+      }
+    ]
+  },
+  "Depositing Methods": {
+    "bKash": [
+      {
+        "question": "How do I deposit using bKash?",
+        "answer": "Go to the Deposit section on Betheven, select bKash as your payment method, enter the amount, and you will receive a bKash number. Send the exact amount to that number using 'Send Money'. After payment, submit the Transaction ID to confirm your deposit."
+      },
+      {
+        "question": "Is there any charge for bKash deposits?",
+        "answer": "Yes, standard bKash send money fees may apply depending on your amount."
+      },
+      {
+        "question": "How long does a bKash deposit take?",
+        "answer": "Deposits are usually processed instantly, but may take up to a few minutes during busy times."
+      }
+    ],
+    "Nagad": [
+      {
+        "question": "How do I deposit using Nagad?",
+        "answer": "Open the Deposit page on Betheven, choose Nagad, enter your deposit amount, and send the payment to the provided Nagad number using the ‘Send Money’ option. Enter your Transaction ID to confirm the deposit."
+      },
+      {
+        "question": "Do Nagad deposits require a Transaction ID?",
+        "answer": "Yes, you must enter your correct Transaction ID for fast and successful verification."
+      },
+      {
+        "question": "How long does a Nagad deposit take?",
+        "answer": "Nagad deposits are typically confirmed within 1–3 minutes."
+      }
+    ],
+    "Rocket": [
+      {
+        "question": "How do I deposit using Rocket?",
+        "answer": "Go to the Betheven Deposit section, choose Rocket, enter your deposit amount, and you will be shown a Rocket account number. Use the 'Send Money' or 'Cash Out' feature from your Rocket app or dial *322#. After sending the amount, submit your Transaction ID."
+      },
+      {
+        "question": "Do I need an agent number for Rocket deposits?",
+        "answer": "Betheven will provide the correct personal or agent Rocket number during the deposit process. Use only that number."
+      },
+      {
+        "question": "How long do Rocket deposits take?",
+        "answer": "Rocket deposits typically take 1–5 minutes depending on network conditions."
+      }
+    ],
+    "Upay": [
+      {
+        "question": "How do I deposit using Upay?",
+        "answer": "Go to the Deposit page, select Upay as your payment method, enter your amount, and send the money to the provided Upay number using the Upay app. After sending the funds, submit your Transaction ID for confirmation."
+      },
+      {
+        "question": "Are Upay deposits instant?",
+        "answer": "Yes, Upay deposits are usually instant, but may take up to 2 minutes during high traffic."
+      },
+      {
+        "question": "Is there any fee for Upay deposits?",
+        "answer": "Upay may charge a small transaction fee depending on the amount you deposit."
+      }
+    ]
+  }
+}

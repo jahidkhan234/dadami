@@ -1,0 +1,1500 @@
+{
+  "TabTitles": {
+    "home": "হোম",
+    "casino": "ক্যাসিনো",
+    "profile": "প্রোফাইল",
+    "settings": "সেটিংস"
+  },
+  "bottomNavigation": {
+    "home": "হোম",
+    "sports": "খেলাধুলা",
+    "myBets": "আমার বেট",
+    "casino": "ক্যাসিনো",
+    "menu": "মেনু"
+  },
+  "Home": {
+    "title": "Bet Heven অ্যাপে স্বাগতম",
+    "description": "এটি ওয়েব অ্যাপের জন্য একটি প্লেসহোল্ডার। আপনি এখানে আপনার কনটেন্ট যোগ করতে পারেন।",
+    "login": "লগইন পৃষ্ঠায় যান",
+    "register": "রেজিস্ট্রেশন পৃষ্ঠায় যান",
+    "forgotPassword": "পাসওয়ার্ড ভুলে গেছেন?",
+    "resetPassword": "পাসওয়ার্ড রিসেট করুন",
+    "verifyEmail": "ইমেইল যাচাই করুন",
+    "verifyPhone": "ফোন যাচাই করুন",
+    "sessionTitle": "সেশন সম্পর্কিত তথ্য",
+    "sessionDescription": "এটি সেশন সম্পর্কিত তথ্যের জন্য একটি প্লেসহোল্ডার। আপনি এখানে আপনার কনটেন্ট যোগ করতে পারেন।"
+  },
+  "BettingHomePage": {
+    "auth": {
+      "login": {
+        "title": "আপনার অ্যাকাউন্টে লগ ইন করুন",
+        "subtitle": "আবার স্বাগতম, চালিয়ে যেতে লগ ইন করুন",
+        "formTitle": "লগইন বিবরণ",
+        "username": "ইউজারনেম",
+        "usernamePlaceholder": "আপনার ইউজারনেম লিখুন",
+        "password": "পাসওয়ার্ড",
+        "passwordPlaceholder": "আপনার পাসওয়ার্ড লিখুন",
+        "forgotPassword": "পাসওয়ার্ড ভুলে গেছেন?",
+        "logIn": "লগ ইন",
+        "loggingIn": "লগ ইন করা হচ্ছে...",
+        "noAccount": "অ্যাকাউন্ট নেই?",
+        "signUp": "সাইন আপ করুন",
+        "success": "সফলভাবে লগ ইন করা হয়েছে",
+        "errors": {
+          "incorrectPassword": "এই পাসওয়ার্ডটি ভুল",
+          "userNotFound": "এই ইউজারনেম দিয়ে কোনো ব্যবহারকারী পাওয়া যায়নি"
+        }
+      },
+      "register": {
+        "title": "আপনার অ্যাকাউন্ট তৈরি করুন",
+        "subtitle": "লক্ষ লক্ষ ব্যবহারকারীর সাথে যোগ দিন এবং আজই আপনার যাত্রা শুরু করুন",
+        "benefits": {
+          "welcomeBonus": "স্বাগতম বোনাস",
+          "secure": "নিরাপদ ও সুরক্ষিত",
+          "support": "২৪/৭ সহায়তা"
+        },
+        "form": {
+          "referralBonusActive": "রেফারেল বোনাস সক্রিয়!",
+          "promoCodeActive": "প্রোমো কোড সক্রিয়!",
+          "code": "কোড",
+          "bonus": "+বোনাস",
+          "active": "সক্রিয়",
+          "currency": "মুদ্রা",
+          "personalInformation": "ব্যক্তিগত তথ্য",
+          "fullName": "পূর্ণ নাম",
+          "fullNamePlaceholder": "আপনার পূর্ণ নাম লিখুন",
+          "emailAddress": "ইমেইল ঠিকানা",
+          "emailPlaceholder": "আপনার.ইমেইল@উদাহরণ.com",
+          "phoneNumber": "ফোন নম্বর",
+          "phonePlaceholder": "আপনার ফোন নম্বর লিখুন",
+          "accountCredentials": "অ্যাকাউন্ট পরিচয়পত্র",
+          "username": "ইউজারনেম",
+          "usernamePlaceholder": "একটি অনন্য ইউজারনেম বেছে নিন",
+          "password": "পাসওয়ার্ড",
+          "passwordPlaceholder": "একটি শক্তিশালী পাসওয়ার্ড তৈরি করুন",
+          "passwordRequirement": "বড় হাতের, ছোট হাতের এবং সংখ্যা থাকতে হবে",
+          "selectBonus": "আপনার ওয়েলকাম বোনাস নির্বাচন করুন",
+          "noBonus": "আমি বোনাস চাই না",
+          "promoCodeOptional": "প্রোমো কোড (ঐচ্ছিক)",
+          "promoCode": "প্রোমো কোড",
+          "promoCodePlaceholder": "প্রোমো কোড লিখুন",
+          "enterCode": "কোড লিখুন",
+          "newCode": "নতুন কোড",
+          "loading": "লোড হচ্ছে...",
+          "creatingAccount": "অ্যাকাউন্ট তৈরি করা হচ্ছে...",
+          "createAccount": "অ্যাকাউন্ট তৈরি করুন",
+          "alreadyHaveAccount": "ইতিমধ্যে একটি অ্যাকাউন্ট আছে?",
+          "signIn": "সাইন ইন",
+          "agreeToTerms": "অ্যাকাউন্ট তৈরি করার মাধ্যমে, আপনি আমাদের",
+          "terms": "শর্তাবলী",
+          "and": "এবং",
+          "privacyPolicy": "গোপনীয়তা নীতি",
+          "checkingAvailability": "উপলব্ধতা পরীক্ষা করা হচ্ছে...",
+          "usernameAvailable": "ইউজারনেম উপলব্ধ",
+          "validatingPromo": "প্রোমো কোড যাচাই করা হচ্ছে...",
+          "validPromoCode": "বৈধ প্রোমো কোড",
+          "discount": "ছাড়",
+          "success": {
+            "accountCreated": "অ্যাকাউন্ট সফলভাবে তৈরি করা হয়েছে",
+            "signedIn": "সফলভাবে সাইন ইন করা হয়েছে"
+          },
+          "errors": {
+            "usernameTaken": "ইউজারনেম ইতিমধ্যে নেওয়া হয়েছে",
+            "invalidPromoCode": "অবৈধ প্রোমো কোড",
+            "pleaseEnterValidPromo": "অনুগ্রহ করে একটি বৈধ প্রোমো কোড লিখুন",
+            "captchaMismatch": "যাচাইকরণ কোড মেলে না",
+            "registrationFailed": "নিবন্ধন ব্যর্থ হয়েছে। অনুগ্রহ করে আবার চেষ্টা করুন।",
+            "failedToSignIn": "নিবন্ধনের পর সাইন ইন করতে ব্যর্থ",
+            "unexpectedResponse": "সার্ভার থেকে অপ্রত্যাশিত প্রতিক্রিয়া। অনুগ্রহ করে আবার চেষ্টা করুন।",
+            "networkError": "নেটওয়ার্ক ত্রুটি। অনুগ্রহ করে আপনার সংযোগ পরীক্ষা করুন এবং আবার চেষ্টা করুন।",
+            "failedToValidatePromo": "প্রোমো কোড যাচাই করতে ব্যর্থ"
+          }
+        }
+      },
+      "forgotPassword": {
+        "title": "পাসওয়ার্ড ভুলে গেছেন",
+        "subtitle": "আপনার পাসওয়ার্ড রিসেট করতে সঠিক ইমেইল এবং ইউজারনেম লিখুন।",
+        "secure": "নিরাপদ ও সুরক্ষিত",
+        "support": "২৪/৭ সহায়তা",
+        "form": {
+          "compareDetails": "বিস্তারিত তুলনা করুন",
+          "username": "ইউজারনেম",
+          "usernamePlaceholder": "আপনার ইউজারনেম লিখুন",
+          "email": "ইমেইল",
+          "emailPlaceholder": "আপনার ইমেইল লিখুন",
+          "submit": "বিস্তারিত তুলনা করুন",
+          "submitting": "জমা দেওয়া হচ্ছে...",
+          "errors": {
+            "failedToSendOTP": "OTP পাঠাতে ব্যর্থ",
+            "invalidCredentials": "অবৈধ পরিচয়পত্র"
+          }
+        }
+      },
+      "otp": {
+        "title": "পাসওয়ার্ড রিসেট করতে OTP প্রদান করুন",
+        "subtitle": "আবার স্বাগতম, অনুগ্রহ করে আপনার ইমেইলে পাঠানো OTP লিখুন",
+        "secureOTP": "নিরাপদ OTP",
+        "sendOTP": "OTP পাঠান",
+        "sending": "OTP পাঠানো হচ্ছে...",
+        "resendOTP": "OTP পুনরায় পাঠান",
+        "waitTime": "OTP প্রবেশ করার আগে অপেক্ষা করুন:",
+        "expired": "OTP মেয়াদোত্তীর্ণ। অনুগ্রহ করে পুনরায় পাঠান।",
+        "emailSentTo": "ইমেইল পাঠানো হয়েছে:",
+        "verifying": "OTP যাচাই করা হচ্ছে...",
+        "errors": {
+          "invalidRequest": "অবৈধ অনুরোধ",
+          "invalidOTP": "অবৈধ OTP",
+          "tokenNotReceived": "যাচাইকরণ টোকেন পাওয়া যায়নি"
+        }
+      },
+      "resetPassword": {
+        "title": "নতুন পাসওয়ার্ড তৈরি করুন",
+        "subtitle": "আপনার অ্যাকাউন্ট ফিরে পেতে একটি নতুন পাসওয়ার্ড তৈরি করুন।",
+        "ensureRequirements": "আবশ্যকীয়তা নিশ্চিত করুন",
+        "verifyingToken": "রিসেট টোকেন যাচাই করা হচ্ছে...",
+        "form": {
+          "newPassword": "নতুন পাসওয়ার্ড",
+          "newPasswordPlaceholder": "আপনার পাসওয়ার্ড লিখুন",
+          "confirmPassword": "পাসওয়ার্ড নিশ্চিত করুন",
+          "confirmPasswordPlaceholder": "পাসওয়ার্ড আবার লিখুন",
+          "passwordsMatched": "পাসওয়ার্ড মিলেছে!",
+          "resetPassword": "পাসওয়ার্ড রিসেট করুন",
+          "resetting": "রিসেট করা হচ্ছে...",
+          "errors": {
+            "passwordsDoNotMatch": "পাসওয়ার্ড মেলে না",
+            "invalidResetLink": "অবৈধ রিসেট লিংক। অনুগ্রহ করে একটি নতুন পাসওয়ার্ড রিসেট অনুরোধ করুন।",
+            "invalidOrExpiredToken": "অবৈধ বা মেয়াদ শেষ হওয়া রিসেট টোকেন",
+            "failedToVerifyToken": "রিসেট টোকেন যাচাই করতে ব্যর্থ। অনুগ্রহ করে আবার চেষ্টা করুন।",
+            "failedToReset": "পাসওয়ার্ড রিসেট করতে ব্যর্থ। অনুগ্রহ করে আবার চেষ্টা করুন।",
+            "errorResetting": "পাসওয়ার্ড রিসেট করতে ত্রুটি"
+          },
+          "requestNewReset": "নতুন পাসওয়ার্ড রিসেট অনুরোধ করুন"
+        }
+      }
+    },
+    "football": "ফুটবল",
+    "cricket": "ক্রিকেট",
+    "tennis": "টেনিস",
+    "basketball": "বাস্কেটবল",
+    "baseball": "বেসবল",
+    "hockey": "হকি",
+    "volleyball": "ভলিবল",
+    "esports": "ই-স্পোর্টস",
+    "olympics": "অলিম্পিক্স",
+    "specials": "স্পেশাল",
+    "sports": "খেলাধুলা",
+    "live": "লাইভ",
+    "casino": "ক্যাসিনো",
+    "liveCasino": "লাইভ ক্যাসিনো",
+    "promotions": "প্রোমোশন",
+
+    "liveTitle": "লাইভ",
+    "game1": {
+      "title": "UEFA চ্যাম্পিয়ন্স লীগ",
+      "team1": "ম্যানচেস্টার সিটি",
+      "team2": "বায়ার্ন মিউনিখ"
+    },
+    "game2": {
+      "title": "এটিপি ট্যুর",
+      "player1": "হারবার্ট এ.",
+      "player2": "জভেরেভ এ."
+    },
+    "popularSlots": "জনপ্রিয় স্লট",
+    "footer": {
+      "premierExperience": "একটি প্রিমিয়াম অনলাইন গেমিং অভিজ্ঞতা প্রদান করা।",
+      "licensed": "BetHeven লাইসেন্সপ্রাপ্ত এবং নিয়ন্ত্রিত।",
+      "settings": "সেটিং",
+      "languages": "ভাষা পরিবর্তন করুন",
+      "support": "সাপোর্ট",
+      "contactUs": "যোগাযোগ করুন",
+      "responsibleGaming": "দায়িত্বশীল গেমিং",
+      "legal": "আইনগত",
+      "terms": "সেবার শর্তাবলী",
+      "privacy": "গোপনীয়তা নীতি",
+      "playResponsibly": "দায়িত্বের সাথে খেলুন।",
+      "addictive": "জুয়া আসক্তিকর হতে পারে।",
+      "copyright": "| BetHeven | সর্বস্বত্ব সংরক্ষিত।",
+      "socialSupport": "সামাজিক মাধ্যম ও সহায়তা",
+      "stayConnected": "সংযুক্ত থাকুন এবং সুরক্ষিত থাকুন",
+      "trustProcess": "প্রক্রিয়ায় বিশ্বাস রাখুন"
+    },
+    "locale": {
+      "en": "🇺🇸 ইংরেজি",
+      "bn": "🇧🇩 বাংলা",
+      "hi": "🇮🇳 হিন্দি",
+      "ru": "🇷🇺 রুশ",
+      "ne": "🇳🇵 নেপালি",
+      "ar": "🇸🇦 আরবি",
+      "si": "🇱🇰 সিংহলি"
+    },
+    "header": {
+      "offers": "অফার",
+      "join": "যোগ দিন",
+      "logIn": "লগইন"
+    },
+    "mainNavigation": {
+      "allSports": "সব খেলা",
+      "inPlay": "লাইভ",
+      "casino": "ক্যাসিনো"
+    },
+    "mobileMenu": {
+      "sections": {
+        "main": "প্রধান",
+        "account": "অ্যাকাউন্ট",
+        "more": "আরও"
+      },
+      "items": {
+        "sports": "খেলাধুলা",
+        "casino": "ক্যাসিনো",
+        "referEarn": "রেফার করুন এবং উপার্জন করুন",
+        "notifications": "বিজ্ঞপ্তি",
+        "chatSupport": "চ্যাট ও সহায়তা",
+        "responsibleGaming": "দায়িত্বশীল গেমিং",
+        "settings": "সেটিংস",
+        "language": "ভাষা",
+        "offers": "অফার",
+        "androidIos": "অ্যান্ড্রয়েড / আইওএস",
+        "affiliate": "পার্টনার প্রোগ্রাম এবং অ্যাফিলিয়েট"
+      },
+      "other": {
+        "welcome": "স্বাগতম",
+        "id": "আইডি:",
+        "launchingGame": "আপনার গেম চালু করা হচ্ছে...",
+        "openMenu": "মেনু খুলুন",
+        "mobileMenu": "মোবাইল মেনু",
+        "deposit": "জমা দিন",
+        "withdraw": "উত্তোলন",
+        "signOut": "সাইন আউট",
+        "crash": "ক্র্যাশ",
+        "esports": "ই-স্পোর্টস"
+      },
+      "badges": {
+        "hot": "হট",
+        "live": "লাইভ"
+      }
+    },
+    "casinoSearch": {
+      "search": "খুঁজুন",
+      "placeholder": "গেম, ইভেন্ট বা প্রোভাইডার খুঁজুন",
+      "clearSearch": "খোঁজা সাফ করুন",
+      "popularNow": "এখন জনপ্রিয়",
+      "recentlyPlayed": "সম্প্রতি খেলা হয়েছে",
+      "viewAllGames": "সব গেম দেখুন",
+      "popularCategories": "জনপ্রিয় বিভাগ",
+      "launchingGame": "গেম চালু করা হচ্ছে...",
+      "searching": "খুঁজছি...",
+      "unknownProvider": "অজানা প্রোভাইডার",
+      "noGamesFound": "কোনো গেম পাওয়া যায়নি"
+    },
+    "scrollTabNavigation": {
+      "live": "লাইভ",
+      "topEvents": "শীর্ষ ইভেন্ট",
+      "popularGames": "জনপ্রিয় গেম",
+      "bethevenExclusive": "বেথেভেন এক্সক্লুসিভ",
+      "liveCasino": "লাইভ ক্যাসিনো",
+      "slots": "স্লট",
+      "crash": "ক্র্যাশ",
+      "virtualGames": "ভার্চুয়াল গেমস",
+      "tableAndCard": "টেবিল ও কার্ড",
+      "blackjack": "ব্ল্যাকজ্যাক",
+      "roulette": "রুলেট",
+      "fishingAndArcade": "ফিশিং ও আর্কেড",
+      "lotteryAndPoker": "লটারি ও পোকার",
+      "dragonTigerAndDice": "ড্রাগন টাইগার ও ডাইস",
+      "others": "অন্যান্য",
+      "sicBoAndOthers": "সিক বো ও অন্যান্য"
+    },
+    "homePage": {
+      "placeBet": "বেট করুন",
+      "seeAllLive": "সব লাইভ দেখুন",
+      "popularGames": "জনপ্রিয় গেম",
+      "bethevenExclusive": "বেথেভেন এক্সক্লুসিভ",
+      "liveCasino": "লাইভ ক্যাসিনো",
+      "slots": "স্লট",
+      "crash": "ক্র্যাশ",
+      "virtualGames": "ভার্চুয়াল গেমস",
+      "tableAndCard": "টেবিল ও কার্ড",
+      "blackjack": "ব্ল্যাকজ্যাক",
+      "roulette": "রুলেট",
+      "fishingAndArcade": "ফিশিং ও আর্কেড",
+      "lotteryAndPoker": "লটারি ও পোকার",
+      "dragonTigerAndDice": "ড্রাগন টাইগার ও ডাইস",
+      "sicBoAndOthers": "সিক বো ও অন্যান্য",
+      "topEvents": "শীর্ষ ইভেন্ট"
+    },
+    "gameComponents": {
+      "subtitles": {
+        "dragonTigerAndDice": "দানবের মুখোমুখি হন এবং ডাইস ঘুরান",
+        "lotteryAndPoker": "আপনার ভাগ্য এবং দক্ষতা পরীক্ষা করুন",
+        "fishingAndArcade": "আর্কেড অ্যাকশনে রিল করুন",
+        "blackjack": "গেমের ব্ল্যাকজ্যাকে যান",
+        "roulette": "বড় জয়ের জন্য ঘুরান"
+      },
+      "buttonTexts": {
+        "explore": "অন্বেষণ করুন",
+        "viewAll": "সব দেখুন",
+        "more": "আরও",
+        "goToBlackjack": "ব্ল্যাকজ্যাকে যান",
+        "goToHeven": "হেভেনে যান",
+        "heven": "হেভেন",
+        "goToHevenSubtitle": "গেমের হেভেনে যান"
+      },
+      "messages": {
+        "launchingGame": "আপনার গেম চালু করা হচ্ছে...",
+        "syncingFavorites": "পছন্দসমূহ সিঙ্ক করা হচ্ছে…",
+        "pleaseLoginToPlay": "খেলা শুরু করতে দয়া করে লগইন করুন।",
+        "pleaseLoginToManageFavorites": "পছন্দসমূহ পরিচালনা করতে দয়া করে লগইন করুন।",
+        "unableToFavorite": "এই গেমটি পছন্দে যোগ করা যায়নি।",
+        "unableToUpdateFavorites": "এখন পছন্দসমূহ আপডেট করা যায়নি।",
+        "addedToFavorites": "পছন্দে যোগ করা হয়েছে",
+        "removedFromFavorites": "পছন্দ থেকে সরানো হয়েছে"
+      }
+    },
+    "gamesProvider": {
+      "title": "প্রোভাইডার",
+      "viewAll": "সব দেখুন",
+      "noProvidersAvailable": "এখন কোনো প্রোভাইডার পাওয়া যায়নি।",
+      "provider": "প্রোভাইডার",
+      "providers": "প্রোভাইডার"
+    },
+    "casinoPage": {
+      "all": "সব",
+      "games": "গেম",
+      "loadingProviders": "প্রোভাইডার লোড করা হচ্ছে...",
+      "failedToLoadProviders": "⚠️ প্রোভাইডার লোড করতে ব্যর্থ।",
+      "noProvidersAvailable": "কোনো প্রোভাইডার পাওয়া যায়নি।",
+      "myFavorites": "আমার পছন্দসমূহ",
+      "recentlyPlayed": "সম্প্রতি খেলা হয়েছে",
+      "gamesCount": "গেম",
+      "showingGames": "{count}টি গেম দেখানো হচ্ছে {total}টির মধ্যে",
+      "showingGamesSimple": "{count}টি গেম দেখানো হচ্ছে",
+      "noGamesFoundForFilter": "{filter} এর জন্য কোনো গেম পাওয়া যায়নি। পরিবর্তে সব গেম দেখানো হচ্ছে।",
+      "couldNotRefreshGamesList": "গেমের তালিকা রিফ্রেশ করা যায়নি",
+      "errorOccurred": "একটি ত্রুটি ঘটেছে। দয়া করে পরে আবার চেষ্টা করুন বা আপনার সংযোগ পরীক্ষা করুন।",
+      "somethingWentWrong": "কিছু ভুল হয়েছে",
+      "noGamesFound": "কোনো গেম পাওয়া যায়নি",
+      "unableToLoadGames": "গেম লোড করা যায়নি। দয়া করে রিফ্রেশ করুন বা আবার চেষ্টা করুন।",
+      "noGamesMatchFilters": "আপনার ফিল্টার বা খোঁজার সাথে কোনো গেম মিলছে না। আপনার খোঁজা বা ফিল্টার পরিবর্তন করে আবার চেষ্টা করুন।",
+      "unableToLoadMoreGames": "আরও গেম লোড করা যায়নি। পুনরায় চেষ্টা করতে ট্যাপ করুন।",
+      "loadingMore": "আরও লোড করা হচ্ছে...",
+      "scrollToLoadMore": "আরও লোড করতে স্ক্রল করুন",
+      "allCaughtUp": "🎯 আপনি সব দেখে ফেলেছেন!",
+      "launchingGame": "গেম চালু করা হচ্ছে...",
+      "missingGameReference": "গেম রেফারেন্স অনুপস্থিত।",
+      "mustBeLoggedInToAddFavorites": "গেম পছন্দে যোগ করতে আপনাকে লগইন করতে হবে।",
+      "mustBeLoggedInToPlay": "গেম খেলতে আপনাকে লগইন করতে হবে।",
+      "removedFromFavorites": "পছন্দ থেকে সরানো হয়েছে",
+      "addedToFavorites": "পছন্দে যোগ করা হয়েছে",
+      "unableToUpdateFavorites": "এখন পছন্দসমূহ আপডেট করা যায়নি।",
+      "failedToLoadMoreGames": "আরও গেম লোড করতে ব্যর্থ",
+      "noPromotionsAvailable": "এখন কোনো প্রচার পাওয়া যায়নি।",
+      "specialPromotion": "বিশেষ প্রচার",
+      "viewDetails": "বিস্তারিত দেখুন",
+      "previousSlide": "পূর্ববর্তী স্লাইড",
+      "nextSlide": "পরবর্তী স্লাইড",
+      "goToSlide": "স্লাইড {number} এ যান",
+      "clearSearch": "খোঁজা সাফ করুন",
+      "searchPlaceholder": "গেম, ইভেন্ট বা প্রোভাইডার খুঁজুন",
+      "categories": {
+        "popular": "জনপ্রিয়",
+        "exclusive": "বেথেভেন এক্সক্লুসিভ",
+        "virtual": "ভার্চুয়াল গেমস",
+        "liveCasino": "লাইভ ক্যাসিনো",
+        "slots": "স্লট",
+        "crash": "ক্র্যাশ",
+        "blackjack": "ব্ল্যাকজ্যাক",
+        "tableAndCard": "টেবিল ও কার্ড",
+        "roulette": "রুলেট",
+        "fishingAndArcade": "ফিশিং ও আর্কেড",
+        "lotteryAndPoker": "লটারি ও পোকার",
+        "dragonTigerAndDice": "ড্রাগন টাইগার ও ডাইস",
+        "sicBoAndOthers": "সিক বো ও অন্যান্য"
+      }
+    },
+    "notFound": {
+      "pageNotFound": "পৃষ্ঠা পাওয়া যায়নি",
+      "somethingsMissing": "কিছু অনুপস্থিত",
+      "description": "দুঃখিত, আপনি যে পৃষ্ঠাটি খুঁজছেন তা বিদ্যমান নেই বা সরানো হয়েছে।",
+      "goBack": "ফিরে যান",
+      "backToHome": "হোমে ফিরে যান"
+    },
+    "responsibleGaming": {
+      "title": "দায়িত্বশীল গেমিং",
+      "heroDescription": "মেগা ক্যাসিনো ওয়ার্ল্ড একটি চমৎকার এবং উপভোগ্য গেমিং অভিজ্ঞতা প্রদানের জন্য এখানে রয়েছে এবং সমস্যাজনক কার্যকলাপ প্রতিরোধে আমাদের দায়িত্ব স্বীকার করে।",
+      "ourCommitment": {
+        "title": "আমাদের প্রতিশ্রুতি",
+        "description": "আমরা সকল খেলোয়াড়কে নিম্নলিখিত বিষয়গুলি বিবেচনায় নেওয়ার পরামর্শ দিই এবং দায়িত্বহীনভাবে গেম না করার জন্য:"
+      },
+      "advice": {
+        "title": "দায়িত্বশীল গেমিংয়ের পরামর্শ",
+        "subtitle": "অপরিহার্য নির্দেশিকা",
+        "items": {
+          "playForEntertainment": "বিনোদনের জন্য খেলুন, টাকা উপার্জনের জন্য নয়।",
+          "avoidChasingLosses": "ক্ষতি পূরণের চেষ্টা এড়িয়ে চলুন।",
+          "establishLimits": "নিজের জন্য সীমা নির্ধারণ করুন।",
+          "doNotInterfere": "জুয়াকে আপনার দৈনন্দিন দায়িত্বে হস্তক্ষেপ করতে দেবেন না।",
+          "neverGambleUnless": "ক্ষতি কভার করতে না পারলে কখনই জুয়া খেলবেন না।",
+          "takeBreaks": "বিরতি নিন।"
+        }
+      },
+      "selfAssessment": {
+        "title": "স্ব-মূল্যায়ন প্রশ্ন",
+        "subtitle": "বেশিরভাগ উত্তর \"হ্যাঁ\" হলে ব্যবস্থা নিন",
+        "description": "নিচের প্রশ্নগুলি দেখুন। যদি তাদের বেশিরভাগের উত্তর \"হ্যাঁ\" হয়, আমরা আপনাকে জুয়াকে আপনার জীবনে নেতিবাচক প্রভাব ফেলা থেকে রোধ করতে ব্যবস্থা নেওয়ার পরামর্শ দিই:",
+        "questions": {
+          "affectWork": "জুয়া কি আপনার কাজকে প্রভাবিত করে?",
+          "causedArguments": "জুয়া কি পরিবার/বন্ধুদের সাথে তর্কের কারণ হয়েছে?",
+          "returnToWinBack": "আপনি কি সবসময় আপনার ক্ষতি পূরণ করতে ফিরে আসেন?",
+          "borrowedMoney": "আপনি কি জুয়া খেলার জন্য টাকা ধার করেছেন?",
+          "sourceOfIncome": "আপনি কি জুয়াকে আয়ের উৎস হিসাবে দেখেন?",
+          "difficultToLimit": "আপনার জুয়া সীমিত করা কি কঠিন মনে হয়?"
+        }
+      },
+      "whatToDo": {
+        "title": "কি করতে হবে?",
+        "subtitle": "সাহায্য ও সহায়তা পান",
+        "description": "নিচে তালিকাভুক্ত করা হয়েছে জুয়ার সমস্যায় লড়াই করা ব্যক্তিদের সাহায্য করতে প্রতিশ্রুতিবদ্ধ সুপরিচিত সংস্থাগুলি, এবং যে কোনো সময় যোগাযোগ করা যেতে পারে:",
+        "organizations": {
+          "gamblersAnonymous": {
+            "name": "গ্যাম্বলার্স অ্যানোনিমাস",
+            "description": "পুরুষ ও মহিলাদের একটি সহযোগিতা যারা একে অপরের সাথে তাদের অভিজ্ঞতা, শক্তি এবং আশা ভাগ করে নেয়।"
+          },
+          "gamblingTherapy": {
+            "name": "গ্যাম্বলিং থেরাপি",
+            "description": "সমস্যাজনক জুয়ায় আক্রান্ত যে কাউকে সহায়তা এবং পরামর্শ প্রদানকারী বিশ্বব্যাপী পরিষেবা।"
+          },
+          "gamCare": {
+            "name": "গ্যামকেয়ার",
+            "description": "সমস্যাজনক জুয়ার প্রতিরোধ ও চিকিৎসার জন্য সহায়তা, পরামর্শ এবং বিনামূল্যে কাউন্সেলিংয়ের শীর্ষস্থানীয় প্রদানকারী।"
+          }
+        }
+      },
+      "howWeCanHelp": {
+        "title": "আমরা কীভাবে সাহায্য করতে পারি?",
+        "subtitle": "স্ব-বর্জন ও সহায়তা",
+        "description": "আমরা তাদের জুয়ার আচরণ নিয়ে উদ্বিগ্ন সকল খেলোয়াড়কে তাদের গেমিং অ্যাকাউন্ট থেকে নিজেকে বাদ দিয়ে বিরতি নেওয়ার পরামর্শ দিই। স্ব-বর্জন আপনার অ্যাকাউন্টকে কমপক্ষে ৬ মাসের জন্য লক করবে এবং কোনো প্রচারমূলক উপাদান পাঠানো হবে না।",
+        "contactSupport": "এটি অনুরোধ করতে যে কোনো সময় আমাদের অভিজ্ঞ কাস্টমার সাপোর্ট টিমের সাথে যোগাযোগ করুন এবং তারা আপনাকে সদয়ভাবে সহায়তা করবে।",
+        "coolingOffPeriod": "একটি ৭ দিনের কুলিং-অফ পিরিয়ডও উপলব্ধ।",
+        "contactOtherSites": "আমরা সুপারিশ করি যে আপনি অন্যান্য সমস্ত জুয়া সাইটগুলির সাথে যোগাযোগ করুন যেখানে আপনার অ্যাকাউন্ট রয়েছে এবং সেখানেও স্ব-বর্জন অনুরোধ করুন।"
+      },
+      "underageGambling": {
+        "title": "অপ্রাপ্তবয়স্ক জুয়া",
+        "subtitle": "বয়স সীমাবদ্ধতা ও সুরক্ষা",
+        "description": "খেলোয়াড়দের অবশ্যই তাদের এখতিয়ারে আইনী জুয়ার বয়স (অন্তত ১৮+) হতে হবে সাইট নামে খেলার জন্য। তাদের দায়িত্ব হল যেখানে তারা বাস করে এবং খেলে সেখানে বয়স সীমাবদ্ধতা সম্পর্কে সচেতন থাকা এবং সাইট নামে অ্যাকাউন্ট তৈরি করার সময় তাদের বৈধতা নিশ্চিত করা।",
+        "adviseParents": "আমরা পিতামাতাদেরও নিম্নলিখিত কাজগুলি করার পরামর্শ দিই:",
+        "tips": {
+          "passwordProtect": "কম্পিউটার, মোবাইল এবং/অথবা ট্যাবলেট পাসওয়ার্ড সুরক্ষিত করুন।",
+          "doNotLeaveDevice": "আপনার অ্যাকাউন্টে লগ ইন থাকা অবস্থায় ডিভাইসটি অযত্নে রেখে যাবেন না।",
+          "makeSureDetails": "নিশ্চিত করুন যে সমস্ত অ্যাকাউন্টের বিবরণ এবং ক্রেডিট কার্ড শিশুদের কাছে অপ্রাপ্য।",
+          "doNotSavePasswords": "আপনার কম্পিউটারে পাসওয়ার্ড সংরক্ষণ করবেন না, সেগুলি লিখে রাখুন এবং নাগালের বাইরে কোথাও রাখুন।",
+          "downloadFiltering": "অপ্রাপ্তবয়স্কদের অনুপযুক্ত সাইটে অ্যাক্সেস করা থেকে রোধ করতে ফিল্টারিং সফ্টওয়্যার (যেমন নেট ন্যানি) ডাউনলোড করুন।"
+        }
+      },
+      "importantReminder": {
+        "title": "গুরুত্বপূর্ণ অনুস্মারক",
+        "description": "জুয়া মজাদার এবং বিনোদনমূলক হওয়া উচিত। আপনি যদি মনে করেন যে জুয়া একটি সমস্যা হয়ে উঠছে, অনুগ্রহ করে অবিলম্বে সাহায্য নিন। আমাদের কাস্টমার সাপোর্ট টিম স্ব-বর্জন অনুরোধে সহায়তা করতে ২৪/৭ উপলব্ধ।",
+        "mustBe18": "আমাদের পরিষেবা ব্যবহার করতে আপনাকে অবশ্যই ১৮+ বছর বয়সী হতে হবে",
+        "canBeAddictive": "জুয়া আসক্তিকর হতে পারে - অনুগ্রহ করে দায়িত্বশীলভাবে খেলুন",
+        "setLimits": "সীমা নির্ধারণ করুন এবং সেগুলি মেনে চলুন"
+      }
+    },
+    "referral": {
+      "poster": {
+        "alt": "রেফারেল প্রোগ্রাম ব্যানার",
+        "closeBanner": "ব্যানার বন্ধ করুন"
+      },
+      "hero": {
+        "title": "যে বন্ধু খেলে তার সাথে উপার্জন করুন",
+        "description": "আপনার কোড শেয়ার করুন, বন্ধুদের জমা দিন, এবং আপনার রেফারেল ওয়ালেট পরবর্তী স্থানান্তরের দিকে উঠতে দেখুন।",
+        "earnPerFriend": "প্রতি বন্ধুর জন্য ৳{amount} উপার্জন করুন",
+        "transferWhenWallet": "ওয়ালেট ≥ ৳{amount} হলে স্থানান্তর করুন",
+        "friendsDeposit": "বন্ধুরা ৳{amount}+ জমা করে"
+      },
+      "share": {
+        "shareInstantly": "অবিলম্বে শেয়ার করুন",
+        "copyCodeOrOpen": "আপনার কোড কপি করুন বা শেয়ার কিট খুলুন সব জায়গায় প্রচার করতে।",
+        "referralCode": "রেফারেল কোড",
+        "copyLink": "লিঙ্ক কপি করুন",
+        "copied": "কপি করা হয়েছে",
+        "shareKit": "শেয়ার কিট",
+        "referralLinkCopied": "রেফারেল লিঙ্ক ক্লিপবোর্ডে কপি করা হয়েছে"
+      },
+      "wallet": {
+        "referralWallet": "রেফারেল ওয়ালেট",
+        "goal": "লক্ষ্য",
+        "progressToNextTransfer": "পরবর্তী স্থানান্তরের অগ্রগতি",
+        "canTransferNow": "আপনি এখন সম্পূর্ণ রেফারেল ওয়ালেট স্থানান্তর করতে পারেন।",
+        "needMoreToUnlock": "স্থানান্তর আনলক করতে আরও {amount} প্রয়োজন।",
+        "transfer": "স্থানান্তর",
+        "transferring": "স্থানান্তর করা হচ্ছে...",
+        "viewHistory": "ইতিহাস দেখুন",
+        "transferredToMainWallet": "৳{amount} আপনার মূল ওয়ালেটে স্থানান্তর করা হয়েছে।",
+        "needAmountToTransfer": "স্থানান্তর করতে আপনার রেফারেল ওয়ালেটে ৳{amount} প্রয়োজন।",
+        "failedToTransfer": "রেফারেল ব্যালেন্স স্থানান্তর করতে ব্যর্থ। অনুগ্রহ করে আবার চেষ্টা করুন।"
+      },
+      "overview": {
+        "totalReferrals": "মোট রেফারেল",
+        "earnedSoFar": "এখন পর্যন্ত {amount} উপার্জিত",
+        "pendingRewards": "অপেক্ষমাণ পুরস্কার",
+        "waiting": "{amount} অপেক্ষা করছে",
+        "activeTransfers": "সক্রিয় স্থানান্তর",
+        "movedToMainWallet": "{amount} মূল ওয়ালেটে স্থানান্তরিত"
+      },
+      "insights": {
+        "pendingRewards": "অপেক্ষমাণ পুরস্কার",
+        "friendsMatched": "{count} বন্ধু{plural} ইতিমধ্যে মিলেছে",
+        "inviteMoreFriends": "আরও বন্ধু আমন্ত্রণ করুন পুরস্কার আনলক করতে",
+        "walletReady": "ওয়ালেট এখন স্থানান্তরের জন্য প্রস্তুত",
+        "needMoreToTransfer": "স্থানান্তর করতে আরও {amount} প্রয়োজন"
+      },
+      "benefits": {
+        "instantTracking": {
+          "title": "তাত্ক্ষণিক ট্র্যাকিং",
+          "description": "রিয়েল-টাইম পরিসংখ্যান সহ প্রতিটি রেফারেলকে Pending → Ready → Transferred এ সরতে দেখুন।"
+        },
+        "transparentRules": {
+          "title": "স্বচ্ছ নিয়ম",
+          "description": "বন্ধুদের আপনার ওয়ালেটে ক্রেডিট করতে শুধুমাত্র ৳{amount} এর একটি যোগ্য জমা প্রয়োজন।"
+        },
+        "fastPayouts": {
+          "title": "দ্রুত পayout",
+          "description": "৳{amount} এ পৌঁছান এবং সম্পূর্ণ রেফারেল ওয়ালেটকে তাত্ক্ষণিকভাবে আপনার মূল ব্যালেন্সে সরান।"
+        }
+      },
+      "howItWorks": {
+        "title": "এটি কীভাবে কাজ করে",
+        "description": "আমন্ত্রণকে ব্যালেন্সে পরিণত করতে মাত্র তিনটি সহজ ধাপ।",
+        "step": "ধাপ {number}",
+        "shareYourCode": {
+          "title": "আপনার কোড শেয়ার করুন",
+          "description": "আপনার রেফারেল কোড বন্ধুদের পাঠান"
+        },
+        "theyDeposit": {
+          "title": "তারা জমা করে",
+          "description": "বন্ধুরা অন্তত ৳{amount} জমা করে"
+        },
+        "earnAndTransfer": {
+          "title": "উপার্জন করুন এবং স্থানান্তর করুন",
+          "description": "প্রতি বন্ধুর জন্য ৳{rewardAmount} উপার্জন করুন এবং ৳{transferThreshold} এ স্থানান্তর করুন"
+        }
+      },
+      "benefitsAndFaqs": {
+        "title": "সুবিধা এবং FAQs",
+        "description": "আপনার কোড শেয়ার করার সময় এই পয়েন্টগুলি মনে রাখুন।"
+      },
+      "rewardsReady": {
+        "title": "রেফারেল পুরস্কার প্রস্তুত",
+        "description": "{amount} {count} রেফারেল{plural} থেকে আপনার রেফারেল ওয়ালেটে অপেক্ষা করছে।",
+        "transferToMainWallet": "মূল ওয়ালেটে স্থানান্তর করুন"
+      },
+      "history": {
+        "title": "রেফারেল ইতিহাস",
+        "description": "আপনার রেফারেল এবং পুরস্কার ট্র্যাক করুন",
+        "total": "মোট",
+        "allTime": "সব সময়",
+        "filters": {
+          "all": "সব",
+          "awaitingDeposit": "জমা অপেক্ষা করছে",
+          "readyToTransfer": "স্থানান্তরের জন্য প্রস্তুত",
+          "transferred": "স্থানান্তরিত"
+        },
+        "status": {
+          "transferred": "স্থানান্তরিত",
+          "awaitingDeposit": "জমা অপেক্ষা করছে",
+          "readyToTransfer": "স্থানান্তরের জন্য প্রস্তুত",
+          "expired": "মেয়াদ শেষ",
+          "unknown": "অজানা"
+        },
+        "statusMessages": {
+          "transferredToMainWallet": "আপনার মূল ওয়ালেটে স্থানান্তর করা হয়েছে।",
+          "addedToReferralWallet": "৳{amount} আপনার রেফারেল ওয়ালেটে যোগ করা হয়েছে। ওয়ালেট ≥ ৳{threshold} হলে স্থানান্তর করুন।",
+          "waitingForDeposit": "তাদের প্রথম ৳{amount} বা তার বেশি জমার জন্য অপেক্ষা করছে।"
+        },
+        "readyAmount": "প্রস্তুত পরিমাণ: {amount}",
+        "transferAt": "{amount} এ স্থানান্তর",
+        "noReferralsYet": "এখনও কোনো রেফারেল নেই",
+        "nothingHere": "এখানে কিছু নেই",
+        "shareCodeToEarn": "আপনার রেফারেল কোড শেয়ার করুন এবং পুরস্কার উপার্জন শুরু করুন।",
+        "trySwitchingFilters": "ফিল্টার পরিবর্তন করে দেখুন।",
+        "showingReferrals": "{filtered}টি দেখানো হচ্ছে {total}টি রেফারেল{plural} এর মধ্যে",
+        "totalRewards": "মোট পুরস্কার"
+      },
+      "socialShare": {
+        "title": "বন্ধুদের সাথে শেয়ার করুন",
+        "description": "খবর ছড়িয়ে দিন এবং পুরস্কার উপার্জন করুন",
+        "whatsapp": "WhatsApp",
+        "telegram": "Telegram",
+        "facebook": "Facebook",
+        "twitter": "Twitter",
+        "moreShareOptions": "আরও শেয়ার বিকল্প",
+        "yourReferralCode": "আপনার রেফারেল কোড",
+        "shareText": "BetApp এ আমার সাথে যোগ দিন এবং আশ্চর্যজনক বোনাস পান! আমার রেফারেল কোড ব্যবহার করুন: {code}",
+        "shareTitle": "BetApp এ যোগ দিন"
+      }
+    },
+    "bonuses": {
+      "pageTitle": "বোনাস",
+      "wallet": {
+        "title": "বোনাস ওয়ালেট",
+        "bonusBalance": "বোনাস ব্যালেন্স",
+        "transferUnlocked": "মূল ≤ ৫০ BDT হলে স্থানান্তর আনলক",
+        "transfer": "স্থানান্তর",
+        "transferring": "স্থানান্তর করা হচ্ছে…",
+        "locked": "লক করা (মূল > ৫০ বা কোনো বোনাস নেই)"
+      },
+      "sections": {
+        "firstDeposit": {
+          "title": "প্রথম জমা বোনাস",
+          "badgeLabel": "প্রথম জমা"
+        },
+        "dailyLoss": {
+          "title": "দৈনিক ক্ষতি বোনাস",
+          "badgeLabel": "দৈনিক ক্ষতি"
+        },
+        "other": {
+          "title": "অন্যান্য বোনাস",
+          "badgeLabel": "বোনাস"
+        }
+      },
+      "card": {
+        "goesToMain": "মূল ওয়ালেটে যায়",
+        "goesToBonus": "বোনাস ওয়ালেটে যায়",
+        "expires": "মেয়াদ শেষ:",
+        "claimNow": "এখন দাবি করুন",
+        "claiming": "দাবি করা হচ্ছে…",
+        "expired": "মেয়াদ শেষ",
+        "pending": "অপেক্ষা করছে",
+        "claimed": "দাবি করা হয়েছে",
+        "rejected": "প্রত্যাখ্যাত",
+        "alreadyClaimed": "ইতিমধ্যে দাবি করা হয়েছে",
+        "cashBonus": "নগদ বোনাস",
+        "walletBonus": "ওয়ালেট বোনাস"
+      }
+    },
+    "privacy": {
+      "pageTitle": "গোপনীয়তা নীতি",
+      "hero": {
+        "title": "গোপনীয়তা নীতি",
+        "description": "আপনার গোপনীয়তা এবং ডেটা নিরাপত্তা আমাদের সর্বোচ্চ অগ্রাধিকার। আমরা কীভাবে আপনার তথ্য সুরক্ষিত করি এবং পরিচালনা করি তা জানুন।"
+      },
+      "lastUpdated": "সর্বশেষ আপডেট:",
+      "version": "সংস্করণ",
+      "quickActions": {
+        "exportData": {
+          "title": "ডেটা এক্সপোর্ট",
+          "description": "আপনার ব্যক্তিগত ডেটা ডাউনলোড করুন"
+        },
+        "deleteAccount": {
+          "title": "অ্যাকাউন্ট মুছুন",
+          "description": "আপনার ডেটা স্থায়ীভাবে সরান"
+        },
+        "privacySettings": {
+          "title": "গোপনীয়তা সেটিংস",
+          "description": "আপনার পছন্দসমূহ পরিচালনা করুন"
+        },
+        "requestInfo": {
+          "title": "তথ্য অনুরোধ",
+          "description": "আপনার ডেটা সম্পর্কে জিজ্ঞাসা করুন"
+        }
+      },
+      "sections": {
+        "section": "ধারা",
+        "of": "এর",
+        "information": {
+          "title": "আমরা যে তথ্য সংগ্রহ করি"
+        },
+        "usage": {
+          "title": "আমরা কীভাবে আপনার তথ্য ব্যবহার করি"
+        },
+        "protection": {
+          "title": "ডেটা সুরক্ষা"
+        },
+        "sharing": {
+          "title": "তথ্য শেয়ারিং"
+        },
+        "cookies": {
+          "title": "কুকিজ এবং ট্র্যাকিং"
+        },
+        "rights": {
+          "title": "আপনার অধিকার"
+        },
+        "retention": {
+          "title": "ডেটা ধারণ"
+        },
+        "contact": {
+          "title": "যোগাযোগ এবং সহায়তা"
+        }
+      },
+      "importantNotice": {
+        "title": "গুরুত্বপূর্ণ নিরাপত্তা বিজ্ঞপ্তি",
+        "description": "আমরা আপনার গোপনীয়তাকে গুরুত্ব সহকারে নিই এবং আপনার ব্যক্তিগত তথ্য সুরক্ষিত করতে প্রতিশ্রুতিবদ্ধ। সর্বোচ্চ স্তরের সুরক্ষা নিশ্চিত করতে আমাদের নিরাপত্তা ব্যবস্থা নিয়মিত আপডেট করা হয়।",
+        "tips": {
+          "strongPasswords": "সর্বদা শক্তিশালী, অনন্য পাসওয়ার্ড ব্যবহার করুন",
+          "twoFactor": "যখন উপলব্ধ থাকে তখন দুই-ফ্যাক্টর প্রমাণীকরণ সক্রিয় করুন",
+          "updateContact": "আপনার যোগাযোগের তথ্য আপ টু ডেট রাখুন",
+          "reviewActivity": "নিয়মিত আপনার অ্যাকাউন্ট কার্যক্রম পর্যালোচনা করুন"
+        }
+      },
+      "compliance": {
+        "title": "সম্মতি এবং নিয়ম",
+        "description": "আমাদের গোপনীয়তা অনুশীলন আন্তর্জাতিক ডেটা সুরক্ষা নিয়মের সাথে সম্মতিপূর্ণ, যার মধ্যে রয়েছে:",
+        "updateNote": "আমরা আমাদের নীতিগুলি নিয়মিত আপডেট করি যাতে বিবর্তনশীল বিশ্বব্যাপী গোপনীয়তা মানের সাথে সম্মতি নিশ্চিত হয়।"
+      },
+      "cta": {
+        "title": "আপনার গোপনীয়তা সম্পর্কে প্রশ্ন?",
+        "description": "আমাদের সহায়তা দল গোপনীয়তা-সম্পর্কিত যেকোনো প্রশ্ন বা উদ্বেগে সাহায্য করার জন্য এখানে রয়েছে।",
+        "contactSupport": "সহায়তা যোগাযোগ করুন",
+        "downloadPDF": "PDF ডাউনলোড করুন"
+      }
+    },
+    "terms": {
+      "pageTitle": "শর্তাবলী",
+      "hero": {
+        "title": "শর্তাবলী",
+        "description": "আমাদের পরিষেবা ব্যবহার করার আগে অনুগ্রহ করে এই শর্তাবলীগুলি স carefully  পড়ুন। আপনার অ্যাক্সেস এবং ব্যবহার সম্মতি গঠন করে।"
+      },
+      "lastUpdated": "সর্বশেষ আপডেট:",
+      "version": "সংস্করণ",
+      "effectiveImmediately": "সব ব্যবহারকারীর জন্য অবিলম্বে কার্যকর",
+      "importantPoints": {
+        "updates": {
+          "title": "আপডেট",
+          "description": "শর্তাবলী নিয়মিত আপডেট করা হয়"
+        },
+        "security": {
+          "title": "নিরাপত্তা",
+          "description": "আপনার সুরক্ষা গুরুত্বপূর্ণ"
+        },
+        "compliance": {
+          "title": "সম্মতি",
+          "description": "স্থানীয় আইন প্রযোজ্য"
+        },
+        "access": {
+          "title": "অ্যাক্সেস",
+          "description": "মোবাইল শর্তাবলী প্রযোজ্য"
+        }
+      },
+      "sections": {
+        "section": "ধারা",
+        "of": "এর",
+        "acceptance": {
+          "title": "শর্তাবলী গ্রহণ"
+        },
+        "account": {
+          "title": "অ্যাকাউন্ট নিবন্ধন"
+        },
+        "betting": {
+          "title": "বেটিং নিয়ম"
+        },
+        "financial": {
+          "title": "আর্থিক শর্তাবলী"
+        },
+        "responsible": {
+          "title": "দায়িত্বশীল গেমিং"
+        },
+        "intellectual": {
+          "title": "মেধা সম্পত্তি"
+        },
+        "liability": {
+          "title": "দায়িত্বের সীমাবদ্ধতা"
+        },
+        "termination": {
+          "title": "সমাপ্তি"
+        },
+        "governing": {
+          "title": "শাসন আইন"
+        },
+        "contact": {
+          "title": "যোগাযোগের তথ্য"
+        }
+      },
+      "importantNotice": {
+        "title": "গুরুত্বপূর্ণ আইনি বিজ্ঞপ্তি",
+        "description": "এই শর্তাবলীগুলি আপনার এবং BetApp এর মধ্যে একটি আইনত বাধ্যতামূলক চুক্তি গঠন করে। আমাদের পরিষেবা ব্যবহার করে, আপনি স্বীকার করেন যে আপনি এই শর্তাবলী পড়েছেন, বুঝেছেন এবং সম্মত হয়েছেন।",
+        "points": {
+          "ageRequirement": "আমাদের পরিষেবা ব্যবহার করতে আপনাকে অবশ্যই ১৮+ বছর বয়সী হতে হবে",
+          "responsibleGaming": "জুয়া আসক্তিকর হতে পারে - অনুগ্রহ করে দায়িত্বশীলভাবে খেলুন",
+          "amendTerms": "আমরা যে কোনও সময় এই শর্তাবলী সংশোধন করার অধিকার সংরক্ষণ করি",
+          "violation": "শর্তাবলী লঙ্ঘন অ্যাকাউন্ট সমাপ্তির ফলাফল হতে পারে"
+        }
+      },
+      "acceptance": {
+        "title": "আপনার গ্রহণ",
+        "description": "একটি অ্যাকাউন্ট তৈরি করে, জমা দিয়ে বা বেট করে, আপনি নিশ্চিত করেন যে আপনি:",
+        "points": {
+          "age18": "১৮ বছর বা তার বেশি বয়সী",
+          "readTerms": "এই শর্তাবলী পড়েছেন",
+          "agree": "তাদের দ্বারা আবদ্ধ হতে সম্মত",
+          "accept": "সব বিধান গ্রহণ করুন"
+        },
+        "disagree": "আপনি যদি এই শর্তাবলীর কোনও অংশের সাথে একমত না হন, তাহলে আপনাকে অবশ্যই আমাদের পরিষেবা ব্যবহার করবেন না।"
+      },
+      "cta": {
+        "title": "আমাদের শর্তাবলী সম্পর্কে প্রশ্ন?",
+        "description": "এই শর্তাবলী এবং শর্তাবলী সম্পর্কে কোন স্পষ্টীকরণের জন্য আমাদের আইনি দলের সাথে যোগাযোগ করুন।",
+        "contactLegal": "আইনি দল যোগাযোগ করুন",
+        "downloadPDF": "PDF ডাউনলোড করুন"
+      }
+    },
+    "withdraw": {
+      "pageTitle": "টাকা উত্তোলন করুন",
+      "header": {
+        "title": "টাকা উত্তোলন করুন",
+        "availableBalance": "উপলব্ধ ব্যালেন্স:"
+      },
+      "turnover": {
+        "title": "টার্নওভার প্রয়োজন",
+        "remaining": "অবশিষ্ট",
+        "allSet": "সব ঠিক আছে! আপনি যে কোনও সময় উত্তোলন করতে পারেন।",
+        "viewDetails": "বিস্তারিত দেখুন",
+        "depositOn": "জমা দিন",
+        "completeMore": "আরও গেমপ্লে সম্পন্ন করুন উত্তোলন আনলক করতে।",
+        "complete": "সম্পন্ন করুন"
+      },
+      "form": {
+        "choosePaymentMethod": "পেমেন্ট পদ্ধতি নির্বাচন করুন",
+        "accountDetails": "অ্যাকাউন্ট বিবরণ",
+        "accountNumber": "অ্যাকাউন্ট নম্বর",
+        "mobileNumber": "মোবাইল নম্বর",
+        "walletAddress": "ওয়ালেট ঠিকানা",
+        "accountHolderName": "অ্যাকাউন্ট ধারকের নাম",
+        "walletLabel": "ওয়ালেট লেবেল/নাম",
+        "bankName": "ব্যাংকের নাম",
+        "branchName": "শাখার নাম",
+        "routingNumber": "রাউটিং নম্বর",
+        "network": "নেটওয়ার্ক",
+        "selectNetwork": "একটি নেটওয়ার্ক নির্বাচন করুন",
+        "chooseNetwork": "আপনার পছন্দের ব্লকচেইন নেটওয়ার্ক বেছে নিন",
+        "networkRequired": "নেটওয়ার্ক প্রয়োজন",
+        "placeholders": {
+          "enterAccountNumber": "অ্যাকাউন্ট নম্বর লিখুন",
+          "enterMobileNumber": "মোবাইল নম্বর লিখুন (01XXXXXXXXX)",
+          "enterWalletAddress": "ওয়ালেট ঠিকানা লিখুন (যেমন, 0x... বা bc1...)",
+          "enterAccountHolderName": "অ্যাকাউন্ট ধারকের নাম লিখুন",
+          "enterWalletLabel": "ওয়ালেট লেবেল লিখুন (ঐচ্ছিক)",
+          "enterBankName": "ব্যাংকের নাম লিখুন",
+          "enterBranchName": "শাখার নাম লিখুন",
+          "enterRoutingNumber": "রাউটিং নম্বর লিখুন"
+        },
+        "networks": {
+          "BEP20": "BEP20 (BSC)",
+          "BEP20Desc": "Binance Smart Chain",
+          "TRC20": "TRC20 (TRON)",
+          "TRC20Desc": "TRON Network",
+          "BTC": "Bitcoin Network",
+          "BTCDesc": "Native Bitcoin",
+          "ERC20": "ERC20 (Ethereum)",
+          "ERC20Desc": "Ethereum Mainnet"
+        },
+        "submit": "উত্তোলন অনুরোধ জমা দিন",
+        "processing": "অনুরোধ প্রক্রিয়া করা হচ্ছে...",
+        "insufficientBalance": "অপর্যাপ্ত ব্যালেন্স"
+      },
+      "errors": {
+        "completeTurnover": "উত্তোলনের আগে আপনার টার্নওভার প্রয়োজনীয়তা সম্পন্ন করুন।",
+        "completeTurnoverDesc": "প্রয়োজনীয় পরিমাণ খেলুন, তারপর উত্তোলন অনুরোধ করতে ফিরে আসুন।",
+        "processingRequest": "উত্তোলন অনুরোধ প্রক্রিয়া করা হচ্ছে...",
+        "submittedSuccessfully": "উত্তোলন অনুরোধ সফলভাবে জমা দেওয়া হয়েছে!",
+        "submittedSuccessfullyDesc": "আপনার অনুরোধ প্রক্রিয়া করা হচ্ছে। সম্পন্ন হলে আপনাকে জানানো হবে।",
+        "failedToSubmit": "উত্তোলন অনুরোধ জমা দিতে ব্যর্থ",
+        "failedToSubmitDesc": "অনুগ্রহ করে আপনার বিবরণ পরীক্ষা করুন এবং আবার চেষ্টা করুন।",
+        "unexpectedError": "একটি অপ্রত্যাশিত ত্রুটি ঘটেছে",
+        "unexpectedErrorDesc": "অনুগ্রহ করে পরে আবার চেষ্টা করুন বা সমস্যা অব্যাহত থাকলে সহায়তার সাথে যোগাযোগ করুন।"
+      },
+      "processingInfo": {
+        "title": "প্রক্রিয়াকরণ তথ্য:",
+        "mobileBanking": "মোবাইল ব্যাংকিং: ৳৫০০ - ৳২৫,০০০ (২-৬ ঘণ্টা)",
+        "bankTransfer": "ব্যাংক ট্রান্সফার: ৳৫০০ - ৳৫০,০০০ (২৪-৪৮ ঘণ্টা)",
+        "cryptoWallet": "ক্রিপ্টো ওয়ালেট: ৳৫০০ - ৳১০০,০০০ (১-৩ ঘণ্টা)",
+        "verifyDetails": "জমা দেওয়ার আগে সব বিবরণ যাচাই করুন",
+        "networkRequired": "ক্রিপ্টোর জন্য নেটওয়ার্ক নির্বাচন প্রয়োজন"
+      },
+      "history": {
+        "title": "উত্তোলন ইতিহাস",
+        "description": "আপনার উত্তোলন অনুরোধের ইতিহাস",
+        "recentDescription": "আপনার সাম্প্রতিক উত্তোলন অনুরোধ এবং তাদের অবস্থা",
+        "noRequests": "এখনও কোনো উত্তোলন অনুরোধ নেই",
+        "noRequestsDesc": "আপনি আপনার প্রথম অনুরোধ করার পর আপনার উত্তোলন ইতিহাস এখানে দেখা যাবে",
+        "requested": "অনুরোধ করা হয়েছে:",
+        "processed": "প্রক্রিয়া করা হয়েছে:",
+        "note": "নোট:",
+        "viewDetails": "বিস্তারিত দেখুন",
+        "viewAll": "সব উত্তোলন দেখুন",
+        "channels": {
+          "BKASH": "bKash",
+          "NAGAD": "Nagad",
+          "ROCKET": "Rocket",
+          "UPAY": "Upay",
+          "BANK": "ব্যাংক ট্রান্সফার",
+          "BINANCE": "Binance"
+        }
+      },
+      "limits": {
+        "title": "উত্তোলন সীমা",
+        "description": "আপনার বর্তমান উত্তোলন সীমা এবং ব্যবহার",
+        "dailyLimit": "দৈনিক সীমা",
+        "monthlyLimit": "মাসিক সীমা",
+        "remaining": "অবশিষ্ট",
+        "dailyLimitReached": "দৈনিক সীমা পৌঁছেছে। আপনি আগামীকাল আবার উত্তোলন করতে পারবেন।",
+        "monthlyLimitReached": "মাসিক সীমা পৌঁছেছে। উচ্চতর সীমার জন্য সহায়তার সাথে যোগাযোগ করুন।",
+        "limitInfo": {
+          "title": "সীমা তথ্য",
+          "dailyReset": "দৈনিক সীমা মধ্যরাতে (১২:০০ AM) রিসেট হয়",
+          "monthlyReset": "মাসিক সীমা প্রতি মাসের ১ তারিখে রিসেট হয়",
+          "security": "নিরাপত্তা এবং সম্মতির জন্য সীমা নির্ধারণ করা হয়েছে",
+          "contactSupport": "সীমা বৃদ্ধির অনুরোধ করতে সহায়তার সাথে যোগাযোগ করুন"
+        }
+      }
+    },
+    "turnover": {
+      "pageTitle": "টার্নওভার",
+      "summary": {
+        "remainingTurnover": "অবশিষ্ট টার্নওভার",
+        "totalTarget": "মোট লক্ষ্য",
+        "progress": "অগ্রগতি",
+        "nextToClear": "পরবর্তী পরিষ্কার করতে",
+        "deposit": "জমা",
+        "placedOn": "জমা দেওয়া হয়েছে",
+        "gameplayNeeded": "প্রয়োজনীয় গেমপ্লে:",
+        "congratulations": "অভিনন্দন! আপনি সব টার্নওভার প্রয়োজনীয়তা পূরণ করেছেন।"
+      },
+      "requirementList": {
+        "noRequirements": "এখনও কোনো টার্নওভার প্রয়োজনীয়তা নেই",
+        "noRequirementsDesc": "আপনার পরবর্তী জমা একটি টার্নওভার লক্ষ্য তৈরি করবে। উত্তোলন দ্রুত আনলক করতে খেলা চালিয়ে যান।",
+        "bonusAmount": "বোনাস পরিমাণ",
+        "depositAmount": "জমা পরিমাণ",
+        "addedOn": "যোগ করা হয়েছে",
+        "played": "খেলা হয়েছে",
+        "target": "লক্ষ্য",
+        "remainingGameplay": "অবশিষ্ট গেমপ্লে:",
+        "status": {
+          "pending": "বিচারাধীন",
+          "completed": "সম্পন্ন",
+          "cancelled": "বাতিল"
+        }
+      },
+      "howItWorks": {
+        "title": "টার্নওভার কীভাবে কাজ করে",
+        "point1": "প্রতিটি সফল জমা একটি টার্নওভার লক্ষ্য তৈরি করে।",
+        "point2": "শুধুমাত্র বেটের পরিমাণ প্রয়োজনীয়তার দিকে গণনা হয়।",
+        "point3": "রিফান্ড বা বাতিল বেটগুলি তাদের অবদান স্বয়ংক্রিয়ভাবে সরিয়ে দেয়।",
+        "point4": "সব বিচারাধীন টার্নওভার পরিষ্কার করুন উত্তোলন তাত্ক্ষণিকভাবে আনলক করতে।"
+      },
+      "error": {
+        "unableToLoad": "এখনই টার্নওভার ডেটা লোড করতে অক্ষম। অনুগ্রহ করে পরে আবার চেষ্টা করুন।"
+      }
+    },
+    "profile": {
+      "pageTitle": "প্রোফাইল",
+      "backToMenu": "মেনুতে ফিরে যান",
+      "overview": {
+        "title": "প্রোফাইল ওভারভিউ",
+        "primaryMember": "প্রাথমিক সদস্য",
+        "accountId": "অ্যাকাউন্ট আইডি",
+        "referralCode": "রেফারেল কোড",
+        "accountIdCopied": "অ্যাকাউন্ট আইডি কপি করা হয়েছে",
+        "referralCodeCopied": "রেফারেল কোড কপি করা হয়েছে"
+      },
+      "wallet": {
+        "mainAccount": "মূল অ্যাকাউন্ট",
+        "deposit": "জমা দিন",
+        "withdraw": "উত্তোলন"
+      },
+      "referral": {
+        "shareAndEarn": "শেয়ার করুন এবং উপার্জন করুন",
+        "inviteFriends": "বন্ধুদের আমন্ত্রণ করুন, পুরস্কার সংগ্রহ করুন",
+        "description": "আপনার কোড পাঠান এবং তাদের প্রথম জমায় তাত্ক্ষণিক সুবিধা উপার্জন করুন।",
+        "openReferralHub": "রেফারেল হাব খুলুন"
+      }
+    },
+    "settings": {
+      "pageTitle": "সেটিংস",
+      "backToMenu": "মেনুতে ফিরে যান",
+      "header": {
+        "account": "অ্যাকাউন্ট",
+        "title": "সেটিংস",
+        "description": "মূল ডেটা, যাচাইকৃত পরিচিতি এবং সংবেদনশীল নিয়ন্ত্রণ।"
+      },
+      "mainData": {
+        "title": "মূল ডেটা",
+        "name": "নাম",
+        "dateOfBirth": "জন্ম তারিখ",
+        "countryOfRegistration": "নিবন্ধনের দেশ",
+        "gender": "লিঙ্গ",
+        "nationality": "জাতীয়তা",
+        "address": "ঠিকানা",
+        "city": "শহর",
+        "addDateOfBirth": "জন্ম তারিখ যোগ করুন",
+        "notSet": "সেট করা হয়নি"
+      },
+      "contactInfo": {
+        "title": "যোগাযোগের তথ্য",
+        "phoneNumber": "ফোন নম্বর",
+        "addPhoneNumber": "ফোন নম্বর যোগ করুন",
+        "email": "ইমেইল",
+        "verified": "যাচাইকৃত",
+        "manage": "পরিচালনা করুন",
+        "verify": "যাচাই করুন",
+        "needToChange": "নিশ্চিত করা ডেটা পরিবর্তন করতে হবে?",
+        "contactSupport": "সহায়তার সাথে যোগাযোগ করুন"
+      },
+      "security": {
+        "title": "নিরাপত্তা",
+        "password": "পাসওয়ার্ড",
+        "passwordHelper": "নিরাপদে পাসওয়ার্ড আপডেট করতে ট্যাপ করুন",
+        "change": "পরিবর্তন করুন"
+      },
+      "otherSettings": {
+        "title": "অন্যান্য সেটিংস",
+        "language": "ভাষা",
+        "languageDescription": "অ্যাপ ভাষা পরিবর্তন করুন",
+        "activeSessions": "সক্রিয় সেশন",
+        "logOutOtherDevices": "অন্যান্য ডিভাইস থেকে লগ আউট করুন",
+        "end": "শেষ করুন"
+      },
+      "logOut": "লগ আউট",
+      "dialogs": {
+        "changePassword": {
+          "title": "পাসওয়ার্ড পরিবর্তন করুন",
+          "description": "আপনার পাসওয়ার্ড আপডেট করুন এবং আমরা আপনাকে অন্যান্য ডিভাইস থেকে সাইন আউট করব।",
+          "currentPassword": "বর্তমান পাসওয়ার্ড",
+          "newPassword": "নতুন পাসওয়ার্ড",
+          "confirmPassword": "পাসওয়ার্ড নিশ্চিত করুন",
+          "saving": "সংরক্ষণ করা হচ্ছে...",
+          "savePassword": "পাসওয়ার্ড সংরক্ষণ করুন"
+        },
+        "profile": {
+          "saving": "সংরক্ষণ করা হচ্ছে..."
+        },
+        "emailVerification": {
+          "title": "ইমেইল যাচাইকরণ",
+          "description": "আমরা {email} এ একটি ছয় অঙ্কের কোড পাঠাব।",
+          "enterCode": "আপনার ইমেইলে পাঠানো যাচাইকরণ কোডটি লিখুন।",
+          "verificationCode": "যাচাইকরণ কোড",
+          "confirmEmail": "ইমেইল নিশ্চিত করুন",
+          "resendCode": "কোড পুনরায় পাঠান"
+        },
+        "phoneVerification": {
+          "managePhoneNumber": "ফোন নম্বর পরিচালনা করুন",
+          "verifyPhoneNumber": "ফোন নম্বর যাচাই করুন",
+          "description": "আপনার নম্বর এবং আমরা SMS এর মাধ্যমে পাঠানো OTP লিখুন।",
+          "phoneNumber": "ফোন নম্বর",
+          "oneTimeCode": "এককালীন কোড",
+          "verifyNumber": "নম্বর যাচাই করুন",
+          "resendSMS": "SMS পুনরায় পাঠান"
+        }
+      }
+    },
+    "language": {
+      "pageTitle": "ভাষা সেটিংস",
+      "header": {
+        "category": "পছন্দসমূহ",
+        "title": "ভাষা",
+        "description": "অ্যাপ ইন্টারফেসের জন্য আপনার পছন্দের ভাষা নির্বাচন করুন।"
+      },
+      "selectLanguage": "ভাষা নির্বাচন করুন",
+      "active": "সক্রিয়",
+      "info": {
+        "title": "ভাষা পছন্দ",
+        "description": "আপনার ভাষা পছন্দ সংরক্ষণ করা হবে এবং সব পেজে প্রয়োগ করা হবে। পরিবর্তন প্রয়োগ করতে অ্যাপ রিফ্রেশ হবে।"
+      }
+    },
+    "offers": {
+      "pageTitle": "এক্সক্লুসিভ অফার",
+      "header": {
+        "title": "এক্সক্লুসিভ অফার",
+        "description": "আশ্চর্যজনক বোনাস এবং পুরস্কার দাবি করুন"
+      },
+      "stats": {
+        "activeOffers": "সক্রিয় অফার",
+        "categories": "ক্যাটাগরি",
+        "available": "উপলব্ধ"
+      },
+      "categories": {
+        "all": "সব অফার",
+        "welcome": "স্বাগতম",
+        "deposit": "জমা",
+        "vip": "ভিআইপি",
+        "special": "বিশেষ"
+      },
+      "offer": {
+        "bonus": "বোনাস",
+        "bonusAmount": "বোনাস পরিমাণ",
+        "upTo": "পর্যন্ত",
+        "minDeposit": "ন্যূনতম জমা",
+        "maxBonus": "সর্বোচ্চ বোনাস",
+        "claimOffer": "অফার দাবি করুন",
+        "termsApply": "শর্তাবলী প্রযোজ্য",
+        "expires": "মেয়াদ শেষ",
+        "ongoing": "চলমান",
+        "highlight": "হাইলাইট"
+      },
+      "importantNotice": {
+        "title": "গুরুত্বপূর্ণ বিজ্ঞপ্তি",
+        "point1": "সব বোনাস শর্তাবলীর সাপেক্ষে",
+        "point2": "প্রতি ব্যক্তি, প্রতি পরিবারে একটি অফার",
+        "point3": "ওয়েজারিং প্রয়োজনীয়তা প্রযোজ্য হতে পারে",
+        "point4": "অনুগ্রহ করে দায়িত্বশীলভাবে জুয়া খেলুন"
+      },
+      "noOffers": {
+        "title": "কোনো অফার উপলব্ধ নেই",
+        "description": "নতুন প্রচার এবং বোনাসের জন্য পরে আবার চেক করুন!"
+      },
+      "carousel": {
+        "previousSlide": "পূর্ববর্তী স্লাইড",
+        "nextSlide": "পরবর্তী স্লাইড",
+        "goToSlide": "স্লাইড {index} এ যান"
+      }
+    },
+    "menu": {
+      "profile": {
+        "title": "প্রোফাইল",
+        "description": "আপনার ব্যক্তিগত তথ্য সম্পাদনা করুন"
+      },
+      "settings": {
+        "title": "সেটিংস",
+        "description": "অ্যাপ পছন্দ এবং নিরাপত্তা"
+      },
+      "transactionHistory": {
+        "title": "লেনদেনের ইতিহাস",
+        "description": "আপনার ওয়ালেট লেনদেন",
+        "pageTitle": "লেনদেনের ইতিহাস",
+        "filterByStatus": "স্ট্যাটাস এবং ধরন অনুযায়ী ফিল্টার",
+        "reset": "রিসেট",
+        "filters": {
+          "status": {
+            "all": "সব",
+            "pending": "পেন্ডিং",
+            "success": "সফল",
+            "failed": "ব্যর্থ"
+          },
+          "type": {
+            "deposits": "ডিপোজিট",
+            "withdrawals": "উত্তোলন",
+            "bonuses": "বোনাস"
+          }
+        },
+        "card": {
+          "viewDetails": "বিস্তারিত দেখুন",
+          "hideDetails": "বিস্তারিত লুকান",
+          "copyTrxId": "ট্রানজ্যাকশন আইডি কপি করুন"
+        },
+        "details": {
+          "trxId": "ট্রানজ্যাকশন আইডি",
+          "providerId": "প্রোভাইডার আইডি",
+          "reference": "রেফারেন্স",
+          "channel": "চ্যানেল",
+          "netAmount": "নেট পরিমাণ",
+          "balanceAfter": "পরবর্তী ব্যালেন্স",
+          "description": "বিবরণ"
+        },
+        "status": {
+          "success": "সফল",
+          "pending": "পেন্ডিং",
+          "failed": "ব্যর্থ",
+          "cancelled": "বাতিল",
+          "reversed": "রিভার্স"
+        },
+        "types": {
+          "deposit": "ডিপোজিট",
+          "withdrawal": "উত্তোলন",
+          "bonus": "বোনাস",
+          "win": "জয়",
+          "bet": "বেট",
+          "refund": "রিফান্ড",
+          "rollback": "রোলব্যাক"
+        },
+        "empty": {
+          "noTransactions": "কোনো লেনদেন নেই",
+          "noTransactionsDesc": "আপনার প্রথম ডিপোজিট করার পর এখানে লেনদেন দেখা যাবে",
+          "noTransactionsFound": "কোনো লেনদেন পাওয়া যায়নি",
+          "tryAdjusting": "আপনার অনুসন্ধান বা ফিল্টার মানদণ্ড সামঞ্জস্য করার চেষ্টা করুন",
+          "makeFirstDeposit": "প্রথম ডিপোজিট করুন"
+        },
+        "errors": {
+          "somethingWentWrong": "লেনদেন লোড করার সময় কিছু ভুল হয়েছে।"
+        }
+      },
+      "betHistory": {
+        "title": "বেট ইতিহাস",
+        "description": "সমস্ত স্থাপিত বেট দেখুন",
+        "pageTitle": "বেট ইতিহাস",
+        "filterResults": "ফিল্টার ফলাফল",
+        "filters": {
+          "all": "সব",
+          "bets": "বেট",
+          "wins": "জয়",
+          "refunds": "রিফান্ড"
+        },
+        "empty": {
+          "title": "কোনো বেট পাওয়া যায়নি",
+          "description": "আপনার বেটিং ইতিহাস দেখতে খেলা শুরু করুন।"
+        },
+        "details": {
+          "description": "বিবরণ",
+          "game": "গেম",
+          "round": "রাউন্ড",
+          "provider": "প্রোভাইডার"
+        },
+        "messages": {
+          "refunded": "আপনার ওয়ালেটে ফেরত দেওয়া হয়েছে",
+          "winnings": "অভিনন্দন! জয়ের টাকা যোগ করা হয়েছে।",
+          "failedToLoad": "বেট ইতিহাস লোড করতে ব্যর্থ।",
+          "somethingWentWrong": "বেট ইতিহাস লোড করার সময় কিছু ভুল হয়েছে।"
+        },
+        "status": {
+          "bet": "বেট",
+          "win": "জয়",
+          "refund": "রিফান্ড",
+          "rollback": "রোলব্যাক"
+        }
+      },
+      "turnover": {
+        "title": "টার্নওভার",
+        "description": "আপনার টার্নওভার পরিসংখ্যান"
+      },
+      "bonuses": {
+        "title": "বোনাস",
+        "description": "আপনার অর্জিত বোনাস"
+      },
+      "referEarn": {
+        "title": "রেফার করুন এবং উপার্জন করুন",
+        "description": "বন্ধুদের আমন্ত্রণ করে ক্রেডিট উপার্জন করুন"
+      },
+      "liveChatSupport": {
+        "title": "লাইভ চ্যাট ও সহায়তা",
+        "description": "২৪/৭ লাইভ সহায়তা",
+        "pageTitle": "লাইভ চ্যাট সহায়তা",
+        "pageSubtitle": "আমরা ২৪/৭ আপনার সাহায্যের জন্য এখানে আছি",
+        "pageDescription": "চ্যাট উইন্ডো স্বয়ংক্রিয়ভাবে খুলবে। আমাদের সহায়তা দলের সাথে কথোপকথন শুরু করুন।"
+      },
+      "favorites": {
+        "title": "পছন্দসমূহ",
+        "description": "আপনার সংরক্ষিত গেম"
+      },
+      "responsibleGaming": {
+        "title": "দায়িত্বশীল গেমিং",
+        "description": "সীমা এবং নিয়ন্ত্রণ সেট করুন"
+      },
+      "helpCenter": {
+        "title": "সহায়তা কেন্দ্র",
+        "description": "সহায়তা, গাইড এবং উত্তর"
+      },
+      "deposit": "জমা দিন",
+      "withdraw": "উত্তোলন",
+      "signOut": "সাইন আউট"
+    }
+  },
+  "help_center": {
+    "Getting Started": [
+      {
+        "question": "Betheven কী?",
+        "answer": "Betheven একটি অনলাইন বিনোদন প্ল্যাটফর্ম যেখানে আপনি স্পোর্টস বেটিং, ক্যাসিনো গেম, লাইভ গেম সহ আরও অনেক প্রোডাক্ট উপভোগ করতে পারেন।"
+      },
+      {
+        "question": "Betheven-এ কীভাবে অ্যাকাউন্ট খুলব?",
+        "answer": "হোমপেজে থাকা 'Sign Up' বাটনে চাপুন, নিজের মৌলিক তথ্য দিন, ভেরিফিকেশন সম্পন্ন করুন এবং রেজিস্ট্রেশন শেষ করুন।"
+      },
+      {
+        "question": "Betheven কি মোবাইলে ব্যবহার করা যায়?",
+        "answer": "হ্যাঁ। যেকোনো মোবাইল ব্রাউজার থেকেই Betheven তে লগইন করা যায় এবং কিছু অঞ্চলে পৃথক মোবাইল অ্যাপও থাকতে পারে।"
+      }
+    ],
+    "Registration and Login": [
+      {
+        "question": "নতুন অ্যাকাউন্ট কীভাবে রেজিস্টার করব?",
+        "answer": "আপনার ইমেইল বা ফোন নম্বর, পাসওয়ার্ড এবং প্রয়োজনীয় পরিচয়পত্রের তথ্য দিন, শর্তাবলীতে সম্মতি দিয়ে ফর্ম জমা দিন।"
+      },
+      {
+        "question": "পাসওয়ার্ড ভুলে গেলে কী করব?",
+        "answer": "'Forgot Password' অপশন চাপুন এবং ইমেইল বা ফোনে পাঠানো নির্দেশনা অনুসরণ করুন।"
+      },
+      {
+        "question": "লগইন করতে পারছি না কেন?",
+        "answer": "প্রথমে তথ্য সঠিক আছে কি না দেখুন। সমস্যা থাকলে অ্যাকাউন্ট ভেরিফিকেশন বাকি থাকতে পারে অথবা সাময়িকভাবে সীমাবদ্ধ থাকতে পারে।"
+      }
+    ],
+    "Depositing": [
+      {
+        "question": "আমি কীভাবে টাকা জমা দেব?",
+        "answer": "'Wallet' বা 'Deposit' সেকশনে যান, পছন্দের পেমেন্ট মেথড নির্বাচন করুন, পরিমাণ লিখে নিশ্চয়তা দিন।"
+      },
+      {
+        "question": "Betheven কোন কোন পেমেন্ট মেথড সমর্থন করে?",
+        "answer": "ব্যাংক ট্রান্সফার, মোবাইল মানি, ক্রিপ্টোকারেন্সি এবং আঞ্চলিক আরও নানা পেমেন্ট সমাধান আমরা সমর্থন করি।"
+      },
+      {
+        "question": "আমার ডিপোজিট এখনো আসেনি, কী করব?",
+        "answer": "ট্রান্সাকশনের অবস্থা চেক করুন। বিলম্ব হলে পেমেন্ট প্রমাণসহ সাপোর্ট টিমকে জানান।"
+      },
+      {
+        "question": "ডিপোজিট বাতিল হলো কেন?",
+        "answer": "পেমেন্ট মেথড অনলাইন গেমিং সাপোর্ট না করা, তথ্য ভুল থাকা, ভেরিফিকেশন অসম্পূর্ণ থাকা কিংবা লিমিট অতিক্রমের মতো একাধিক কারণে ডিপোজিট প্রত্যাখ্যাত হতে পারে।"
+      },
+      {
+        "question": "ন্যূনতম ডিপোজিট কত?",
+        "answer": "প্রায় সব পেমেন্ট মেথডেরই ন্যূনতম অঙ্ক থাকে, যা অঞ্চল ও পদ্ধতি ভেদে পরিবর্তিত হয়। সঠিক পরিমাণ জানতে Deposit পেজ বা আপনার পেমেন্ট মেথডের শর্ত দেখুন।"
+      },
+      {
+        "question": "একাধিক পেমেন্ট মেথড ব্যবহার করতে পারি?",
+        "answer": "হ্যাঁ। আপনার নামে নিবন্ধিত ও ভেরিফাই করা একাধিক পদ্ধতি থেকে ডিপোজিট করতে পারেন, তবে কিছু মেথড অঞ্চলভেদে সীমাবদ্ধ থাকতে পারে।"
+      },
+      {
+        "question": "ডিপোজিট অ্যাকাউন্টে আসতে কত সময় লাগে?",
+        "answer": "মোবাইল মানি বা ই-ওয়ালেট সাধারণত তাৎক্ষণিক যোগ হয়, অন্য পদ্ধতিতে ব্যাংক বা ভেরিফিকেশনের কারণে কয়েক মিনিট থেকে কয়েক ঘণ্টা লাগতে পারে।"
+      },
+      {
+        "question": "ডিপোজিটে কোনো ফি আছে?",
+        "answer": "কিছু পেমেন্ট মেথড প্রোভাইডার বা প্ল্যাটফর্ম ফি নিতে পারে। পদ্ধতির বিবরণে আগে থেকেই দেখে নিন।"
+      },
+      {
+        "question": "ভুল নম্বর বা রেফারেন্সে টাকা পাঠালে কী হবে?",
+        "answer": "ভুল অ্যাকাউন্টে পাঠালে ট্রান্সাকশন বিলম্বিত বা বাতিল হতে পারে। রসিদ/স্ক্রিনশট সংরক্ষণ করুন, সঠিক তথ্য সাপোর্টকে দিন ও সমাধান হওয়া পর্যন্ত অপেক্ষা করুন।"
+      }
+    ],
+    "Account Dashboard": [
+      {
+        "question": "ড্যাশবোর্ডে কী কী করতে পারি?",
+        "answer": "এখানে আপনি ব্যালেন্স, বেট ট্র্যাকিং, প্রোফাইল আপডেট, বোনাস কার্যক্রম ও সিকিউরিটি সেটিংস ম্যানেজ করতে পারবেন।"
+      },
+      {
+        "question": "ব্যক্তিগত তথ্য কীভাবে পরিবর্তন করব?",
+        "answer": "'Profile Settings' খুলে সংশ্লিষ্ট তথ্য আপডেট করুন। কিছু পরিবর্তনের আগে অতিরিক্ত ভেরিফিকেশন দরকার হতে পারে।"
+      }
+    ],
+    "Casino": [
+      {
+        "question": "কোন কোন ক্যাসিনো গেম আছে?",
+        "answer": "Betheven-এ স্লটস, লাইভ টেবিল, রুলেট, ব্ল্যাকজ্যাক, ক্র্যাশ গেমসহ জনপ্রিয় অনেক শিরোনাম রয়েছে।"
+      },
+      {
+        "question": "ক্যাসিনো গেম কি ন্যায্য?",
+        "answer": "হ্যাঁ, সমস্ত গেম লাইসেন্সপ্রাপ্ত প্রোভাইডারের এবং সার্টিফায়েড RNG দ্বারা চালিত।"
+      }
+    ],
+    "Bonuses and Referrals": [
+      {
+        "question": "বোনাস কীভাবে দাবি করব?",
+        "answer": "'Bonuses' সেকশনে যান, পছন্দের অফার নির্বাচন করে নির্দেশনা অনুযায়ী ধাপগুলো সম্পন্ন করুন।"
+      },
+      {
+        "question": "রেফারেল প্রোগ্রাম কীভাবে কাজ করে?",
+        "answer": "নিজস্ব রেফারেল লিংক শেয়ার করুন। তারা রেজিস্টার ও খেললেই তাদের কার্যক্রম অনুযায়ী আপনি পুরস্কার পাবেন।"
+      },
+      {
+        "question": "বোনাস কেন পেলাম না?",
+        "answer": "ন্যূনতম ডিপোজিট, ওয়েজারিং শর্ত বা যোগ্যতার সব নিয়ম পূরণ হয়েছে কি না নিশ্চিত করুন।"
+      }
+    ],
+    "Sports Betting": [
+      {
+        "question": "স্পোর্টস বেট কীভাবে করব?",
+        "answer": "খেলা নির্বাচন করুন, ম্যাচ বাছাই করুন, অডস পিক করে স্টেক লিখে বেট কনফার্ম করুন।"
+      },
+      {
+        "question": "লাইভ বেটিং কী?",
+        "answer": "চলমান ম্যাচে রিয়েল টাইমে বেট প্লেস করাকে লাইভ বেটিং বলা হয়।"
+      },
+      {
+        "question": "বেটিং অডস কী বোঝায়?",
+        "answer": "অডস কোনো ফলাফলের সম্ভাবনা ও সঠিক প্রেডিকশন করলে সম্ভাব্য জয়ের পরিমাণ নির্দেশ করে।"
+      }
+    ],
+    "Other Games and Products": [
+      {
+        "question": "আর কী ধরনের গেম আছে?",
+        "answer": "স্পোর্টস ও ক্যাসিনোর বাইরে ভার্চুয়াল স্পোর্টস, ইস্পোর্টস, ক্র্যাশ গেম (যেমন Aviator) ও ইনস্ট্যান্ট উইন প্রোডাক্ট পাওয়া যায়।"
+      },
+      {
+        "question": "এই গেমগুলো কি ২৪/৭ খোলা থাকে?",
+        "answer": "হ্যাঁ, বেশিরভাগ ভার্চুয়াল ও ইনস্ট্যান্ট গেম সারাক্ষণ উপলব্ধ থাকে।"
+      }
+    ],
+    "Withdraw": [
+      {
+        "question": "টাকা কীভাবে উত্তোলন করব?",
+        "answer": "'Withdraw' সেকশনে যান, পেমেন্ট মেথড নির্বাচন করুন, পরিমাণ লিখে রিকোয়েস্ট জমা দিন।"
+      },
+      {
+        "question": "উত্তোলন সম্পন্ন হতে কত সময় লাগে?",
+        "answer": "পেমেন্ট মেথড ও ভেরিফিকেশন অবস্থার ওপর নির্ভর করে কয়েক মিনিট থেকে কয়েক ঘণ্টা পর্যন্ত সময় লাগতে পারে।"
+      },
+      {
+        "question": "উত্তোলন বাতিল হলে কারণ কী?",
+        "answer": "সাধারণ কারণগুলোর মধ্যে আছে ভুল তথ্য, অসম্পূর্ণ ভেরিফিকেশন বা বোনাসের ওয়েজারিং শর্ত পূরণ না হওয়া।"
+      }
+    ],
+    "General Questions": [
+      {
+        "question": "Betheven কি নিরাপদ?",
+        "answer": "হ্যাঁ, আমরা সুরক্ষিত এনক্রিপশন ব্যবহার করি এবং শিল্পমান নিরাপত্তা মেনে চলি।"
+      },
+      {
+        "question": "সাপোর্ট টিমের সাথে কীভাবে যোগাযোগ করব?",
+        "answer": "লাইভ চ্যাট, ইমেইল অথবা সাপোর্ট টিকিটের মাধ্যমে আমাদের সাথে যোগাযোগ করুন।"
+      },
+      {
+        "question": "দায়িত্বশীল গেমিংয়ের সুবিধা আছে?",
+        "answer": "হ্যাঁ, আপনি ডিপোজিট লিমিট, সেল্ফ-এক্সক্লুশন ও অ্যাক্টিভিটি কন্ট্রোল টুল সক্রিয় করতে পারেন।"
+      }
+    ]
+  },
+  "Depositing Methods": {
+    "bKash": [
+      {
+        "question": "bKash দিয়ে কীভাবে ডিপোজিট করব?",
+        "answer": "Deposit সেকশনে গিয়ে bKash নির্বাচন করুন, পরিমাণ লিখুন এবং দেয়া নম্বরে Send Money করুন। পেমেন্টের পর সঠিক Transaction ID সাবমিট করুন।"
+      },
+      {
+        "question": "bKash ডিপোজিটে কি অতিরিক্ত চার্জ আছে?",
+        "answer": "হ্যাঁ, bKash-এর স্ট্যান্ডার্ড সেন্ড মানি ফি পরিমাণভেদে প্রযোজ্য হতে পারে।"
+      },
+      {
+        "question": "bKash ডিপোজিট সম্পন্ন হতে কতক্ষণ লাগে?",
+        "answer": "সাধারণত সঙ্গে সঙ্গে প্রক্রিয়া হয়, ব্যস্ত সময়ে কয়েক মিনিট লাগতে পারে।"
+      }
+    ],
+    "Nagad": [
+      {
+        "question": "Nagad দিয়ে ডিপোজিট করার নিয়ম কী?",
+        "answer": "Deposit পেজে Nagad নির্বাচন করে দেয়া নম্বরে Send Money করুন এবং শেষে Transaction ID জমা দিন।"
+      },
+      {
+        "question": "Nagad ডিপোজিটে Transaction ID লাগবে?",
+        "answer": "অবশ্যই। দ্রুত যাচাইয়ের জন্য সঠিক Transaction ID প্রবেশ করতেই হবে।"
+      },
+      {
+        "question": "Nagad ডিপোজিট ভেরিফাই হতে কত সময় লাগে?",
+        "answer": "সাধারণত ১–৩ মিনিটের মধ্যেই কনফার্ম হয়ে যায়।"
+      }
+    ],
+    "Rocket": [
+      {
+        "question": "Rocket দিয়ে ডিপোজিট কীভাবে করব?",
+        "answer": "Deposit সেকশনে Rocket নির্বাচন করে প্রদত্ত অ্যাকাউন্ট/এজেন্ট নম্বরে Send Money বা Cash Out করুন এবং Transaction ID জমা দিন।"
+      },
+      {
+        "question": "Rocket ডিপোজিটে কি বিশেষ এজেন্ট নম্বর লাগে?",
+        "answer": "হ্যাঁ, Betheven যে পার্সোনাল বা এজেন্ট নম্বর দেয় শুধু সেটাই ব্যবহার করুন।"
+      },
+      {
+        "question": "Rocket ডিপোজিটে কত সময় লাগে?",
+        "answer": "নেটওয়ার্কের ওপর নির্ভর করে সাধারণত ১–৫ মিনিট সময় লাগতে পারে।"
+      }
+    ],
+    "Upay": [
+      {
+        "question": "Upay দিয়ে ডিপোজিট করব কীভাবে?",
+        "answer": "Deposit পেজে Upay নির্বাচন করে দেয়া নম্বরে অ্যাপ ব্যবহার করে টাকা পাঠান এবং Transaction ID সাবমিট করুন।"
+      },
+      {
+        "question": "Upay ডিপোজিট কি সাথে সাথে হয়?",
+        "answer": "অধিকাংশ সময় তাৎক্ষণিক হয়, তবে ব্যস্ত সময়ে সর্বোচ্চ ২ মিনিট লাগতে পারে।"
+      },
+      {
+        "question": "Upay ডিপোজিটে কি ফি ধরা হয়?",
+        "answer": "ডিপোজিটের পরিমাণের ওপর ভিত্তি করে Upay সামান্য সার্ভিস চার্জ নিতে পারে।"
+      }
+    ]
+  }
+}
